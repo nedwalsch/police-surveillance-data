@@ -1,0 +1,17 @@
+The tables in this repository use three licenses. The folder tells you which one applies.
+
+cc-by/  CC BY 4.0
+  https://creativecommons.org/licenses/by/4.0/legalcode
+
+cc-by-sa/  CC BY-SA 4.0
+  https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+odbl/  ODbL 1.0
+  https://opendatacommons.org/licenses/odbl/1-0/
+
+Tables that include other people's data:
+  cc-by-sa/  Eyes On Flock, https://eyesonflock.com/ (CC BY-SA 4.0)
+  odbl/      OpenStreetMap contributors, https://www.openstreetmap.org/copyright (ODbL)
+             Have I Been Flocked, https://haveibeenflocked.com/
+
+Credit: Max Intel, https://maxintel.org
