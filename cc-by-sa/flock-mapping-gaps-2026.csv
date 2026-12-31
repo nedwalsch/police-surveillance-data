@@ -1,0 +1,1536 @@
+state,agency,portal_cameras,portal_read,osm_flock_cameras_with_this_name,osm_all_alpr_with_this_name,possible_unmapped,matched_on,portal_url,portal_source
+NC,Gastonia Police,649,2026-11-12,75,78,574,place gastonia,https://transparency.flocksafety.com/gastonia-nc-pd,Eyes On Flock
+VA,Emporia Police,441,2026-11-12,19,21,422,place emporia,https://transparency.flocksafety.com/emporia-va-pd-,Eyes On Flock
+CA,San Diego Police,500,2026-11-12,109,744,391,place san diego,https://transparency.flocksafety.com/san-diego-ca-pd,Eyes On Flock
+GA,Chamblee Police,412,2026-11-12,102,104,310,place chamblee,https://transparency.flocksafety.com/chamblee-ga-pd,Eyes On Flock
+CA,Bakersfield Police,462,2026-11-12,170,200,292,place bakersfield,https://transparency.flocksafety.com/bakersfield-ca-pd,Eyes On Flock
+GA,Acworth Police,317,2026-11-12,30,31,287,place acworth,https://transparency.flocksafety.com/acworth-ga-pd,Eyes On Flock
+GA,Barrow County Sheriff,347,2026-11-13,114,121,233,county barrow,https://transparency.flocksafety.com/barrow-county-ga-so,Eyes On Flock
+GA,Conyers Police,263,2026-11-12,60,60,203,place conyers,https://transparency.flocksafety.com/conyers-ga-pd,Eyes On Flock
+CA,Corona Police,279,2026-11-12,86,95,193,place corona,https://transparency.flocksafety.com/corona-ca-pd,Eyes On Flock
+CA,Fairfield Police,225,2026-11-12,66,66,159,place fairfield,https://transparency.flocksafety.com/fairfield-ca-pd,Eyes On Flock
+TX,Prosper Police,230,2026-11-13,75,75,155,place prosper,https://transparency.flocksafety.com/prosper-tx-pd,Eyes On Flock
+CA,Palm Springs Police,224,2026-11-12,74,74,150,place palm springs,https://transparency.flocksafety.com/palm-springs-ca-pd,Eyes On Flock
+VA,Portsmouth Police,263,2026-11-13,128,141,135,place portsmouth,https://transparency.flocksafety.com/portsmouth-va-pd,Eyes On Flock
+GA,Warner Robins Police,122,2026-11-12,0,0,122,place warner robins,https://transparency.flocksafety.com/warner-robins-ga-pd,Eyes On Flock
+VA,Suffolk Police,267,2026-11-12,148,148,119,place suffolk,https://transparency.flocksafety.com/suffolk-va-pd,Eyes On Flock
+AR,Springdale Police,154,2026-11-12,39,41,115,place springdale,https://transparency.flocksafety.com/springdale-ar-pd,Eyes On Flock
+VA,Henrico County Police,122,2026-09-23,18,18,104,county henrico,https://transparency.flocksafety.com/henrico-county-va-pd,Eyes On Flock
+AR,Jacksonville Police,117,2026-11-12,14,30,103,place jacksonville,https://transparency.flocksafety.com/jacksonville-ar-pd,Eyes On Flock
+CA,Richmond Police,186,2026-11-13,89,91,97,place richmond,https://transparency.flocksafety.com/richmond-ca-pd,Eyes On Flock
+OH,Dayton Police,174,2026-11-12,81,86,93,place dayton,https://transparency.flocksafety.com/dayton-oh-pd,Eyes On Flock
+MO,Blue Springs Police,164,2026-11-12,72,72,92,place blue springs,https://transparency.flocksafety.com/blue-springs-mo-pd,Eyes On Flock
+CA,Orange Police,139,2026-11-13,53,59,86,place orange,https://transparency.flocksafety.com/orange-ca-pd,Eyes On Flock
+CA,Dublin Police,128,2026-11-12,50,58,78,place dublin,https://transparency.flocksafety.com/dublin-ca-pd-acso,Eyes On Flock
+CA,Hemet Police,156,2026-11-12,81,81,75,place hemet,https://transparency.flocksafety.com/hemet-ca-pd-,Eyes On Flock
+CA,Greenfield Police,86,2026-11-13,17,17,69,place greenfield,https://transparency.flocksafety.com/greenfield-ca-pd,Eyes On Flock
+IL,Hoffman Estates Police,78,2026-11-12,12,13,66,place hoffman estates,https://transparency.flocksafety.com/hoffman-estates-il-pd,Eyes On Flock
+MI,Shelby Police,65,2026-11-12,0,0,65,place shelby,https://transparency.flocksafety.com/shelby-township-mi-pd,Eyes On Flock
+CA,Tracy Police,177,2026-11-12,116,118,61,place tracy,https://transparency.flocksafety.com/tracy-ca-pd,Eyes On Flock
+AZ,University Of Arizona Police,59,2026-11-12,0,0,59,place university of,https://transparency.flocksafety.com/university-of-arizona-campus-az-pd,Eyes On Flock
+OH,Case Western Reserve University Police,55,2026-06-01,0,0,55,place case western reserve university,https://transparency.flocksafety.com/case-western-reserve-university-oh-pd,Eyes On Flock
+TX,Aubrey Police,60,2026-11-12,5,5,55,place aubrey,https://transparency.flocksafety.com/aubrey-tx-pd,Eyes On Flock
+CA,Vacaville Police,152,2026-11-12,98,110,54,place vacaville,https://transparency.flocksafety.com/vacaville-ca-pd,Eyes On Flock
+IA,Bettendorf Police,63,2026-11-12,10,14,53,place bettendorf,https://transparency.flocksafety.com/bettendorf-ia-pd,Eyes On Flock
+TX,Jersey Village Police,53,2026-11-12,0,0,53,place jersey,https://transparency.flocksafety.com/jersey-village-tx-pd,Eyes On Flock
+GA,Dublin Police,81,2026-11-13,29,30,52,place dublin,https://transparency.flocksafety.com/dublin-ga-pd,Eyes On Flock
+CA,Grass Valley Police,51,2026-11-13,1,1,50,place grass valley,https://transparency.flocksafety.com/grass-valley-ca-pd,Eyes On Flock
+LA,University of Louisiana Police,50,2026-11-12,0,0,50,place university of,https://transparency.flocksafety.com/university-of-louisiana-at-lafayette-pd,Eyes On Flock
+MS,Greenville Police,73,2026-11-12,23,23,50,place greenville,https://transparency.flocksafety.com/greenville-ms-pd,Eyes On Flock
+CA,Lompoc Police,48,2026-11-13,0,0,48,place lompoc,https://transparency.flocksafety.com/lompoc-ca-pd,Eyes On Flock
+AL,Gulf Shores Police,95,2026-11-12,48,51,47,place gulf shores,https://transparency.flocksafety.com/gulf-shores-al-pd,Eyes On Flock
+CA,Beverly Hills Police,118,2026-11-12,74,185,44,place beverly hills,https://transparency.flocksafety.com/beverly-hills-ca-pd,Eyes On Flock
+NV,Las Vegas Metro Police,207,2026-11-12,164,217,43,place las vegas,https://transparency.flocksafety.com/las-vegas-metro-nv-pd,Eyes On Flock
+CO,Commerce City Police,103,2026-11-12,61,62,42,place commerce city,https://transparency.flocksafety.com/commerce-city-co-pd,Eyes On Flock
+ID,Caldwell Police,89,2026-11-12,47,47,42,place caldwell,https://transparency.flocksafety.com/caldwell-id-pd-,Eyes On Flock
+MA,Quincy Police,48,2026-11-12,6,6,42,place quincy,https://transparency.flocksafety.com/quincy-ma-pd-,Eyes On Flock
+OH,West Chester Police,41,2026-11-12,0,0,41,place west chester,https://transparency.flocksafety.com/west-chester-oh-pd,Eyes On Flock
+CA,El Cerrito Police,40,2026-06-01,0,0,40,place el cerrito,https://transparency.flocksafety.com/el-cerrito-ca-pd,Eyes On Flock
+GA,Canton Police,87,2026-11-12,47,47,40,place canton,https://transparency.flocksafety.com/canton-ga-pd,Eyes On Flock
+IN,Terre Haute Police,107,2026-11-12,67,68,40,place terre haute,https://transparency.flocksafety.com/terre-haute-in-pd,Eyes On Flock
+NY,Elmira Police,39,2026-11-13,0,0,39,place elmira,https://transparency.flocksafety.com/elmira-city-ny-pd,Eyes On Flock
+GA,McDonough Police,62,2026-11-12,24,25,38,place mcdonough,https://transparency.flocksafety.com/mcdonough-ga-pd,Eyes On Flock
+IA,Iowa State University  Police,36,2026-11-12,0,0,36,place iowa state university,https://transparency.flocksafety.com/iowa-state-university-ia-pd,Eyes On Flock
+TX,Temple Police,217,2026-11-12,182,183,35,place temple,https://transparency.flocksafety.com/temple-tx-pd,Eyes On Flock
+CA,Mcfarland Police,35,2026-11-13,1,1,34,place mcfarland,https://transparency.flocksafety.com/mcfarland-ca-pd,Eyes On Flock
+GA,Snellville Police,77,2026-11-13,43,45,34,place snellville,https://transparency.flocksafety.com/snellville-ga-pd,Eyes On Flock
+IL,Burr Ridge Police,52,2026-11-13,19,21,33,place burr ridge,https://transparency.flocksafety.com/burr-ridge-il-pd,Eyes On Flock
+OH,Miami Township (Clermont) Police,33,2026-11-12,0,0,33,place miami,https://transparency.flocksafety.com/miami-township-oh-pd-clermont,Eyes On Flock
+IN,Evansville Police,56,2026-11-12,25,57,31,place evansville,https://transparency.flocksafety.com/evansville-in-pd,Eyes On Flock
+NJ,Hillsborough Police,31,2026-11-12,0,0,31,place hillsborough,https://transparency.flocksafety.com/hillsborough-twp-nj-pd,Eyes On Flock
+NY,Lancaster Police,31,2026-11-12,0,0,31,place lancaster,https://transparency.flocksafety.com/lancaster-ny-pd,Eyes On Flock
+TX,Kemah Police,41,2026-11-12,10,10,31,place kemah,https://transparency.flocksafety.com/kemah-tx-pd,Eyes On Flock
+GA,Jonesboro Police,41,2026-11-12,11,11,30,place jonesboro,https://transparency.flocksafety.com/jonesboro-ga-pd,Eyes On Flock
+NY,Cheektowaga Police,30,2026-11-13,0,0,30,place cheektowaga,https://transparency.flocksafety.com/cheektowaga-town-ny-pd,Eyes On Flock
+CA,El Cajon Police,103,2026-11-12,74,88,29,place el cajon,https://transparency.flocksafety.com/-el-cajon-pd-ca,Eyes On Flock
+IN,Kosciusko County Sheriff,33,2026-11-13,4,4,29,county kosciusko,https://transparency.flocksafety.com/kosciusko-county-in-so,Eyes On Flock
+VA,George Mason University Police,29,2026-11-12,0,0,29,place george mason university,https://transparency.flocksafety.com/va-george-mason-university-campus-pd,Eyes On Flock
+CA,Foster Police,28,2026-11-12,0,0,28,place foster,https://transparency.flocksafety.com/foster-city-ca-pd,Eyes On Flock
+CA,Manteca Police,82,2026-06-01,54,58,28,place manteca,https://transparency.flocksafety.com/manteca-ca-pd,Eyes On Flock
+CA,Oroville Police,64,2026-11-12,36,38,28,place oroville,https://transparency.flocksafety.com/oroville-ca-pd,Eyes On Flock
+IL,Springfield Police,141,2026-11-12,113,113,28,place springfield,https://transparency.flocksafety.com/springfield-il-pd,Eyes On Flock
+NJ,Franklin Police,28,2026-11-12,0,0,28,place franklin,https://transparency.flocksafety.com/franklin-nj-pd,Eyes On Flock
+VA,Harrisonburg Police,31,2026-07-22,4,4,27,place harrisonburg,https://transparency.flocksafety.com/harrisonburg-va-pd,Eyes On Flock
+CA,Woodside County Sheriff,26,2026-11-12,0,0,26,county woodside,https://transparency.flocksafety.com/town-of-woodside-ca-smcso,Eyes On Flock
+CA,Redwood City Police,25,2026-11-13,0,0,25,place redwood city,https://transparency.flocksafety.com/redwood-city-ca-pd,Eyes On Flock
+TX,Cibolo Police,73,2026-11-13,48,49,25,place cibolo,https://transparency.flocksafety.com/cibolo-tx-pd,Eyes On Flock
+CA,NCRIC Police,24,2026-11-12,0,0,24,place ncric,https://transparency.flocksafety.com/ncric,Eyes On Flock
+NC,Chadbourn Police,25,2026-11-12,1,1,24,place chadbourn,https://transparency.flocksafety.com/chadbourn-nc-pd,Eyes On Flock
+CA,Healdsburg Police,33,2026-11-12,10,10,23,place healdsburg,https://transparency.flocksafety.com/healdsburg-ca-pd,Eyes On Flock
+CA,Reedley Police,40,2026-11-12,17,21,23,place reedley,https://transparency.flocksafety.com/reedley-ca-pd,Eyes On Flock
+DE,Rehoboth Beach Police,31,2026-11-13,8,11,23,place rehoboth beach,https://transparency.flocksafety.com/rehoboth-beach-de-pd,Eyes On Flock
+MI,Taylor Police,77,2026-11-12,54,60,23,place taylor,https://transparency.flocksafety.com/taylor-mi-pd,Eyes On Flock
+TX,Iowa Colony Police,27,2026-11-12,4,4,23,place iowa colony,https://transparency.flocksafety.com/iowa-colony-tx-pd,Eyes On Flock
+CA,Sequoias Community College Police,22,2026-11-12,0,0,22,place sequoias community college,https://transparency.flocksafety.com/sequoias-community-college-district-ca-pd,Eyes On Flock
+OH,Colerain Police,22,2026-11-12,0,0,22,place colerain,https://transparency.flocksafety.com/colerain-township-oh-pd,Eyes On Flock
+OH,Whitehall Police,32,2026-11-12,10,11,22,place whitehall,https://transparency.flocksafety.com/whitehall-oh-pd,Eyes On Flock
+VA,Martinsville Police,41,2026-11-12,19,19,22,place martinsville,https://transparency.flocksafety.com/martinsville-va-pd,Eyes On Flock
+CA,Piedmont Police,57,2026-11-12,36,36,21,place piedmont,https://transparency.flocksafety.com/piedmont-ca-pd,Eyes On Flock
+NY,Ithaca Police,21,2026-06-01,0,0,21,place ithaca,https://transparency.flocksafety.com/ithaca-city-ny-pd,Eyes On Flock
+CA,Rohnert Police,20,2026-11-12,0,0,20,place rohnert,https://transparency.flocksafety.com/rohnert-park-department-of-public-safety-ca,Eyes On Flock
+CA,San Bruno Police,70,2026-11-13,50,58,20,place san bruno,https://transparency.flocksafety.com/san-bruno-ca-pd,Eyes On Flock
+CA,Union Police,20,2026-11-12,0,0,20,place union,https://transparency.flocksafety.com/union-city-ca-pd,Eyes On Flock
+CT,Newington Police,25,2026-11-12,5,17,20,place newington,https://transparency.flocksafety.com/newington-ct-pd,Eyes On Flock
+IL,Ottawa Police,33,2026-11-12,13,13,20,place ottawa,https://transparency.flocksafety.com/ottawa-il-pd,Eyes On Flock
+IL,University of Illinois Urbana-Champaign Police,20,2026-11-12,0,0,20,place university of illinois urbana champaign,https://transparency.flocksafety.com/university-of-illinois-at-urbanachampaign-il-pd,Eyes On Flock
+MD,Forest Heights Police,24,2026-11-13,4,4,20,place forest heights,https://transparency.flocksafety.com/forest-heights-md-pd,Eyes On Flock
+MI,Grand Blanc Police,20,2026-11-12,0,0,20,place grand blanc,https://transparency.flocksafety.com/grand-blanc-twp-mi-pd,Eyes On Flock
+NC,Davie County Sheriff,80,2026-11-12,60,64,20,county davie,https://transparency.flocksafety.com/davie-county-nc-so,Eyes On Flock
+CA,Barstow Police,86,2026-11-12,67,67,19,place barstow,https://transparency.flocksafety.com/barstow-ca-pd,Eyes On Flock
+GA,Alpharetta Police,119,2026-11-12,100,126,19,place alpharetta,https://transparency.flocksafety.com/alpharetta-ga-pd,Eyes On Flock
+KS,Wichita State University Police,19,2026-11-12,0,0,19,place wichita state university,https://transparency.flocksafety.com/wichita-state-university-ks-pd,Eyes On Flock
+MS,Gluckstadt Police,19,2026-11-13,0,0,19,place gluckstadt,https://transparency.flocksafety.com/gluckstadt-ms-pd,Eyes On Flock
+TX,Oak Point Police,19,2026-10-14,0,0,19,place oak point,https://transparency.flocksafety.com/oak-point-tx-pd-,Eyes On Flock
+CA,Chula Vista Police,150,2026-11-13,132,157,18,place chula vista,https://transparency.flocksafety.com/chula-vista-ca-pd,Eyes On Flock
+IL,Normal Police,55,2026-11-13,37,48,18,place normal,https://transparency.flocksafety.com/normal-il-pd-,Eyes On Flock
+OH,Amberley Village Police,18,2026-11-12,0,0,18,place amberley,https://transparency.flocksafety.com/amberley-village-oh-pd,Eyes On Flock
+TX,Highland Village Police,18,2026-11-12,0,0,18,place highland,https://transparency.flocksafety.com/highland-village-tx,Eyes On Flock
+VA,Franklin Police,32,2026-11-12,14,14,18,place franklin,https://transparency.flocksafety.com/city-of-franklin-va-pd,Eyes On Flock
+AZ,Flagstaff Police,32,2026-06-01,15,15,17,place flagstaff,https://transparency.flocksafety.com/flagstaff-az-pd,Eyes On Flock
+CA,Cal Poly Police,17,2026-11-13,0,0,17,place cal poly,https://transparency.flocksafety.com/cal-poly-ca-pd,Eyes On Flock
+CA,Livingston Police,26,2026-11-13,9,9,17,place livingston,https://transparency.flocksafety.com/livingston-ca-pd,Eyes On Flock
+WA,Sunnyside Police,46,2026-11-12,29,30,17,place sunnyside,https://transparency.flocksafety.com/sunnyside-wa-pd,Eyes On Flock
+GA,Thomasville Police,42,2026-11-12,26,26,16,place thomasville,https://transparency.flocksafety.com/thomasville-ga-pd,Eyes On Flock
+IL,Chatham Police,19,2026-11-13,3,3,16,place chatham,https://transparency.flocksafety.com/chatham-il-pd,Eyes On Flock
+OH,Delhi Police,16,2026-11-13,0,0,16,place delhi,https://transparency.flocksafety.com/delhi-twp-oh-pd,Eyes On Flock
+VA,Virginia Tech University Police,16,2026-11-12,0,0,16,place virginia tech university,https://transparency.flocksafety.com/virginia-tech-university-va-pd,Eyes On Flock
+WA,Medina Police,23,2026-11-13,7,13,16,place medina,https://transparency.flocksafety.com/medina-wa-pd,Eyes On Flock
+AR,Centerton Police,17,2026-09-04,2,2,15,place centerton,https://transparency.flocksafety.com/centerton-ar-pd,Eyes On Flock
+CA,Danville Police,51,2026-11-12,36,40,15,place danville,https://transparency.flocksafety.com/danville-ca-pd,Eyes On Flock
+CA,Delano Police,45,2026-11-13,30,30,15,place delano,https://transparency.flocksafety.com/delano-ca-pd,Eyes On Flock
+CA,San Jose State University Police,15,2026-11-12,0,0,15,place san jose state university,https://transparency.flocksafety.com/san-jose-state-university-ca,Eyes On Flock
+GA,Garden City Police,36,2026-11-12,21,21,15,place garden city,https://transparency.flocksafety.com/garden-city-ga-pd,Eyes On Flock
+IL,Oak Lawn Police,50,2026-11-12,35,35,15,place oak lawn,https://transparency.flocksafety.com/oak-lawn-il-pd,Eyes On Flock
+NC,Plymouth Police,22,2026-11-12,7,7,15,place plymouth,https://transparency.flocksafety.com/plymouth-nc-pd,Eyes On Flock
+NE,South Sioux City Police,35,2026-11-12,20,23,15,place south sioux city,https://transparency.flocksafety.com/south-sioux-city-ne-pd-,Eyes On Flock
+NY,Amherst Police,15,2026-11-12,0,0,15,place amherst,https://transparency.flocksafety.com/amherst-town-ny-pd,Eyes On Flock
+NY,Scotia Village Police,15,2026-11-12,0,0,15,place scotia,https://transparency.flocksafety.com/scotia-village-ny-pd,Eyes On Flock
+TX,Roman Forest Police,19,2026-11-13,4,4,15,place roman forest,https://transparency.flocksafety.com/roman-forest-tx-pd,Eyes On Flock
+AL,Troy University Police,14,2026-11-12,0,0,14,place troy university,https://transparency.flocksafety.com/al-troy-university-insight-,Eyes On Flock
+AR,Bentonville Police,24,2026-11-12,10,11,14,place bentonville,https://transparency.flocksafety.com/bentonville-ar-pd,Eyes On Flock
+CA,City of Half Moon Bay (SMCSO) Sheriff,14,2026-10-13,0,0,14,county half moon bay,https://transparency.flocksafety.com/city-of-half-moon-bay-smcso-,Eyes On Flock
+CA,Clearlake Police,30,2026-11-12,16,18,14,place clearlake,https://transparency.flocksafety.com/clearlake-ca-pd,Eyes On Flock
+CT,Windsor Police,16,2026-07-22,2,2,14,place windsor,https://transparency.flocksafety.com/windsor-ct-pd,Eyes On Flock
+IL,Prospect Heights Police,19,2026-11-12,5,5,14,place prospect heights,https://transparency.flocksafety.com/prospect-heights-il-pd,Eyes On Flock
+KS,Park Police,14,2026-11-12,0,0,14,place park,https://transparency.flocksafety.com/park-city-ks-pd,Eyes On Flock
+KY,Morehead Police,14,2026-11-12,0,0,14,place morehead,https://transparency.flocksafety.com/morehead-ky-pd,Eyes On Flock
+MD,Boonsboro Police,14,2026-09-19,0,1,14,place boonsboro,https://transparency.flocksafety.com/boonsboro-md-pd,Eyes On Flock
+MI,Waterford Township Police,14,2026-11-12,0,0,14,place waterford,https://transparency.flocksafety.com/waterford-township-mi-pd,Eyes On Flock
+NC,Ahoskie Police,16,2026-11-13,2,2,14,place ahoskie,https://transparency.flocksafety.com/ahoskie-nc-pd,Eyes On Flock
+TX,Bellaire Police,44,2026-11-13,30,34,14,place bellaire,https://transparency.flocksafety.com/bellaire-tx-pd,Eyes On Flock
+VA,King County Sheriff,14,2026-11-12,0,0,14,county king,https://transparency.flocksafety.com/king-george-county-va-so,Eyes On Flock
+CA,Kingsburg Police,26,2026-11-12,13,13,13,place kingsburg,https://transparency.flocksafety.com/kingsburg-ca-pd,Eyes On Flock
+CA,Montclair Police,60,2026-11-12,47,49,13,place montclair,https://transparency.flocksafety.com/montclair-ca-pd,Eyes On Flock
+GA,Montezuma Police,24,2026-11-12,11,11,13,place montezuma,https://transparency.flocksafety.com/montezuma-ga-pd,Eyes On Flock
+NC,Troutman Police,15,2026-11-13,2,2,13,place troutman,https://transparency.flocksafety.com/troutman-nc-pd,Eyes On Flock
+NY,Poughkeepsie City Police,13,2026-11-12,0,0,13,place poughkeepsie city,https://transparency.flocksafety.com/poughkeepsie-city-ny-pd,Eyes On Flock
+NY,Tonawanda Police,13,2026-11-12,0,0,13,place tonawanda,https://transparency.flocksafety.com/tonawanda-town-ny-pd,Eyes On Flock
+TX,University of Texas at Dallas Police,13,2026-11-13,0,0,13,place university of texas at dallas,https://transparency.flocksafety.com/university-of-texas-at-dallas-tx-pd,Eyes On Flock
+VA,Hopewell Police,40,2026-11-13,27,27,13,place hopewell,https://transparency.flocksafety.com/hopewell-va-pd,Eyes On Flock
+CA,Morgan Hill Police,68,2026-11-13,56,58,12,place morgan hill,https://transparency.flocksafety.com/morgan-hill-ca-pd,Eyes On Flock
+CA,National City Police,91,2026-11-12,79,81,12,place national city,https://transparency.flocksafety.com/national-city-ca-pd,Eyes On Flock
+CT,West Hartford Police,34,2026-11-12,22,26,12,place west hartford,https://transparency.flocksafety.com/west-hartford-ct-pd,Eyes On Flock
+IL,Gurnee Police,39,2026-11-12,27,31,12,place gurnee,https://transparency.flocksafety.com/gurnee-il-pd,Eyes On Flock
+IL,Pekin Police,54,2026-11-13,42,42,12,place pekin,https://transparency.flocksafety.com/pekin-il-pd,Eyes On Flock
+IL,Vernon Hills Police,34,2026-11-12,22,23,12,place vernon hills,https://transparency.flocksafety.com/vernon-hills-il-pd,Eyes On Flock
+NJ,Cranbury Police,12,2026-10-14,0,0,12,place cranbury,https://transparency.flocksafety.com/cranbury-nj-pd,Eyes On Flock
+NY,Clarkstown Police,12,2026-11-12,0,0,12,place clarkstown,https://transparency.flocksafety.com/clarkstown-ny-pd,Eyes On Flock
+NY,Saratoga Springs Police,12,2026-11-12,0,0,12,place saratoga springs,https://transparency.flocksafety.com/saratoga-springs-ny-pd,Eyes On Flock
+OH,Brookville Police,18,2026-11-13,6,6,12,place brookville,https://transparency.flocksafety.com/brookville-oh-pd,Eyes On Flock
+UT,Lone Peak Police,12,2026-11-12,0,0,12,place lone peak,https://transparency.flocksafety.com/lone-peak-ut-pd,Eyes On Flock
+VA,Lynchburg Police,15,2026-11-13,3,12,12,place lynchburg,https://transparency.flocksafety.com/lynchburg-va-pd,Eyes On Flock
+WI,Cottage Grove Police,12,2026-11-13,0,0,12,place cottage grove,https://transparency.flocksafety.com/cottage-grove-wi-pd,Eyes On Flock
+WI,Germantown Police,12,2026-11-12,0,0,12,place germantown,https://transparency.flocksafety.com/germantown-wi-pd,Eyes On Flock
+CA,Monte Sereno Police,20,2026-11-12,9,10,11,place monte sereno,https://transparency.flocksafety.com/monte-sereno-ca-pd,Eyes On Flock
+CA,Pomona Police,70,2026-11-12,59,74,11,place pomona,https://transparency.flocksafety.com/pomona-ca-pd,Eyes On Flock
+CA,Suisun City Police,28,2026-11-12,17,17,11,place suisun city,https://transparency.flocksafety.com/suisun-city-ca-pd-,Eyes On Flock
+CO,University of Colorado Boulder Police,11,2026-11-12,0,0,11,place university of colorado boulder,https://transparency.flocksafety.com/university-of-colorado-boulder-campus-pd-co,Eyes On Flock
+IL,Elmwood Park Police,11,2026-11-13,0,6,11,place elmwood park,https://transparency.flocksafety.com/elmwood-park-il-pd,Eyes On Flock
+KY,Independence Police,11,2026-11-12,0,0,11,place independence,https://transparency.flocksafety.com/independence-ky-pd,Eyes On Flock
+NC,Mooresville Police,66,2026-11-12,55,57,11,place mooresville,https://transparency.flocksafety.com/mooresville-nc-pd,Eyes On Flock
+OH,Shaker Heights Police,19,2026-11-12,8,13,11,place shaker heights,https://transparency.flocksafety.com/shaker-heights-oh-pd,Eyes On Flock
+VA,Accomack County Sheriff,43,2026-11-12,32,32,11,county accomack,https://transparency.flocksafety.com/accomack-county-va-so,Eyes On Flock
+VA,Farmville Police,13,2026-11-13,2,2,11,place farmville,https://transparency.flocksafety.com/farmville-va-pd,Eyes On Flock
+WA,Grandview Police,21,2026-11-12,10,11,11,place grandview,https://transparency.flocksafety.com/grandview-wa-pd,Eyes On Flock
+CA,Colton Police,43,2026-11-13,33,33,10,place colton,https://transparency.flocksafety.com/colton-ca-pd-,Eyes On Flock
+CA,Mountain View Police,16,2026-11-12,6,14,10,place mountain view,https://transparency.flocksafety.com/mountain-view-ca-pd,Eyes On Flock
+CA,Port of Stockton Police,10,2026-11-13,0,0,10,place port of stockton,https://transparency.flocksafety.com/port-of-stockton-ca-pd,Eyes On Flock
+GA,Port Wentworth Police,42,2026-11-12,32,35,10,place port wentworth,https://transparency.flocksafety.com/port-wentworth-ga-pd,Eyes On Flock
+GA,Rome Police,32,2026-11-12,22,22,10,place rome,https://transparency.flocksafety.com/rome-ga-pd,Eyes On Flock
+IL,Leroy Police,10,2026-11-12,0,0,10,place leroy,https://transparency.flocksafety.com/leroy-il-pd,Eyes On Flock
+IL,Peotone Police,16,2026-11-12,6,6,10,place peotone,https://transparency.flocksafety.com/peotone-il-pd-,Eyes On Flock
+MI,Saginaw Township Police,26,2026-11-21,16,42,10,place saginaw,https://transparency.flocksafety.com/saginaw-township-mi-pd,Max Intel
+MO,Columbia Police,114,2026-11-12,104,110,10,place columbia,https://transparency.flocksafety.com/columbia-mo-pd,Eyes On Flock
+NC,Hope Mills Police,20,2026-11-12,10,10,10,place hope mills,https://transparency.flocksafety.com/hope-mills-nc-pd,Eyes On Flock
+NC,Mount Holly Police,26,2026-11-13,16,16,10,place mount holly,https://transparency.flocksafety.com/mt-holly-nc-pd,Eyes On Flock
+NY,East Hampton Village Police,10,2026-11-12,0,0,10,place east hampton,https://transparency.flocksafety.com/east-hampton-village-ny-pd,Eyes On Flock
+OH,Union Township Police,21,2026-11-12,11,11,10,place union,https://transparency.flocksafety.com/union-township-pd-clermont-co-oh,Eyes On Flock
+TX,Coastal Bend College Police,10,2026-11-12,0,0,10,place coastal bend college,https://transparency.flocksafety.com/coastal-bend-college-campus-pd-,Eyes On Flock
+TX,Melissa Police,64,2026-11-13,54,54,10,place melissa,https://transparency.flocksafety.com/melissa-tx-pd,Eyes On Flock
+TX,Northlake Police,44,2026-11-12,34,38,10,place northlake,https://transparency.flocksafety.com/northlake-tx-pd,Eyes On Flock
+WI,Grand Chute Police,10,2026-11-12,0,0,10,place grand chute,https://transparency.flocksafety.com/grand-chute-wi-pd,Eyes On Flock
+FL,Fort Walton Beach Police,16,2026-11-13,7,9,9,place fort walton beach,https://transparency.flocksafety.com/fort-walton-beach-fl-pd,Eyes On Flock
+GA,St Marys Police,15,2026-11-12,6,6,9,place st marys,https://transparency.flocksafety.com/st-marys-ga-pd,Eyes On Flock
+IL,Aviston Police,9,2026-11-13,0,0,9,place aviston,https://transparency.flocksafety.com/aviston-il-pd,Eyes On Flock
+IL,Mokena Police,19,2026-11-12,10,10,9,place mokena,https://transparency.flocksafety.com/mokena-il-pd,Eyes On Flock
+IL,Streator Police,14,2026-11-12,5,5,9,place streator,https://transparency.flocksafety.com/streator-il-pd,Eyes On Flock
+IN,Pittsboro Police,13,2026-11-13,4,4,9,place pittsboro,https://transparency.flocksafety.com/pittsboro-in-pd,Eyes On Flock
+KS,Great Bend Police,20,2026-11-13,11,11,9,place great bend,https://transparency.flocksafety.com/great-bend-ks-pd,Eyes On Flock
+KS,Junction City Police,24,2026-11-12,15,15,9,place junction city,https://transparency.flocksafety.com/junction-city-ks-pd,Eyes On Flock
+NC,"Hamlet, NC Police",14,2026-11-13,5,5,9,place hamlet,https://transparency.flocksafety.com/hamlet-pd-,Eyes On Flock
+NC,Oakboro Police,9,2026-11-12,0,0,9,place oakboro,https://transparency.flocksafety.com/oakboro-nc-pd,Eyes On Flock
+OH,Brook Park Police,18,2026-11-12,9,21,9,place brook park,https://transparency.flocksafety.com/brook-park-oh-pd,Eyes On Flock
+OH,Newburgh Heights Police,12,2026-11-12,3,3,9,place newburgh heights,https://transparency.flocksafety.com/newburgh-heights-oh-pd-,Eyes On Flock
+SC,Catawba Nation Tribal Police,9,2026-11-12,0,0,9,place catawba nation tribal,https://transparency.flocksafety.com/catawba-nation-tribal-sc-pd-,Eyes On Flock
+WA,Orting Police,10,2026-11-12,1,9,9,place orting,https://transparency.flocksafety.com/orting-wa-pd,Eyes On Flock
+WI,Maple Bluff Police,17,2026-11-13,8,8,9,place maple bluff,https://transparency.flocksafety.com/maple-bluff-wi-pd,Eyes On Flock
+WI,River Falls Police,9,2026-11-12,0,9,9,place river falls,https://transparency.flocksafety.com/river-falls-wi-pd,Eyes On Flock
+AZ,St. Johns Police,16,2026-11-13,8,8,8,place st johns,https://transparency.flocksafety.com/saint-johns-az-pd,Eyes On Flock
+CA,Bell Gardens Police,23,2026-11-13,15,18,8,place bell gardens,https://transparency.flocksafety.com/bell-gardens-ca-pd,Eyes On Flock
+CA,Cal Maritime Academy Police,8,2026-11-12,0,0,8,place cal maritime academy,https://transparency.flocksafety.com/cal-maritime-ca,Eyes On Flock
+CA,Citrus Heights Police,76,2026-11-13,68,75,8,place citrus heights,https://transparency.flocksafety.com/citrus-heights-ca-pd,Eyes On Flock
+CA,Culver City Police,52,2026-11-12,44,87,8,place culver city,https://transparency.flocksafety.com/culver-city-ca-pd,Eyes On Flock
+CA,Lakeshore Homes Assoc. Police,8,2026-11-12,0,0,8,place lakeshore homes assoc,https://transparency.flocksafety.com/lakeshore-homes-association-ca-,Eyes On Flock
+FL,Belle Isle Police,14,2026-11-12,6,6,8,place belle isle,https://transparency.flocksafety.com/belle-isle-fl-pd,Eyes On Flock
+GA,Mitchell County Sheriff,21,2026-11-13,13,14,8,county mitchell,https://transparency.flocksafety.com/mitchell-county-ga-so,Eyes On Flock
+GA,Rincon Police,13,2026-11-12,5,5,8,place rincon,https://transparency.flocksafety.com/rincon-ga-pd,Eyes On Flock
+IA,Storm Lake Police,25,2026-11-13,17,17,8,place storm lake,https://transparency.flocksafety.com/ia-storm-lake-pd,Eyes On Flock
+IL,Carlyle Police,9,2026-11-13,1,1,8,place carlyle,https://transparency.flocksafety.com/carlyle-il-pd,Eyes On Flock
+IL,Dwight Police,11,2026-11-13,3,3,8,place dwight,https://transparency.flocksafety.com/dwight-il-pd,Eyes On Flock
+IL,Morton Police,26,2026-11-12,18,18,8,place morton,https://transparency.flocksafety.com/morton-il-pd,Eyes On Flock
+IL,Rantoul Police,34,2026-11-12,26,27,8,place rantoul,https://transparency.flocksafety.com/rantoul-il-pd,Eyes On Flock
+IN,Whitestown Police,9,2026-11-13,1,1,8,place whitestown,https://transparency.flocksafety.com/whitestown-in-pd,Eyes On Flock
+MA,Grafton Police,12,2026-09-23,4,4,8,place grafton,https://transparency.flocksafety.com/grafton-ma-pd,Eyes On Flock
+NC,Angier Police,13,2026-11-13,5,5,8,place angier,https://transparency.flocksafety.com/angier-nc-pd,Eyes On Flock
+NC,Davidson Police,24,2026-11-12,16,18,8,place davidson,https://transparency.flocksafety.com/davidson-nc-pd,Eyes On Flock
+NC,Nashville Police,12,2026-11-13,4,4,8,place nashville,https://transparency.flocksafety.com/nashville-nc-pd-,Eyes On Flock
+NY,Camillus Police,8,2026-11-20,0,0,8,place camillus,https://transparency.flocksafety.com/camillus-townvillage-ny-pd,Max Intel
+OH,Bay Village Police,8,2026-11-12,0,0,8,place bay,https://transparency.flocksafety.com/bay-village-oh-pd,Eyes On Flock
+OH,Blue Ash Police,44,2026-11-13,36,42,8,place blue ash,https://transparency.flocksafety.com/blue-ash-oh-pd,Eyes On Flock
+OH,Golf Manor Police,8,2026-11-12,0,0,8,place golf manor,https://transparency.flocksafety.com/golf-manor-oh-pd,Eyes On Flock
+OH,Powell Police,14,2026-11-12,6,6,8,place powell,https://transparency.flocksafety.com/powell-oh-pd,Eyes On Flock
+PA,Mahoning Police,8,2026-11-13,0,0,8,place mahoning,https://transparency.flocksafety.com/mahoning-twp-pa-pd,Eyes On Flock
+SC,Lander University Police,8,2026-11-12,0,0,8,place lander university,https://transparency.flocksafety.com/lander-university-sc-pd,Eyes On Flock
+SC,Surfside Beach Police,14,2026-11-13,6,6,8,place surfside beach,https://transparency.flocksafety.com/surfside-beach-sc-pd,Eyes On Flock
+TX,Hallettsville Police,9,2026-11-12,1,3,8,place hallettsville,https://transparency.flocksafety.com/tx-hallettsville-pd,Eyes On Flock
+TX,Tarleton State University Police,8,2026-11-13,0,0,8,place tarleton state university,https://transparency.flocksafety.com/tarleton-state-university-tx-pd-,Eyes On Flock
+UT,Tooele City Police,8,2026-11-12,0,0,8,place tooele city,https://transparency.flocksafety.com/tooele-city-pd-ut,Eyes On Flock
+VA,Virginia Commonwealth University Police,8,2026-11-13,0,0,8,place virginia commonwealth university,https://transparency.flocksafety.com/virginia-commonwealth-university-va-pd,Eyes On Flock
+AL,Pine Hill Police,8,2026-11-12,1,1,7,place pine hill,https://transparency.flocksafety.com/pine-hill-al-pd,Eyes On Flock
+AZ,South Tucson Police,10,2026-09-23,3,4,7,place south tucson,https://transparency.flocksafety.com/south-tucson-az-pd,Eyes On Flock
+CA,Dixon Police,31,2026-11-13,24,24,7,place dixon,https://transparency.flocksafety.com/dixon-ca-pd,Eyes On Flock
+CA,Hollister Police,29,2026-11-12,22,22,7,place hollister,https://transparency.flocksafety.com/hollister-ca-pd,Eyes On Flock
+CA,Mill Valley Police,10,2026-11-13,3,5,7,place mill valley,https://transparency.flocksafety.com/mill-valley-ca-pd,Eyes On Flock
+CA,Monterey Park Police,34,2026-11-12,27,27,7,place monterey park,https://transparency.flocksafety.com/monterey-park-ca-pd,Eyes On Flock
+CA,Rio Vista Police,11,2026-11-13,4,4,7,place rio vista,https://transparency.flocksafety.com/rio-vista-ca-pd,Eyes On Flock
+FL,Oviedo Police,7,2026-08-26,0,1,7,place oviedo,https://transparency.flocksafety.com/oviedo-fl-pd,Eyes On Flock
+GA,Loganville Police,20,2026-11-13,13,13,7,place loganville,https://transparency.flocksafety.com/loganville-ga-pd,Eyes On Flock
+IL,Evergreen Park Police,56,2026-11-13,49,50,7,place evergreen park,https://transparency.flocksafety.com/evergreen-park-il-pd,Eyes On Flock
+IL,Marseilles Police,11,2026-11-12,4,4,7,place marseilles,https://transparency.flocksafety.com/marseilles-il-pd,Eyes On Flock
+IL,Paxton Police,8,2026-11-12,1,2,7,place paxton,https://transparency.flocksafety.com/paxton-il-pd-,Eyes On Flock
+MA,North Attleboro Police,7,2026-11-12,0,0,7,place north attleboro,https://transparency.flocksafety.com/north-attleboro-ma-pd,Eyes On Flock
+MN,Dayton Police,7,2026-11-12,0,0,7,place dayton,https://transparency.flocksafety.com/dayton-mn-pd,Eyes On Flock
+NC,Elizabethtown Police,10,2026-09-22,3,3,7,place elizabethtown,https://transparency.flocksafety.com/elizabethtown-nc-pd,Eyes On Flock
+NJ,Montgomery Police,7,2026-11-13,0,0,7,place montgomery,https://transparency.flocksafety.com/montgomery-twp-nj-pd,Eyes On Flock
+NY,Hamburg Police,7,2026-11-12,0,0,7,place hamburg,https://transparency.flocksafety.com/hamburg-town-ny-pd,Eyes On Flock
+OH,Evendale Police,20,2026-11-13,13,13,7,place evendale,https://transparency.flocksafety.com/evendale-oh-pd,Eyes On Flock
+OH,Paulding County Sheriff,14,2026-11-12,7,8,7,county paulding,https://transparency.flocksafety.com/paulding-county-oh-so,Eyes On Flock
+OH,Sheffield Village Police,16,2026-11-12,9,12,7,place sheffield,https://transparency.flocksafety.com/sheffield-village-oh-pd,Eyes On Flock
+OH,Youngstown Police,56,2026-11-13,49,50,7,place youngstown,https://transparency.flocksafety.com/youngstown-oh-pd,Eyes On Flock
+PA,Temple University Police,7,2026-11-12,0,0,7,place temple university,https://transparency.flocksafety.com/temple-university-campus-pa-pd,Eyes On Flock
+RI,Central Falls Police,10,2026-11-12,3,4,7,place central falls,https://transparency.flocksafety.com/central-falls-ri-pd,Eyes On Flock
+SC,Elloree Police,10,2026-11-12,3,3,7,place elloree,https://transparency.flocksafety.com/elloree-sc-pd,Eyes On Flock
+TX,Celina Police,49,2026-11-12,42,42,7,place celina,https://transparency.flocksafety.com/celina-tx-pd-,Eyes On Flock
+TX,Killeen Police,73,2026-11-13,66,69,7,place killeen,https://transparency.flocksafety.com/killeen-tx-pd,Eyes On Flock
+VA,Arlington County Sheriff,41,2026-09-04,34,43,7,county arlington,https://transparency.flocksafety.com/arlington-county-va-pd,Eyes On Flock
+WI,Altoona Police,11,2026-08-27,4,4,7,place altoona,https://transparency.flocksafety.com/altoona-wi-pd,Eyes On Flock
+CA,Atwater Police,8,2026-11-12,2,6,6,place atwater,https://transparency.flocksafety.com/atwater-ca-pd,Eyes On Flock
+CA,Carmel Police,6,2026-11-12,0,0,6,place carmel,https://transparency.flocksafety.com/carmel-ca-pd,Eyes On Flock
+CO,Monument Police,6,2026-11-13,0,0,6,place monument,https://transparency.flocksafety.com/monument-co-pd,Eyes On Flock
+GA,Bremen Police,14,2026-11-12,8,8,6,place bremen,https://transparency.flocksafety.com/bremen-ga-pd,Eyes On Flock
+GA,Roberta Police,6,2026-11-12,0,0,6,place roberta,https://transparency.flocksafety.com/roberta-ga-pd,Eyes On Flock
+IL,Beecher Police,10,2026-11-12,4,4,6,place beecher,https://transparency.flocksafety.com/beecher-il-pd,Eyes On Flock
+IL,Eureka Police,8,2026-11-12,2,2,6,place eureka,https://transparency.flocksafety.com/eureka-il-pd-,Eyes On Flock
+IL,La Salle Police,6,2026-11-20,0,0,6,place la salle,https://transparency.flocksafety.com/lasalle-il-pd-,Max Intel
+MI,East Lansing Police,8,2026-11-12,2,55,6,place east lansing,https://transparency.flocksafety.com/east-lansing-mi-pd,Eyes On Flock
+MI,Inkster Police,16,2026-11-12,10,10,6,place inkster,https://transparency.flocksafety.com/inkster-mi-pd,Eyes On Flock
+MI,Middleville Police,6,2026-11-13,0,0,6,place middleville,https://transparency.flocksafety.com/mi-village-of-middleville,Eyes On Flock
+MN,Champlin Police,6,2026-11-12,0,0,6,place champlin,https://transparency.flocksafety.com/champlin-mn-pd,Eyes On Flock
+MN,Prior Lake Police,18,2026-11-12,12,12,6,place prior lake,https://transparency.flocksafety.com/prior-lake-mn-pd,Eyes On Flock
+MN,Willmar Police,13,2026-11-13,7,7,6,place willmar,https://transparency.flocksafety.com/willmar-mn-pd,Eyes On Flock
+MO,St Charles City Police,6,2026-11-12,0,0,6,place st charles city,https://transparency.flocksafety.com/st-charles-city-mo-pd,Eyes On Flock
+NC,Mint Hill Police,20,2026-11-13,14,15,6,place mint hill,https://transparency.flocksafety.com/mint-hill-nc-pd,Eyes On Flock
+NC,Yancey County Sheriff,12,2026-11-12,6,6,6,county yancey,https://transparency.flocksafety.com/yancey-county-nc-so,Eyes On Flock
+OH,Bellefontaine Police,16,2026-11-13,10,11,6,place bellefontaine,https://transparency.flocksafety.com/bellefontaine-oh-pd,Eyes On Flock
+OH,Bratenahl Police,10,2026-11-12,4,4,6,place bratenahl,https://transparency.flocksafety.com/bratenahl-oh-pd,Eyes On Flock
+OH,Coshocton County Sheriff,6,2026-11-12,0,0,6,county coshocton,https://transparency.flocksafety.com/coshocton-county-oh-so,Eyes On Flock
+OH,Hubbard Police,6,2026-11-12,0,1,6,place hubbard,https://transparency.flocksafety.com/hubbard-oh-pd,Eyes On Flock
+OH,Metroparks Toledo Police,6,2026-11-20,0,0,6,place metroparks toledo,https://transparency.flocksafety.com/oh-metroparks-toledo,Max Intel
+OH,Minster Police,9,2026-11-12,3,3,6,place minster,https://transparency.flocksafety.com/minster-oh-pd,Eyes On Flock
+SC,Claflin University Police,6,2026-11-13,0,0,6,place claflin university,https://transparency.flocksafety.com/claflin-university-sc-pd,Eyes On Flock
+SC,Clover Police,7,2026-11-12,1,2,6,place clover,https://transparency.flocksafety.com/clover-sc-pd,Eyes On Flock
+SC,Tega Cay Police,9,2026-11-13,3,7,6,place tega cay,https://transparency.flocksafety.com/tega-cay-sc-pd,Eyes On Flock
+TX,Highland Park Police,11,2026-11-13,5,5,6,place highland park,https://transparency.flocksafety.com/highland-park-tx-pd,Eyes On Flock
+TX,Robstown Police,18,2026-11-13,12,12,6,place robstown,https://transparency.flocksafety.com/robstown-tx-pd,Eyes On Flock
+VA,Greensville County Sheriff,21,2026-11-12,15,15,6,county greensville,https://transparency.flocksafety.com/greensville-county-va-so,Eyes On Flock
+WA,Arlington Police,22,2026-11-12,16,16,6,place arlington,https://transparency.flocksafety.com/arlington-pd-wa,Eyes On Flock
+WA,Prosser Police,17,2026-11-13,11,11,6,place prosser,https://transparency.flocksafety.com/prosser-wa-pd,Eyes On Flock
+WI,University Of Madison Police,6,2026-10-14,0,0,6,place university of madison,https://transparency.flocksafety.com/university-of-wisconsin-madison-wi-pd,Eyes On Flock
+CA,Buena Park Police,18,2026-11-12,13,13,5,place buena park,https://transparency.flocksafety.com/buena-park-ca-pd,Eyes On Flock
+CA,Galt Police,30,2026-11-13,25,25,5,place galt,https://transparency.flocksafety.com/galt-ca-pd,Eyes On Flock
+CA,Lemoore Police,20,2026-11-12,15,15,5,place lemoore,https://transparency.flocksafety.com/city-of-lemoore-ca,Eyes On Flock
+CA,Tiburon Police,10,2026-11-12,5,5,5,place tiburon,https://transparency.flocksafety.com/tiburon-ca-pd,Eyes On Flock
+FL,Port Saint Joe Police,8,2026-11-13,3,3,5,place port st joe,https://transparency.flocksafety.com/port-saint-joe-fl-pd,Eyes On Flock
+IL,Channahon Police,11,2026-11-13,6,10,5,place channahon,https://transparency.flocksafety.com/channahon-il-pd,Eyes On Flock
+IL,Metropolis Police,9,2026-11-12,4,4,5,place metropolis,https://transparency.flocksafety.com/metropolis-il-pd,Eyes On Flock
+IL,Naperville Police,60,2026-11-12,55,62,5,place naperville,https://transparency.flocksafety.com/naperville-il-pd,Eyes On Flock
+IN,Winchester Police,13,2026-11-13,8,9,5,place winchester,https://transparency.flocksafety.com/winchester-in-pd,Eyes On Flock
+KS,Dodge City Police,21,2026-11-12,16,16,5,place dodge city,https://transparency.flocksafety.com/dodge-city-ks-pd,Eyes On Flock
+MI,Grand Beach/Michiana Police,5,2026-11-21,0,0,5,place grand beach michiana,https://transparency.flocksafety.com/grand-beachmichiana-mi-pd,Max Intel
+MO,Willard Police,19,2026-08-26,14,14,5,place willard,https://transparency.flocksafety.com/city-of-willard-mo-pd,Eyes On Flock
+NE,Kearney Police,31,2026-11-12,26,26,5,place kearney,https://transparency.flocksafety.com/kearney-ne-pd,Eyes On Flock
+NJ,Green Brook Police,5,2026-10-14,0,0,5,place green brook,https://transparency.flocksafety.com/green-brook-twp-nj-pd,Eyes On Flock
+NY,East Greenbush Police,5,2026-11-12,0,0,5,place east greenbush,https://transparency.flocksafety.com/east-greenbush-ny-pd,Eyes On Flock
+OH,Bryan Police,14,2026-11-12,9,9,5,place bryan,https://transparency.flocksafety.com/bryan-oh-pd,Eyes On Flock
+OH,Lithopolis Police,9,2026-11-12,4,4,5,place lithopolis,https://transparency.flocksafety.com/lithopolis-oh-pd,Eyes On Flock
+OH,Rossford Police,20,2026-11-12,15,15,5,place rossford,https://transparency.flocksafety.com/rossford-oh-pd,Eyes On Flock
+OH,University Heights Police,18,2026-11-12,13,13,5,place university heights,https://transparency.flocksafety.com/oh-university-heights-pd,Eyes On Flock
+SC,Eutawville Police,5,2026-11-12,0,0,5,place eutawville,https://transparency.flocksafety.com/eutawville-sc-pd,Eyes On Flock
+TX,Deer Park Police,11,2026-11-12,6,7,5,place deer park,https://transparency.flocksafety.com/deer-park-tx-pd,Eyes On Flock
+TX,Katy Police,45,2026-11-12,40,53,5,place katy,https://transparency.flocksafety.com/katy-tx-pd,Eyes On Flock
+VA,Bedford Police,14,2026-11-12,9,9,5,place bedford,https://transparency.flocksafety.com/bedford-va-pd,Eyes On Flock
+VA,Marion Police,8,2026-11-12,3,4,5,place marion,https://transparency.flocksafety.com/marion-va-pd,Eyes On Flock
+WA,Lakewood Police,58,2026-11-13,53,55,5,place lakewood,https://transparency.flocksafety.com/lakewood-wa-pd,Eyes On Flock
+WY,Glenrock Police,5,2026-11-12,0,0,5,place glenrock,https://transparency.flocksafety.com/glenrock-wy-pd,Eyes On Flock
+AR,Morrilton Police,7,2026-11-12,3,3,4,place morrilton,https://transparency.flocksafety.com/morrilton-ar-pd,Eyes On Flock
+AR,Russellville Police,24,2026-11-13,20,20,4,place russellville,https://transparency.flocksafety.com/russellville-ar-pd,Eyes On Flock
+CA,Lassen County Sheriff,11,2026-11-12,7,8,4,county lassen,https://transparency.flocksafety.com/lassen-county-so-ca,Eyes On Flock
+CA,Monrovia Police,24,2026-11-13,20,21,4,place monrovia,https://transparency.flocksafety.com/monrovia-ca-pd,Eyes On Flock
+CA,Napa Valley College Police,4,2026-11-21,0,0,4,place napa valley college,https://transparency.flocksafety.com/ca-napa-valley-college-campus,Max Intel
+CA,San Juan Bautista Police,9,2026-11-12,5,5,4,place san juan bautista,https://transparency.flocksafety.com/san-juan-bautista-ca-,Eyes On Flock
+CA,Winters Police,9,2026-11-12,5,5,4,place winters,https://transparency.flocksafety.com/winters-ca-pd-,Eyes On Flock
+CO,Eaton Police,8,2026-11-12,4,4,4,place eaton,https://transparency.flocksafety.com/eaton-co-pd,Eyes On Flock
+IA,Carlisle Police,5,2026-11-12,1,1,4,place carlisle,https://transparency.flocksafety.com/carlisle-ia-pd,Eyes On Flock
+ID,St Anthony Police,10,2026-11-12,6,6,4,place st anthony,https://transparency.flocksafety.com/st-anthony-id-pd-,Eyes On Flock
+IL,Bolingbrook Police,26,2026-11-13,22,36,4,place bolingbrook,https://transparency.flocksafety.com/bolingbrook-il-pd,Eyes On Flock
+IL,Casey Police,5,2026-11-13,1,1,4,place casey,https://transparency.flocksafety.com/casey-il-pd,Eyes On Flock
+IL,Itasca Police,17,2026-11-12,13,22,4,place itasca,https://transparency.flocksafety.com/itasca-il-pd,Eyes On Flock
+IL,Lombard Police,20,2026-11-13,16,19,4,place lombard,https://transparency.flocksafety.com/lombard-il-pd,Eyes On Flock
+IL,Wilmington Police,8,2026-11-12,4,4,4,place wilmington,https://transparency.flocksafety.com/wilmington-il-pd,Eyes On Flock
+IL,Woodstock Police,19,2026-11-13,15,15,4,place woodstock,https://transparency.flocksafety.com/woodstock-il-pd,Eyes On Flock
+KY,Eminence Police,4,2026-11-12,0,0,4,place eminence,https://transparency.flocksafety.com/eminence-ky-pd,Eyes On Flock
+MI,Holland Police,22,2026-11-13,18,18,4,place holland,https://transparency.flocksafety.com/holland-mi-pd,Eyes On Flock
+MI,Sumpter Township Police,4,2026-11-12,0,0,4,place sumpter,https://transparency.flocksafety.com/sumpter-twp-mi-pd,Eyes On Flock
+MN,Corcoran Police,9,2026-11-12,5,6,4,place corcoran,https://transparency.flocksafety.com/corcoran-mn-pd,Eyes On Flock
+MN,Lakes Area Police,4,2026-11-13,0,0,4,place lakes area,https://transparency.flocksafety.com/lakes-area-mn-pd,Eyes On Flock
+NC,Connelley Springs Police,4,2026-11-12,0,0,4,place connelley springs,https://transparency.flocksafety.com/town-of-connelley-springs-nc,Eyes On Flock
+NC,Whiteville Police,9,2026-11-13,5,5,4,place whiteville,https://transparency.flocksafety.com/whiteville-nc-pd,Eyes On Flock
+NM,Espanola Police,18,2026-11-13,14,16,4,place espanola,https://transparency.flocksafety.com/espanola-nm-pd,Eyes On Flock
+NY,Tompkins County Sheriff,30,2026-05-13,26,28,4,county tompkins,https://transparency.flocksafety.com/tompkins-county-ny-so,Eyes On Flock
+NY,Trumansburg Village Police,4,2026-11-13,0,0,4,place trumansburg,https://transparency.flocksafety.com/trumansburg-village-ny-pd,Eyes On Flock
+OH,Brimfield Township Police,4,2026-11-12,0,0,4,place brimfield,https://transparency.flocksafety.com/brimfield-township-oh-pd,Eyes On Flock
+OH,Fremont Police,10,2026-11-12,6,6,4,place fremont,https://transparency.flocksafety.com/fremont-oh-pd,Eyes On Flock
+OH,Louisville Police,8,2026-11-13,4,4,4,place louisville,https://transparency.flocksafety.com/louisville-oh-pd,Eyes On Flock
+OH,Loveland Police,10,2026-11-12,6,6,4,place loveland,https://transparency.flocksafety.com/loveland-oh-pd,Eyes On Flock
+OH,Madeira Police,21,2026-11-12,17,17,4,place madeira,https://transparency.flocksafety.com/madeira-oh-pd,Eyes On Flock
+OH,Oregon Police,12,2026-11-12,8,8,4,place oregon,https://transparency.flocksafety.com/oregon-oh-pd,Eyes On Flock
+OR,Sunriver Police,4,2026-11-12,0,0,4,place sunriver,https://transparency.flocksafety.com/sunriver-or-pd,Eyes On Flock
+OR,Winston Police,5,2026-11-12,1,1,4,place winston,https://transparency.flocksafety.com/winston-or-pd,Eyes On Flock
+RI,East Providence Police,22,2026-11-12,18,20,4,place east providence,https://transparency.flocksafety.com/east-providence-ri-pd,Eyes On Flock
+SC,Landrum Police,7,2026-11-12,3,3,4,place landrum,https://transparency.flocksafety.com/landrum-sc-pd,Eyes On Flock
+TX,Baytown Police,72,2026-11-12,68,73,4,place baytown,https://transparency.flocksafety.com/baytown-tx-pd,Eyes On Flock
+TX,Forest Hill Police,9,2026-11-12,5,5,4,place forest hill,https://transparency.flocksafety.com/forest-hill-tx-pd,Eyes On Flock
+TX,Groesbeck Police,8,2026-11-13,4,4,4,place groesbeck,https://transparency.flocksafety.com/groesbeck-tx-pd-,Eyes On Flock
+TX,Heath Police,28,2026-11-12,24,24,4,place heath,https://transparency.flocksafety.com/heath-tx-dps,Eyes On Flock
+VA,Charlotte County Sheriff,5,2026-11-12,1,2,4,county charlotte,https://transparency.flocksafety.com/charlotte-county-va-so,Eyes On Flock
+VA,Dinwiddie County Sheriff,13,2026-11-12,9,11,4,county dinwiddie,https://transparency.flocksafety.com/dinwiddie-county-va-so,Eyes On Flock
+VA,South Hill Police,8,2026-11-12,4,5,4,place south hill,https://transparency.flocksafety.com/south-hill-va-pd,Eyes On Flock
+VA,York County Sheriff,42,2026-11-12,38,44,4,county york,https://transparency.flocksafety.com/york-county-va-so,Eyes On Flock
+WA,East Wenatchee Police,14,2026-11-12,10,10,4,place east wenatchee,https://transparency.flocksafety.com/east-wenatchee-wa-pd,Eyes On Flock
+WA,Edmonds Police,19,2026-05-13,15,15,4,place edmonds,https://transparency.flocksafety.com/edmonds-wa-pd,Eyes On Flock
+WI,Appleton Police,20,2026-06-28,16,31,4,place appleton,https://transparency.flocksafety.com/appleton-wi-pd,Eyes On Flock
+WI,Stoughton Police,4,2026-11-12,0,1,4,place stoughton,https://transparency.flocksafety.com/stoughton-wi-pd,Eyes On Flock
+CA,Atherton Police,53,2026-11-12,50,53,3,place atherton,https://transparency.flocksafety.com/atherton-ca-pd,Eyes On Flock
+CA,Belvedere Police,6,2026-11-12,3,3,3,place belvedere,https://transparency.flocksafety.com/belvedere-ca-pd,Eyes On Flock
+CA,Brawley Police,41,2026-11-12,38,43,3,place brawley,https://transparency.flocksafety.com/brawley-ca-pd,Eyes On Flock
+CA,Brisbane Police,16,2026-11-12,13,13,3,place brisbane,https://transparency.flocksafety.com/brisbane-ca-pd,Eyes On Flock
+CA,Foothill-DeAnza Police,3,2026-11-12,0,0,3,place foothill deanza,https://transparency.flocksafety.com/foothilldeanza-ca-pd,Eyes On Flock
+CA,Indio Police,72,2026-11-12,69,80,3,place indio,https://transparency.flocksafety.com/indio-ca-pd,Eyes On Flock
+CA,La Verne Police,20,2026-11-12,17,17,3,place la verne,https://transparency.flocksafety.com/la-verne-ca-pd,Eyes On Flock
+CA,Los Altos Police,26,2026-11-12,23,25,3,place los altos,https://transparency.flocksafety.com/los-altos-ca-pd,Eyes On Flock
+CA,Marina Police,36,2026-11-12,33,33,3,place marina,https://transparency.flocksafety.com/marina-ca-pd,Eyes On Flock
+CA,Port Hueneme Police,10,2026-11-12,7,7,3,place port hueneme,https://transparency.flocksafety.com/port-hueneme-ca-pd,Eyes On Flock
+CA,Truckee Police,26,2026-11-13,23,23,3,place truckee,https://transparency.flocksafety.com/truckee-ca-pd,Eyes On Flock
+CO,Fort Lewis College Police,3,2026-09-04,0,0,3,place fort lewis college,https://transparency.flocksafety.com/co-fort-lewis-college-pd,Eyes On Flock
+CO,Fountain Police,25,2026-11-12,22,31,3,place fountain,https://transparency.flocksafety.com/fountain-co-pd,Eyes On Flock
+CO,Mountain Village Police,3,2026-11-12,0,0,3,place mountain,https://transparency.flocksafety.com/mountain-village-pd-co,Eyes On Flock
+CO,Timnath Police,7,2026-11-12,4,4,3,place timnath,https://transparency.flocksafety.com/timnath-co-pd,Eyes On Flock
+FL,Lynn Haven Police,3,2026-11-12,0,0,3,place lynn haven,https://transparency.flocksafety.com/lynn-haven-fl-pd,Eyes On Flock
+FL,Mount Dora Police,10,2026-11-13,7,7,3,place mount dora,https://transparency.flocksafety.com/mount-dora-fl-pd,Eyes On Flock
+GA,Banks County Sheriff,20,2026-11-12,17,17,3,county banks,https://transparency.flocksafety.com/banks-county-ga-so,Eyes On Flock
+GA,Dalton Police,13,2026-11-12,10,13,3,place dalton,https://transparency.flocksafety.com/dalton-ga-pd,Eyes On Flock
+GA,Ellijay Police,7,2026-11-12,4,4,3,place ellijay,https://transparency.flocksafety.com/ellijay-ga-pd,Eyes On Flock
+GA,Euharlee Police,14,2026-11-12,11,11,3,place euharlee,https://transparency.flocksafety.com/euharlee-ga-pd,Eyes On Flock
+GA,Hiawassee Police,3,2026-11-12,0,0,3,place hiawassee,https://transparency.flocksafety.com/hiawassee-ga-pd,Eyes On Flock
+GA,Lovejoy Police,6,2026-11-12,3,4,3,place lovejoy,https://transparency.flocksafety.com/lovejoy-ga-pd,Eyes On Flock
+IA,Earlham Police,5,2026-11-12,2,2,3,place earlham,https://transparency.flocksafety.com/earlham-ia-pd,Eyes On Flock
+IA,Johnston Police,22,2026-11-12,19,19,3,place johnston,https://transparency.flocksafety.com/johnston-ia-pd,Eyes On Flock
+IA,Polk County Conservation Sheriff,3,2026-11-12,0,0,3,county polk county conservation,https://transparency.flocksafety.com/polk-county-conservation-ia,Eyes On Flock
+IL,Bloomingdale Police,16,2026-11-13,13,17,3,place bloomingdale,https://transparency.flocksafety.com/village-of-bloomingdale-il-pd,Eyes On Flock
+IL,Blue Island Police,14,2026-11-12,11,11,3,place blue island,https://transparency.flocksafety.com/blue-island-il-pd,Eyes On Flock
+IL,Breese Police,5,2026-11-12,2,2,3,place breese,https://transparency.flocksafety.com/breese-il-pd,Eyes On Flock
+IL,Evanston Police,6,2026-02-25,3,8,3,place evanston,https://transparency.flocksafety.com/evanston-il-pd,Eyes On Flock
+IL,Glendale Heights Police,27,2026-11-12,24,27,3,place glendale heights,https://transparency.flocksafety.com/glendale-heights-il-pd,Eyes On Flock
+IL,Hanover Park Police,11,2026-11-12,8,9,3,place hanover park,https://transparency.flocksafety.com/hanover-park-il-pd-,Eyes On Flock
+IL,Lake Bluff Police,6,2026-11-12,3,3,3,place lake bluff,https://transparency.flocksafety.com/lake-bluff-il-pd-,Eyes On Flock
+IL,Pingree Grove Police,14,2026-11-13,11,11,3,place pingree grove,https://transparency.flocksafety.com/village-of-pingree-grove-il-pd,Eyes On Flock
+IL,Round Lake Park Police,6,2026-11-13,3,3,3,place round lake park,https://transparency.flocksafety.com/round-lake-park-il-pd,Eyes On Flock
+IL,Wauconda Police,3,2026-11-13,0,0,3,place wauconda,https://transparency.flocksafety.com/wauconda-il-pd,Eyes On Flock
+IL,Woodridge Police,23,2026-11-12,20,34,3,place woodridge,https://transparency.flocksafety.com/woodridge-il-pd,Eyes On Flock
+IN,Cedar Lake Police,4,2026-11-12,1,3,3,place cedar lake,https://transparency.flocksafety.com/cedar-lake-in-pd,Eyes On Flock
+IN,Delphi Police,5,2026-11-12,2,2,3,place delphi,https://transparency.flocksafety.com/delphi-in-pd,Eyes On Flock
+IN,Jennings County Sheriff,8,2026-11-12,5,6,3,county jennings,https://transparency.flocksafety.com/jennings-county-in-so,Eyes On Flock
+IN,Milton Police,3,2026-11-12,0,0,3,place milton,https://transparency.flocksafety.com/milton-in-pd,Eyes On Flock
+KS,Norton Police,4,2026-11-12,1,1,3,place norton,https://transparency.flocksafety.com/norton-ks-pd,Eyes On Flock
+KS,Parsons Police,5,2026-11-12,2,2,3,place parsons,https://transparency.flocksafety.com/parsons-ks-pd,Eyes On Flock
+KY,Ashland Police,12,2026-11-12,9,9,3,place ashland,https://transparency.flocksafety.com/ashland-ky-pd,Eyes On Flock
+KY,Radcliff Police,17,2026-11-12,14,14,3,place radcliff,https://transparency.flocksafety.com/radcliff-ky-pd,Eyes On Flock
+MA,Fairhaven Police,6,2026-11-12,3,3,3,place fairhaven,https://transparency.flocksafety.com/fairhaven-ma-pd,Eyes On Flock
+MI,Wolverine Lake Police,3,2026-11-12,0,0,3,place wolverine lake,https://transparency.flocksafety.com/wolverine-lake-mi-pd,Eyes On Flock
+MN,Sartell Police,8,2026-11-13,5,5,3,place sartell,https://transparency.flocksafety.com/sartell-mn-pd,Eyes On Flock
+MN,West Hennepin Police,3,2026-11-13,0,0,3,place west hennepin,https://transparency.flocksafety.com/west-hennepin-mn-public-safety-department,Eyes On Flock
+MO,Excelsior Springs Police,16,2026-11-12,13,13,3,place excelsior springs,https://transparency.flocksafety.com/excelsior-springs-mo-pd,Eyes On Flock
+MO,Kearney Police,14,2026-11-13,11,11,3,place kearney,https://transparency.flocksafety.com/kearney-mo-pd,Eyes On Flock
+NC,App State University Police,3,2026-11-13,0,0,3,place app state university,https://transparency.flocksafety.com/app-state-university-nc-pd,Eyes On Flock
+NC,Kure Beach Police,6,2026-11-13,3,3,3,place kure beach,https://transparency.flocksafety.com/kure-beach-nc-pd,Eyes On Flock
+NC,Locust Police,8,2026-11-12,5,5,3,place locust,https://transparency.flocksafety.com/locust-nc-pd,Eyes On Flock
+NC,Long View Police,4,2026-11-12,1,1,3,place long view,https://transparency.flocksafety.com/long-view-nc-pd,Eyes On Flock
+NC,Roanoke Rapids Police,16,2026-11-12,13,13,3,place roanoke rapids,https://transparency.flocksafety.com/roanoke-rapids-nc-pd,Eyes On Flock
+NC,Sharpsburg Police,3,2026-11-12,0,2,3,place sharpsburg,https://transparency.flocksafety.com/sharpsburg-nc-pd,Eyes On Flock
+NC,St. Pauls Police,4,2026-11-12,1,1,3,place st pauls,https://transparency.flocksafety.com/st-pauls-nc-pd,Eyes On Flock
+OH,Amherst Police,12,2026-11-12,9,9,3,place amherst,https://transparency.flocksafety.com/amherst-oh-pd,Eyes On Flock
+OH,Arcanum Police,5,2026-11-13,2,2,3,place arcanum,https://transparency.flocksafety.com/arcanum-oh-pd,Eyes On Flock
+OH,Boston Heights Police,8,2026-11-13,5,6,3,place boston heights,https://transparency.flocksafety.com/boston-heights-oh-pd,Eyes On Flock
+OH,Brewster Police,7,2026-11-13,4,5,3,place brewster,https://transparency.flocksafety.com/brewster-oh-pd,Eyes On Flock
+OH,Fairfax Police,6,2026-11-13,3,4,3,place fairfax,https://transparency.flocksafety.com/fairfax-oh-pd,Eyes On Flock
+OH,Genoa Police,3,2026-11-12,0,0,3,place genoa,https://transparency.flocksafety.com/genoa-township-oh-pd-,Eyes On Flock
+OH,Monroeville Police,8,2026-11-12,5,5,3,place monroeville,https://transparency.flocksafety.com/monroeville-oh-pd,Eyes On Flock
+OH,Olmsted Falls Police,8,2026-11-12,5,5,3,place olmsted falls,https://transparency.flocksafety.com/olmsted-falls-oh-pd,Eyes On Flock
+OH,Pierce Township Police,3,2026-11-12,0,0,3,place pierce,https://transparency.flocksafety.com/pierce-township-oh-pd,Eyes On Flock
+OH,Plain City Police,5,2026-11-12,2,2,3,place plain city,https://transparency.flocksafety.com/plain-city-oh-pd,Eyes On Flock
+OH,Port Clinton Police,11,2026-11-12,8,8,3,place port clinton,https://transparency.flocksafety.com/port-clinton-oh-pd,Eyes On Flock
+OH,Trenton Police,11,2026-11-12,8,8,3,place trenton,https://transparency.flocksafety.com/trenton-oh-pd,Eyes On Flock
+OH,Upper Arlington Police,20,2026-11-12,17,19,3,place upper arlington,https://transparency.flocksafety.com/upper-arlington-oh-pd,Eyes On Flock
+OH,Zanesville Police,17,2026-11-12,14,14,3,place zanesville,https://transparency.flocksafety.com/zanesville-oh-pd,Eyes On Flock
+RI,North Kingstown Police,13,2026-10-14,10,10,3,place north kingstown,https://transparency.flocksafety.com/north-kingstown-ri-pd,Eyes On Flock
+RI,Pawtucket Police,22,2026-11-12,19,27,3,place pawtucket,https://transparency.flocksafety.com/pawtucket-ri-pd,Eyes On Flock
+RI,Rhode Island College Police,3,2026-11-12,0,0,3,place rhode island college,https://transparency.flocksafety.com/rhode-island-college-campus-ri-pd,Eyes On Flock
+SC,Loris Police,4,2026-11-12,1,1,3,place loris,https://transparency.flocksafety.com/loris-sc-pd,Eyes On Flock
+SC,Union County Sheriff,22,2026-11-12,19,19,3,county union,https://transparency.flocksafety.com/union-county-sc-so,Eyes On Flock
+SD,Madison Police,23,2026-11-12,20,21,3,place madison,https://transparency.flocksafety.com/madison-sd-pd-,Eyes On Flock
+TX,Aransas Pass Police,10,2026-09-18,7,7,3,place aransas pass,https://transparency.flocksafety.com/aransas-pass-tx-pd,Eyes On Flock
+TX,Morgan's Point Police,4,2026-11-12,1,1,3,place morgans point,https://transparency.flocksafety.com/morgans-point-pd-tx,Eyes On Flock
+VA,Altavista Police,7,2026-11-12,4,4,3,place altavista,https://transparency.flocksafety.com/altavista-va-pd,Eyes On Flock
+VA,Brookneal Police,4,2026-11-12,1,1,3,place brookneal,https://transparency.flocksafety.com/brookneal-va-pd,Eyes On Flock
+VA,Goochland County Sheriff,11,2026-11-12,8,9,3,county goochland,https://transparency.flocksafety.com/goochland-county-va-so,Eyes On Flock
+VA,Hurt Police,6,2026-11-13,3,3,3,place hurt,https://transparency.flocksafety.com/hurt-va-pd,Eyes On Flock
+VA,King William County Sheriff,8,2026-11-12,5,5,3,county king william,https://transparency.flocksafety.com/king-william-county-va-so,Eyes On Flock
+VA,Shenandoah Police,4,2026-08-20,1,1,3,place shenandoah,https://transparency.flocksafety.com/shenandoah-va-pd,Eyes On Flock
+VA,Tappahannock Police,6,2026-11-12,3,3,3,place tappahannock,https://transparency.flocksafety.com/tappahannock-va-pd,Eyes On Flock
+WA,Sumner Police,12,2026-11-12,9,13,3,place sumner,https://transparency.flocksafety.com/sumner-wa-pd,Eyes On Flock
+WI,Muskego Police,9,2026-11-12,6,6,3,place muskego,https://transparency.flocksafety.com/muskego-wi-pd,Eyes On Flock
+WI,Saint Francis Police,5,2026-11-12,2,2,3,place st francis,https://transparency.flocksafety.com/saint-francis-wi-pd,Eyes On Flock
+AL,Huntsville Airport Police,2,2026-11-12,0,0,2,place huntsville airport,https://transparency.flocksafety.com/huntsville-airport-al-pd,Eyes On Flock
+AL,Moundville Police,2,2026-11-12,0,0,2,place moundville,https://transparency.flocksafety.com/moundville-al-pd,Eyes On Flock
+AR,Marshall Police,2,2026-11-12,0,0,2,place marshall,https://transparency.flocksafety.com/marshall-ar-pd,Eyes On Flock
+AZ,Chino Valley Police,6,2026-11-12,4,4,2,place chino valley,https://transparency.flocksafety.com/chino-valley-az-pd,Eyes On Flock
+AZ,Florence Police,5,2026-11-12,3,3,2,place florence,https://transparency.flocksafety.com/florence-az-pd,Eyes On Flock
+AZ,Payson Police,18,2026-10-14,16,17,2,place payson,https://transparency.flocksafety.com/payson-az-pd,Eyes On Flock
+CA,Arcadia Police,51,2026-11-12,49,51,2,place arcadia,https://transparency.flocksafety.com/arcadia-ca-pd,Eyes On Flock
+CA,Belmont Police,10,2026-11-12,8,8,2,place belmont,https://transparency.flocksafety.com/belmont-ca-pd,Eyes On Flock
+CA,Claremont Police,6,2026-11-12,4,22,2,place claremont,https://transparency.flocksafety.com/claremont-ca-pd,Eyes On Flock
+CA,Covina Police,26,2026-11-12,24,24,2,place covina,https://transparency.flocksafety.com/covina-ca-pd,Eyes On Flock
+CA,El Segundo Police,17,2026-11-13,15,28,2,place el segundo,https://transparency.flocksafety.com/el-segundo-ca-pd,Eyes On Flock
+CA,Glendale Police,88,2026-11-12,86,87,2,place glendale,https://transparency.flocksafety.com/glendale-ca-pd,Eyes On Flock
+CA,Lincoln Police,23,2026-11-12,21,21,2,place lincoln,https://transparency.flocksafety.com/lincoln-ca-pd,Eyes On Flock
+CA,Monterey Police,36,2026-11-12,34,34,2,place monterey,https://transparency.flocksafety.com/monterey-ca-pd,Eyes On Flock
+CA,Oakley Police,6,2026-11-13,4,7,2,place oakley,https://transparency.flocksafety.com/oakley-ca-pd,Eyes On Flock
+CA,San Francisco Police,475,2026-11-12,473,512,2,place san francisco,https://transparency.flocksafety.com/san-francisco-ca-pd,Eyes On Flock
+CO,Granby Police,6,2026-11-12,4,4,2,place granby,https://transparency.flocksafety.com/granby-co-pd,Eyes On Flock
+CO,Hayden Police,2,2026-11-12,0,0,2,place hayden,https://transparency.flocksafety.com/hayden-co-pd,Eyes On Flock
+CO,Vail Police,5,2026-11-12,3,6,2,place vail,https://transparency.flocksafety.com/vail-co-pd,Eyes On Flock
+CT,Manchester Police,18,2026-11-12,16,19,2,place manchester,https://transparency.flocksafety.com/manchester-ct-pd,Eyes On Flock
+CT,Putnam Police,7,2026-11-13,5,5,2,place putnam,https://transparency.flocksafety.com/putnam-ct-pd,Eyes On Flock
+DE,Clayton Police,4,2026-11-13,2,2,2,place clayton,https://transparency.flocksafety.com/clayton-de-pd,Eyes On Flock
+FL,Fernandina Beach Police,4,2026-09-04,2,2,2,place fernandina beach,https://transparency.flocksafety.com/fernandina-beach-fl-pd,Eyes On Flock
+FL,Jupiter Inlet Colony Police,2,2026-11-12,0,0,2,place jupiter inlet colony,https://transparency.flocksafety.com/jupiter-inlet-colony-fl-pd,Eyes On Flock
+GA,Blairsville Police,2,2026-11-12,0,0,2,place blairsville,https://transparency.flocksafety.com/blairsville-ga-pd,Eyes On Flock
+GA,Burke County Sheriff,9,2026-11-12,7,7,2,county burke,https://transparency.flocksafety.com/burke-county-ga-so,Eyes On Flock
+GA,Franklin Springs Police,4,2026-11-13,2,2,2,place franklin springs,https://transparency.flocksafety.com/franklin-springs-ga-pd-,Eyes On Flock
+GA,Lamar County Sheriff,6,2026-11-12,4,4,2,county lamar,https://transparency.flocksafety.com/lamar-county-ga-so,Eyes On Flock
+GA,Rossville Police,3,2026-06-01,1,1,2,place rossville,https://transparency.flocksafety.com/rossville-ga-pd,Eyes On Flock
+IA,Clear Lake Police,11,2026-11-12,9,10,2,place clear lake,https://transparency.flocksafety.com/clear-lake-ia-pd,Eyes On Flock
+IA,Dubuque Police,22,2026-11-12,20,30,2,place dubuque,https://transparency.flocksafety.com/dubuque-ia-pd,Eyes On Flock
+IA,Mar Mac Police,2,2026-11-12,0,0,2,place mar mac,https://transparency.flocksafety.com/mar-mac-ia-pd,Eyes On Flock
+IA,North Liberty Police,12,2026-10-14,10,10,2,place north liberty,https://transparency.flocksafety.com/north-liberty-ia-pd,Eyes On Flock
+IA,Polk City Police,5,2026-11-12,3,3,2,place polk city,https://transparency.flocksafety.com/polk-city-ia-pd,Eyes On Flock
+IA,West Burlington Police,6,2026-11-13,4,4,2,place west burlington,https://transparency.flocksafety.com/west-burlington-ia-pd,Eyes On Flock
+ID,Idaho Falls Police,20,2026-11-12,18,21,2,place idaho falls,https://transparency.flocksafety.com/idaho-falls-id-pd,Eyes On Flock
+IL,Berwyn Police,35,2026-11-13,33,35,2,place berwyn,https://transparency.flocksafety.com/berwyn-il-pd,Eyes On Flock
+IL,Dekalb Police,9,2026-11-12,7,24,2,place dekalb,https://transparency.flocksafety.com/dekalb-il-pd,Eyes On Flock
+IL,Geneseo Police,4,2026-11-12,2,2,2,place geneseo,https://transparency.flocksafety.com/geneseo-il-pd-,Eyes On Flock
+IL,Herrin Police,12,2026-11-12,10,10,2,place herrin,https://transparency.flocksafety.com/herrin-il-pd,Eyes On Flock
+IL,Hinckley Police,7,2026-11-13,5,5,2,place hinckley,https://transparency.flocksafety.com/hinckley-il-pd,Eyes On Flock
+IL,Lake Zurich Police,6,2026-11-12,4,5,2,place lake zurich,https://transparency.flocksafety.com/lake-zurich-il-pd,Eyes On Flock
+IL,New Lenox Police,22,2026-11-13,20,20,2,place new lenox,https://transparency.flocksafety.com/new-lenox-il-pd,Eyes On Flock
+IL,Palos Park Police,7,2026-11-12,5,6,2,place palos park,https://transparency.flocksafety.com/palos-park-il-pd,Eyes On Flock
+IL,Roselle Police,12,2026-11-12,10,13,2,place roselle,https://transparency.flocksafety.com/roselle-il-pd-,Eyes On Flock
+IL,Sterling Police,11,2026-11-12,9,9,2,place sterling,https://transparency.flocksafety.com/sterling-il-pd,Eyes On Flock
+IL,West Chicago Police,18,2026-11-12,16,18,2,place west chicago,https://transparency.flocksafety.com/west-chicago-il-pd,Eyes On Flock
+IN,Bremen Police,5,2026-11-12,3,3,2,place bremen,https://transparency.flocksafety.com/bremen-in-pd,Eyes On Flock
+IN,Greencastle Police,4,2026-11-12,2,2,2,place greencastle,https://transparency.flocksafety.com/greencastle-in-pd,Eyes On Flock
+IN,Martinsville Police,6,2026-11-13,4,5,2,place martinsville,https://transparency.flocksafety.com/martinsville-in-pd,Eyes On Flock
+IN,Vanderburgh County Sheriff,48,2026-11-13,46,88,2,county vanderburgh,https://transparency.flocksafety.com/vanderburgh-county-in-so-,Eyes On Flock
+KS,Lindsborg Police,3,2026-11-12,1,1,2,place lindsborg,https://transparency.flocksafety.com/lindsborg-ks-pd,Eyes On Flock
+KS,Medicine Lodge Police,6,2026-11-12,4,4,2,place medicine lodge,https://transparency.flocksafety.com/medicine-lodge-ks-pd,Eyes On Flock
+KS,Pittsburg Police,32,2026-11-12,30,30,2,place pittsburg,https://transparency.flocksafety.com/pittsburg-ks-pd,Eyes On Flock
+KY,Bellevue Police,8,2026-11-13,6,6,2,place bellevue,https://transparency.flocksafety.com/bellevue-ky-pd,Eyes On Flock
+KY,Lawrenceburg Police,4,2026-11-12,2,2,2,place lawrenceburg,https://transparency.flocksafety.com/lawrenceburg-ky-pd,Eyes On Flock
+KY,Mayfield Police,4,2026-11-13,2,2,2,place mayfield,https://transparency.flocksafety.com/mayfield-ky-pd,Eyes On Flock
+MA,Groton Police,6,2026-09-04,4,4,2,place groton,https://transparency.flocksafety.com/groton-ma-pd,Eyes On Flock
+MA,Malden Police,12,2026-11-13,10,10,2,place malden,https://transparency.flocksafety.com/malden-ma-pd,Eyes On Flock
+MA,Wakefield Police,5,2026-10-14,3,5,2,place wakefield,https://transparency.flocksafety.com/wakefield-ma-pd,Eyes On Flock
+MI,Charlotte Police,8,2026-11-13,6,6,2,place charlotte,https://transparency.flocksafety.com/charlotte-mi-pd,Eyes On Flock
+MI,Marine City Police,2,2026-11-12,0,0,2,place marine city,https://transparency.flocksafety.com/marine-city-mi-pd,Eyes On Flock
+MI,Milan Police,5,2026-11-13,3,3,2,place milan,https://transparency.flocksafety.com/milan-mi-pd,Eyes On Flock
+MN,Alexandria Police,11,2026-11-12,9,9,2,place alexandria,https://transparency.flocksafety.com/alexandria-mn-pd,Eyes On Flock
+MN,Mounds View Police,10,2026-11-12,8,10,2,place mounds view,https://transparency.flocksafety.com/mounds-view-mn-pd,Eyes On Flock
+MN,Wayzata Police,11,2026-11-12,9,10,2,place wayzata,https://transparency.flocksafety.com/wayzata-mn-pd,Eyes On Flock
+MO,Grain Valley Police,12,2026-11-12,10,10,2,place grain valley,https://transparency.flocksafety.com/grain-valley-mo-pd,Eyes On Flock
+MO,Oak Grove Police,7,2026-11-12,5,5,2,place oak grove,https://transparency.flocksafety.com/oak-grove-mo-pd,Eyes On Flock
+MO,Palmyra Police,7,2026-11-12,5,5,2,place palmyra,https://transparency.flocksafety.com/palmyra-mo-pd,Eyes On Flock
+MO,Platte City Police,5,2026-11-12,3,4,2,place platte city,https://transparency.flocksafety.com/platte-city-mo-pd,Eyes On Flock
+MS,Crystal Springs Police,10,2026-11-12,8,11,2,place crystal springs,https://transparency.flocksafety.com/crystal-springs-ms-pd,Eyes On Flock
+NC,Avery County Sheriff,8,2026-11-12,6,9,2,county avery,https://transparency.flocksafety.com/avery-county-nc-so,Eyes On Flock
+NC,Sugar Mountain Police,2,2026-11-12,0,1,2,place sugar mountain,https://transparency.flocksafety.com/sugar-mountain-nc-pd,Eyes On Flock
+NC,Transylvania County Sheriff,13,2026-11-12,11,11,2,county transylvania,https://transparency.flocksafety.com/transylvania-county-nc-so,Eyes On Flock
+NM,Bloomfield Police,10,2026-11-13,8,8,2,place bloomfield,https://transparency.flocksafety.com/bloomfield-nm-pd,Eyes On Flock
+NY,Cayuga Heights Police,2,2026-11-12,0,0,2,place cayuga heights,https://transparency.flocksafety.com/cayuga-heights-village-ny-pd,Eyes On Flock
+NY,Sag Harbor Village Police,2,2026-11-12,0,0,2,place sag harbor,https://transparency.flocksafety.com/sag-harbor-village-ny-pd,Eyes On Flock
+OH,Huron Police,8,2026-11-12,6,6,2,place huron,https://transparency.flocksafety.com/huron-oh-pd,Eyes On Flock
+OH,Milford Police,10,2026-11-13,8,8,2,place milford,https://transparency.flocksafety.com/oh-milford-pd,Eyes On Flock
+OH,New Albany Police,14,2026-11-12,12,12,2,place new albany,https://transparency.flocksafety.com/new-albany-oh-pd,Eyes On Flock
+OH,Newark Police,26,2026-11-12,24,26,2,place newark,https://transparency.flocksafety.com/newark-oh-pd,Eyes On Flock
+OH,Norwalk Police,8,2026-11-13,6,6,2,place norwalk,https://transparency.flocksafety.com/norwalk-oh-pd,Eyes On Flock
+OH,Sidney Police,19,2026-11-12,17,17,2,place sidney,https://transparency.flocksafety.com/sidney-oh-pd,Eyes On Flock
+OH,Warren Police,21,2026-11-12,19,20,2,place warren,https://transparency.flocksafety.com/warren-oh-pd,Eyes On Flock
+OK,Duncan Police,15,2026-11-12,13,13,2,place duncan,https://transparency.flocksafety.com/duncan-ok-pd,Eyes On Flock
+OR,Grants Pass Police,7,2026-11-12,5,5,2,place grants pass,https://transparency.flocksafety.com/grants-pass-or-pd,Eyes On Flock
+PA,Sugar Notch Borough Police,2,2026-11-12,0,0,2,county sugar notch,https://transparency.flocksafety.com/sugar-notch-borough-pa-pd,Eyes On Flock
+SC,Lexington Police,11,2026-11-13,9,9,2,place lexington,https://transparency.flocksafety.com/lexington-sc-pd,Eyes On Flock
+SC,Westminster Police,4,2026-11-13,2,2,2,place westminster,https://transparency.flocksafety.com/westminster-sc-pd,Eyes On Flock
+TN,Rockwood Police,4,2026-11-12,2,2,2,place rockwood,https://transparency.flocksafety.com/rockwood-tn-pd,Eyes On Flock
+TX,Athens Police,6,2026-11-12,4,4,2,place athens,https://transparency.flocksafety.com/athens-tx-pd,Eyes On Flock
+TX,Belton Police,18,2026-11-13,16,16,2,place belton,https://transparency.flocksafety.com/belton-tx-pd,Eyes On Flock
+TX,Castle Hills Police,12,2026-11-13,10,10,2,place castle hills,https://transparency.flocksafety.com/castle-hills-tx-pd,Eyes On Flock
+TX,Corinth Police,13,2026-11-13,11,12,2,place corinth,https://transparency.flocksafety.com/corinth-tx-pd,Eyes On Flock
+TX,Granbury Police,26,2026-11-12,24,26,2,place granbury,https://transparency.flocksafety.com/granbury-tx-pd,Eyes On Flock
+TX,Jasper Police,14,2026-11-12,12,12,2,place jasper,https://transparency.flocksafety.com/jasper-tx-pd,Eyes On Flock
+TX,Live Oak Police,28,2026-11-12,26,26,2,place live oak,https://transparency.flocksafety.com/live-oak-tx-pd-,Eyes On Flock
+VA,Alexandria City Sheriff,2,2026-10-14,0,0,2,county alexandria city,https://transparency.flocksafety.com/alexandria-city-va-so,Eyes On Flock
+VA,Appomattox County Sheriff,4,2026-11-12,2,3,2,county appomattox,https://transparency.flocksafety.com/appomattox-county-va-so,Eyes On Flock
+VA,Charlottesville Police,2,2026-11-12,0,0,2,place charlottesville,https://transparency.flocksafety.com/charlottesville-va-pd,Eyes On Flock
+VA,Culpeper Police,18,2026-11-12,16,16,2,place culpeper,https://transparency.flocksafety.com/culpeper-va-pd-,Eyes On Flock
+VA,Floyd County Sheriff,4,2026-09-04,2,2,2,county floyd,https://transparency.flocksafety.com/floyd-county-va-so,Eyes On Flock
+VA,Grottoes Police,7,2026-11-13,5,5,2,place grottoes,https://transparency.flocksafety.com/grottoes-va-pd,Eyes On Flock
+VA,Luray Police,4,2026-11-12,2,2,2,place luray,https://transparency.flocksafety.com/luray-va-pd,Eyes On Flock
+VA,Mount Jackson Police,8,2026-09-04,6,6,2,place mount jackson,https://transparency.flocksafety.com/mount-jackson-va-pd,Eyes On Flock
+VA,New Kent County Sheriff,19,2026-11-12,17,17,2,county new kent,https://transparency.flocksafety.com/new-kent-county-va-so,Eyes On Flock
+VA,Strasburg Police,5,2026-11-12,3,3,2,place strasburg,https://transparency.flocksafety.com/strasburg-va-pd,Eyes On Flock
+VA,Timberville Police,5,2026-11-12,3,3,2,place timberville,https://transparency.flocksafety.com/timberville-va-pd,Eyes On Flock
+WA,Black Diamond Police,5,2026-11-12,3,3,2,place black diamond,https://transparency.flocksafety.com/black-diamond-wa-pd,Eyes On Flock
+WA,Bonney Lake Police,22,2026-11-12,20,28,2,place bonney lake,https://transparency.flocksafety.com/bonney-lake-wa-pd,Eyes On Flock
+WA,Des Moines Police,14,2026-11-12,12,22,2,place des moines,https://transparency.flocksafety.com/des-moines-wa-pd,Eyes On Flock
+WA,Moxee Police,6,2026-11-12,4,4,2,place moxee,https://transparency.flocksafety.com/moxee-wa-pd,Eyes On Flock
+WA,Stanwood Police,14,2026-11-12,12,14,2,place stanwood,https://transparency.flocksafety.com/stanwood-wa-pd,Eyes On Flock
+WA,Sultan Police,6,2026-11-12,4,4,2,place sultan,https://transparency.flocksafety.com/sultan-wa-pd,Eyes On Flock
+WA,Union Gap Police,15,2026-11-12,13,13,2,place union gap,https://transparency.flocksafety.com/union-gap-wa-pd,Eyes On Flock
+WA,Yelm Police,8,2026-11-12,6,6,2,place yelm,https://transparency.flocksafety.com/yelm-wa-pd,Eyes On Flock
+WI,Fitchburg Police,3,2026-11-12,1,4,2,place fitchburg,https://transparency.flocksafety.com/fitchburg-wi-pd,Eyes On Flock
+WI,Menasha Police,8,2026-11-12,6,8,2,place menasha,https://transparency.flocksafety.com/menasha-wi-pd,Eyes On Flock
+WI,Nekoosa Police,6,2026-11-12,4,4,2,place nekoosa,https://transparency.flocksafety.com/nekoosa-wi-pd,Eyes On Flock
+WI,Slinger Police,5,2026-10-13,3,3,2,place slinger,https://transparency.flocksafety.com/slinger-wi-pd,Eyes On Flock
+WI,Whitewater Police,13,2026-11-12,11,12,2,place whitewater,https://transparency.flocksafety.com/whitewater-wi-pd,Eyes On Flock
+AL,Margaret Police,6,2026-11-12,5,5,1,place margaret,https://transparency.flocksafety.com/margaret-al-pd,Eyes On Flock
+AR,Fort Smith Police,45,2026-11-12,44,52,1,place fort smith,https://transparency.flocksafety.com/fort-smith-ar-pd,Eyes On Flock
+AR,Little Rock Police,114,2026-11-12,113,127,1,place little rock,https://transparency.flocksafety.com/little-rock-ar-pd,Eyes On Flock
+AR,Sherwood Police,16,2026-11-12,15,15,1,place sherwood,https://transparency.flocksafety.com/sherwood-ar-pd,Eyes On Flock
+AZ,Buckeye Police,72,2026-11-12,71,82,1,place buckeye,https://transparency.flocksafety.com/buckeye-az-pd,Eyes On Flock
+CA,Albany Police,35,2026-09-04,34,34,1,place albany,https://transparency.flocksafety.com/albany-ca-pd,Eyes On Flock
+CA,Benicia Police,50,2026-11-13,49,50,1,place benicia,https://transparency.flocksafety.com/benicia-ca-pd,Eyes On Flock
+CA,Colma Police,11,2026-11-13,10,10,1,place colma,https://transparency.flocksafety.com/colma-ca-pd,Eyes On Flock
+CA,Desert Hot Springs Police,26,2026-11-13,25,25,1,place desert hot springs,https://transparency.flocksafety.com/desert-hot-springs-ca-pd,Eyes On Flock
+CA,Gilroy Police,58,2026-11-12,57,60,1,place gilroy,https://transparency.flocksafety.com/gilroy-ca-pd,Eyes On Flock
+CA,Hercules Police,25,2026-11-13,24,24,1,place hercules,https://transparency.flocksafety.com/hercules-ca-pd,Eyes On Flock
+CA,La Mesa Police,20,2026-11-12,19,20,1,place la mesa,https://transparency.flocksafety.com/la-mesa-ca-pd,Eyes On Flock
+CA,Modoc County Sheriff,7,2026-11-13,6,6,1,county modoc,https://transparency.flocksafety.com/modoc-county-ca-so,Eyes On Flock
+CA,Santa Maria Police,155,2026-11-12,154,154,1,place santa maria,https://transparency.flocksafety.com/santa-maria-ca-pd,Eyes On Flock
+CA,St. Helena Police,4,2026-11-13,3,3,1,place st helena,https://transparency.flocksafety.com/st-helena-ca-pd,Eyes On Flock
+CA,Stanford University Police,1,2026-11-13,0,0,1,place stanford university,https://transparency.flocksafety.com/stanford-university-ca-pd,Eyes On Flock
+CA,Westminster Police,26,2026-11-12,25,30,1,place westminster,https://transparency.flocksafety.com/westminster-ca-pd,Eyes On Flock
+CA,Williams Police,3,2026-11-12,2,3,1,place williams,https://transparency.flocksafety.com/williams-ca-pd,Eyes On Flock
+CA,Willits Police,4,2026-11-12,3,3,1,place willits,https://transparency.flocksafety.com/willits-ca-pd,Eyes On Flock
+CO,Idaho Springs Police,4,2026-11-12,3,4,1,place idaho springs,https://transparency.flocksafety.com/idaho-springs-co-pd-,Eyes On Flock
+CT,Clinton Police,8,2026-11-13,7,7,1,place clinton,https://transparency.flocksafety.com/clinton-ct-pd,Eyes On Flock
+CT,Darien Police,13,2026-11-12,12,14,1,place darien,https://transparency.flocksafety.com/darien-ct-pd,Eyes On Flock
+GA,Temple Police,4,2026-11-12,3,3,1,place temple,https://transparency.flocksafety.com/temple-ga-pd,Eyes On Flock
+IA,Le Mars Police,5,2026-11-12,4,4,1,place le mars,https://transparency.flocksafety.com/le-mars-ia-pd,Eyes On Flock
+IA,Washington Police,8,2026-11-12,7,7,1,place washington,https://transparency.flocksafety.com/washington-ia-pd,Eyes On Flock
+IA,Waukee Police,11,2026-11-12,10,10,1,place waukee,https://transparency.flocksafety.com/waukee-ia-pd,Eyes On Flock
+IL,Beardstown Police,3,2026-11-12,2,2,1,place beardstown,https://transparency.flocksafety.com/beardstown-il-pd,Eyes On Flock
+IL,Cass County Sheriff,10,2026-11-12,9,9,1,county cass,https://transparency.flocksafety.com/cass-county-il-so,Eyes On Flock
+IL,Glen Ellyn Police,11,2026-11-12,10,14,1,place glen ellyn,https://transparency.flocksafety.com/glen-ellyn-il-pd,Eyes On Flock
+IL,Marshall Police,2,2026-11-12,1,1,1,place marshall,https://transparency.flocksafety.com/marshall-il-pd,Eyes On Flock
+IL,Mundelein Police,11,2026-11-13,10,10,1,place mundelein,https://transparency.flocksafety.com/mundelein-il-pd,Eyes On Flock
+IL,Prairie Grove Police,5,2026-11-12,4,4,1,place prairie grove,https://transparency.flocksafety.com/prairie-grove-il-pd,Eyes On Flock
+IL,Riverwoods Police,6,2026-11-12,5,5,1,place riverwoods,https://transparency.flocksafety.com/riverwoods-il-pd,Eyes On Flock
+IL,Westmont Police,14,2026-11-13,13,13,1,place westmont,https://transparency.flocksafety.com/westmont-il-pd,Eyes On Flock
+IN,Corydon Police,4,2026-11-13,3,3,1,place corydon,https://transparency.flocksafety.com/corydon-in-pd,Eyes On Flock
+IN,Fortville Police,5,2026-11-12,4,4,1,place fortville,https://transparency.flocksafety.com/fortville-in-pd,Eyes On Flock
+IN,Hartford City Police,8,2026-11-13,7,7,1,place hartford city,https://transparency.flocksafety.com/hartford-city-in-pd,Eyes On Flock
+IN,Montezuma Police,2,2026-11-12,1,1,1,place montezuma,https://transparency.flocksafety.com/montezuma-in-pd,Eyes On Flock
+KS,Derby Police,16,2026-11-12,15,15,1,place derby,https://transparency.flocksafety.com/derby-ks-pd,Eyes On Flock
+KS,Frontenac Police,5,2026-11-13,4,4,1,place frontenac,https://transparency.flocksafety.com/frontenac-ks-pd,Eyes On Flock
+KS,Haysville Police,8,2026-11-13,7,7,1,place haysville,https://transparency.flocksafety.com/haysville-ks-pd,Eyes On Flock
+KS,Maize Police,10,2026-11-12,9,9,1,place maize,https://transparency.flocksafety.com/maize-ks-pd,Eyes On Flock
+KS,Ness County Sheriff,1,2026-10-13,0,0,1,county ness,https://transparency.flocksafety.com/ness-county-ks-so,Eyes On Flock
+KS,Ottawa Police,4,2026-11-12,3,3,1,place ottawa,https://transparency.flocksafety.com/ottawa-ks-pd,Eyes On Flock
+KY,Audubon Park Police,2,2026-11-12,1,1,1,place audubon park,https://transparency.flocksafety.com/audubon-park-ky-pd,Eyes On Flock
+KY,Stamping Ground Police,5,2026-11-12,4,4,1,place stamping ground,https://transparency.flocksafety.com/stamping-ground-ky-pd,Eyes On Flock
+MA,Hopkinton Police,1,2026-11-12,0,2,1,place hopkinton,https://transparency.flocksafety.com/hopkinton-ma-pd,Eyes On Flock
+MA,Monson Police,1,2026-10-14,0,2,1,place monson,https://transparency.flocksafety.com/monson-ma-pd,Eyes On Flock
+MA,Norwell Police,2,2026-09-22,1,1,1,place norwell,https://transparency.flocksafety.com/norwell-ma-pd,Eyes On Flock
+MA,Stow Police,1,2026-07-22,0,0,1,place stow,https://transparency.flocksafety.com/stow-ma-pd,Eyes On Flock
+MA,Weymouth Police,32,2026-11-12,31,31,1,place weymouth,https://transparency.flocksafety.com/weymouth-ma-pd-,Eyes On Flock
+MD,Pocomoke City Police,8,2026-03-26,7,8,1,place pocomoke city,https://transparency.flocksafety.com/pocomoke-city-md-pd,Eyes On Flock
+MI,Antrim County Sheriff,11,2026-11-21,10,10,1,county antrim,https://transparency.flocksafety.com/mi-antrim-county-so,Max Intel
+MI,Highland Park Police,19,2026-11-12,18,18,1,place highland park,https://transparency.flocksafety.com/highland-park-mi-pd,Eyes On Flock
+MI,Lowell Police,4,2026-11-12,3,3,1,place lowell,https://transparency.flocksafety.com/lowell-mi-pd,Eyes On Flock
+MI,South Lyon Police,2,2026-11-12,1,1,1,place south lyon,https://transparency.flocksafety.com/south-lyon-mi-pd,Eyes On Flock
+MI,Traverse City Police,5,2026-11-12,4,4,1,place traverse city,https://transparency.flocksafety.com/traverse-city-mi-pd,Eyes On Flock
+MN,Crow Wing County Sheriff,12,2026-11-13,11,11,1,county crow wing,https://transparency.flocksafety.com/crow-wing-county-mn-so,Eyes On Flock
+MN,Grand Rapids Police,9,2026-11-12,8,8,1,place grand rapids,https://transparency.flocksafety.com/grand-rapids-mn-pd,Eyes On Flock
+MN,Rogers Police,10,2026-11-12,9,9,1,place rogers,https://transparency.flocksafety.com/rogers-mn-pd,Eyes On Flock
+MO,Adrian Police,3,2026-11-12,2,2,1,place adrian,https://transparency.flocksafety.com/adrian-mo-pd,Eyes On Flock
+MO,Gladstone Police,12,2026-11-12,11,11,1,place gladstone,https://transparency.flocksafety.com/gladstone-mo-pd,Eyes On Flock
+MO,Grandview Police,20,2026-11-13,19,19,1,place grandview,https://transparency.flocksafety.com/grandview-mo-pd,Eyes On Flock
+MO,Kimberling City Police,3,2026-11-12,2,2,1,place kimberling city,https://transparency.flocksafety.com/kimberling-city-mo-pd,Eyes On Flock
+MO,Warrenton Police,4,2026-11-12,3,3,1,place warrenton,https://transparency.flocksafety.com/warrenton-mo-pd,Eyes On Flock
+NC,Conover Police,19,2026-11-12,18,18,1,place conover,https://transparency.flocksafety.com/conover-nc-pd,Eyes On Flock
+NC,Duck Police,4,2026-11-13,3,3,1,place duck,https://transparency.flocksafety.com/duck-nc-pd,Eyes On Flock
+NC,Graham Police,6,2026-11-12,5,5,1,place graham,https://transparency.flocksafety.com/graham-nc-pd,Eyes On Flock
+NC,Pittsboro Police,4,2026-11-12,3,3,1,place pittsboro,https://transparency.flocksafety.com/pittsboro-nc-pd,Eyes On Flock
+NC,Polkton Police,1,2026-11-12,0,0,1,place polkton,https://transparency.flocksafety.com/polkton-nc-pd,Eyes On Flock
+NC,Tabor City Police,1,2026-11-13,0,0,1,place tabor city,https://transparency.flocksafety.com/tabor-city-nc-pd,Eyes On Flock
+NE,Gering Police,7,2026-11-12,6,6,1,place gering,https://transparency.flocksafety.com/gering-ne-pd-,Eyes On Flock
+NE,Gosper County Sheriff,6,2026-11-12,5,5,1,county gosper,https://transparency.flocksafety.com/gosper-county-ne-so,Eyes On Flock
+NE,Grand Island Police,9,2026-11-13,8,8,1,place grand island,https://transparency.flocksafety.com/grand-island-ne-pd,Eyes On Flock
+NE,North Platte Police,27,2026-11-13,26,26,1,place north platte,https://transparency.flocksafety.com/north-platte-ne-pd,Eyes On Flock
+NE,Scottsbluff Police,8,2026-11-13,7,7,1,place scottsbluff,https://transparency.flocksafety.com/scottsbluff-ne-pd,Eyes On Flock
+NE,Thurston County Sheriff,2,2026-11-12,1,1,1,county thurston,https://transparency.flocksafety.com/thurston-county-ne-so,Eyes On Flock
+NJ,New Brunswick Police,11,2026-11-12,10,15,1,place new brunswick,https://transparency.flocksafety.com/new-brunswick-nj-pd,Eyes On Flock
+NY,Saranac Lake Village Police,1,2026-11-12,0,0,1,place saranac lake,https://transparency.flocksafety.com/saranac-lake-village-ny-pd,Eyes On Flock
+OH,Fairborn Police,15,2026-11-12,14,14,1,place fairborn,https://transparency.flocksafety.com/fairborn-oh-pd,Eyes On Flock
+OH,North College Hill Police,12,2026-11-12,11,11,1,place north college hill,https://transparency.flocksafety.com/north-college-hill-oh-pd,Eyes On Flock
+OH,Reading Police,4,2026-11-12,3,3,1,place reading,https://transparency.flocksafety.com/reading-oh-pd,Eyes On Flock
+OH,St. Clairsville Police,4,2026-11-12,3,4,1,place st clairsville,https://transparency.flocksafety.com/st-clairsville-oh-pd-,Eyes On Flock
+OH,Waterville Police,5,2026-11-12,4,4,1,place waterville,https://transparency.flocksafety.com/waterville-oh-pd,Eyes On Flock
+OH,West Milton Police,2,2026-11-13,1,1,1,place west milton,https://transparency.flocksafety.com/west-milton-oh-pd,Eyes On Flock
+OK,Warr Acres Police,6,2026-11-12,5,5,1,place warr acres,https://transparency.flocksafety.com/warr-acres-ok-pd,Eyes On Flock
+OK,Yukon Police,7,2026-10-14,6,9,1,place yukon,https://transparency.flocksafety.com/yukon-ok-pd,Eyes On Flock
+OR,Albany Police,4,2026-07-22,3,3,1,place albany,https://transparency.flocksafety.com/albany-or-pd,Eyes On Flock
+OR,Florence Police,6,2026-11-12,5,5,1,place florence,https://transparency.flocksafety.com/florence-or-pd,Eyes On Flock
+RI,Foster Police,2,2026-10-14,1,2,1,place foster,https://transparency.flocksafety.com/foster-ri-pd,Eyes On Flock
+RI,Woonsocket Police,21,2026-11-12,20,20,1,place woonsocket,https://transparency.flocksafety.com/woonsocket-ri-pd,Eyes On Flock
+SC,Isle Of Palms Police,1,2026-11-12,0,0,1,place isle of palms,https://transparency.flocksafety.com/isle-of-palms-sc-pd,Eyes On Flock
+SC,Mauldin Police,6,2026-11-12,5,5,1,place mauldin,https://transparency.flocksafety.com/mauldin-sc-pd,Eyes On Flock
+SC,Seneca Police,4,2026-11-13,3,3,1,place seneca,https://transparency.flocksafety.com/seneca-sc-pd,Eyes On Flock
+TN,Sparta Police,3,2026-11-12,2,2,1,place sparta,https://transparency.flocksafety.com/sparta-tn-pd,Eyes On Flock
+TX,Argyle Police,12,2026-11-12,11,11,1,place argyle,https://transparency.flocksafety.com/argyle-tx-pd,Eyes On Flock
+TX,Bay City Police,13,2026-11-12,12,12,1,place bay city,https://transparency.flocksafety.com/bay-city-tx-pd,Eyes On Flock
+TX,Midlothian Police,50,2026-11-12,49,49,1,place midlothian,https://transparency.flocksafety.com/midlothian-tx-pd,Eyes On Flock
+TX,Morgan's Point Resort Police,6,2026-11-12,5,5,1,place morgans point resort,https://transparency.flocksafety.com/morgans-point-resort-tx-pd,Eyes On Flock
+TX,North Richland Hills Police,27,2026-11-12,26,26,1,place north richland hills,https://transparency.flocksafety.com/north-richland-hills-tx-pd,Eyes On Flock
+TX,Richmond Police,2,2026-11-12,1,2,1,place richmond,https://transparency.flocksafety.com/richmond-tx-pd,Eyes On Flock
+TX,Sterling County Sheriff,4,2026-11-12,3,3,1,county sterling,https://transparency.flocksafety.com/sterling-county-tx-so,Eyes On Flock
+UT,Cedar City Police,44,2026-11-12,43,43,1,place cedar city,https://transparency.flocksafety.com/ut-cedar-city-pd,Eyes On Flock
+UT,Wayne County Sheriff,22,2026-11-12,21,21,1,county wayne,https://transparency.flocksafety.com/wayne-county-ut-so,Eyes On Flock
+VA,Bridgewater Police,5,2026-10-13,4,4,1,place bridgewater,https://transparency.flocksafety.com/bridgewater-va-pd,Eyes On Flock
+VA,Broadway Police,8,2026-11-12,7,7,1,place broadway,https://transparency.flocksafety.com/broadway-va-pd,Eyes On Flock
+VA,Brunswick County Sheriff,11,2026-11-12,10,10,1,county brunswick,https://transparency.flocksafety.com/brunswick-county-va-so,Eyes On Flock
+VA,Colonial Beach Police,4,2026-11-12,3,3,1,place colonial beach,https://transparency.flocksafety.com/colonial-beach-va-pd,Eyes On Flock
+VA,Colonial Heights Police,13,2026-11-12,12,12,1,place colonial heights,https://transparency.flocksafety.com/colonial-heights-va-pd,Eyes On Flock
+VA,Damascus Police,1,2026-11-13,0,2,1,place damascus,https://transparency.flocksafety.com/damascus-va-pd,Eyes On Flock
+VA,Danville Police,21,2026-11-12,20,20,1,place danville,https://transparency.flocksafety.com/danville-va-pd,Eyes On Flock
+VA,Mathews County Sheriff,6,2026-11-12,5,5,1,county mathews,https://transparency.flocksafety.com/mathews-county-va-so,Eyes On Flock
+VA,Radford Police,5,2026-11-12,4,4,1,place radford,https://transparency.flocksafety.com/radford-city-va-pd,Eyes On Flock
+VA,Rich Creek Police,2,2026-11-13,1,1,1,place rich creek,https://transparency.flocksafety.com/rich-creek-va-pd,Eyes On Flock
+VA,Scottsville Police,4,2026-11-12,3,3,1,place scottsville,https://transparency.flocksafety.com/scottsville-va-pd,Eyes On Flock
+WA,Centralia Police,17,2026-11-12,16,16,1,place centralia,https://transparency.flocksafety.com/centralia-pd-wa,Eyes On Flock
+WA,Enumclaw Police,8,2026-11-21,7,7,1,place enumclaw,https://transparency.flocksafety.com/enumclaw-wa-pd-,Max Intel
+WA,Granite Falls Police,7,2026-11-12,6,6,1,place granite falls,https://transparency.flocksafety.com/granite-falls-wa-pd,Eyes On Flock
+WA,Liberty Lake Police,19,2026-11-13,18,18,1,place liberty lake,https://transparency.flocksafety.com/liberty-lake-wa-pd,Eyes On Flock
+WA,Mabton Police,5,2026-11-12,4,4,1,place mabton,https://transparency.flocksafety.com/mabton-wa-pd,Eyes On Flock
+WA,Selah Police,16,2026-11-12,15,16,1,place selah,https://transparency.flocksafety.com/selah-wa-pd,Eyes On Flock
+WA,Shelton Police,12,2026-11-12,11,11,1,place shelton,https://transparency.flocksafety.com/shelton-pd-wa,Eyes On Flock
+WI,Baraboo Police,6,2026-11-13,5,5,1,place baraboo,https://transparency.flocksafety.com/baraboo-wi-pd,Eyes On Flock
+WI,Delafield Police,9,2026-11-13,8,8,1,place delafield,https://transparency.flocksafety.com/delafield-wi-pd,Eyes On Flock
+WI,Fond du Lac Police,15,2026-11-12,14,17,1,place fond du lac,https://transparency.flocksafety.com/fond-du-lac-wi-pd,Eyes On Flock
+WI,Green Lake County Sheriff,9,2026-11-12,8,8,1,county green lake,https://transparency.flocksafety.com/green-lake-county-wi-so,Eyes On Flock
+WI,Monona Police,4,2026-05-04,3,3,1,place monona,https://transparency.flocksafety.com/monona-wi-pd,Eyes On Flock
+WI,Neenah Police,12,2026-11-13,11,12,1,place neenah,https://transparency.flocksafety.com/neenah-wi-pd,Eyes On Flock
+WI,New London Police,6,2026-11-13,5,5,1,place new london,https://transparency.flocksafety.com/new-london-wi-pd,Eyes On Flock
+WI,Pepin County Sheriff,3,2026-11-12,2,2,1,county pepin,https://transparency.flocksafety.com/pepin-county-wi-so,Eyes On Flock
+WI,Saint Croix Falls Police,3,2026-11-12,2,2,1,place st croix falls,https://transparency.flocksafety.com/saint-croix-falls-wi-pd,Eyes On Flock
+WI,Sharon Police,3,2026-11-13,2,3,1,place sharon,https://transparency.flocksafety.com/sharon-wi-pd,Eyes On Flock
+WI,Waupaca Police,4,2026-11-12,3,4,1,place waupaca,https://transparency.flocksafety.com/waupaca-wi-pd,Eyes On Flock
+AL,Hartselle Police,9,2026-11-13,20,20,0,place hartselle,https://transparency.flocksafety.com/hartselle-al-pd,Eyes On Flock
+AL,Jemison Police,3,2026-11-12,4,4,0,place jemison,https://transparency.flocksafety.com/jemison-al-pd,Eyes On Flock
+AL,Morgan County Sheriff,7,2026-11-12,69,74,0,county morgan,https://transparency.flocksafety.com/morgan-county-al-so,Eyes On Flock
+AL,Red Bay Police,2,2026-11-12,2,2,0,place red bay,https://transparency.flocksafety.com/red-bay-al-pd,Eyes On Flock
+AR,Alexander Police,12,2026-11-12,13,13,0,place alexander,https://transparency.flocksafety.com/alexander-ar-pd,Eyes On Flock
+AR,Barling Police,8,2026-11-12,8,9,0,place barling,https://transparency.flocksafety.com/barling-ar-pd,Eyes On Flock
+AR,Bryant Police,9,2026-11-12,21,21,0,place bryant,https://transparency.flocksafety.com/bryant-ar-pd,Eyes On Flock
+AR,Cabot Police,9,2026-11-12,9,9,0,place cabot,https://transparency.flocksafety.com/cabot-ar-pd,Eyes On Flock
+AR,Conway Police,20,2026-11-12,32,34,0,place conway,https://transparency.flocksafety.com/conway-ar-pd,Eyes On Flock
+AR,Greenwood Police,7,2026-11-12,9,9,0,place greenwood,https://transparency.flocksafety.com/greenwood-ar-pd,Eyes On Flock
+AR,Hot Springs Police,7,2026-11-12,38,39,0,place hot springs,https://transparency.flocksafety.com/hot-springs-ar-pd,Eyes On Flock
+AR,Lonoke County Sheriff,9,2026-11-12,25,27,0,county lonoke,https://transparency.flocksafety.com/lonoke-county-ar-so,Eyes On Flock
+AR,Siloam Springs Police,12,2026-11-12,20,20,0,place siloam springs,https://transparency.flocksafety.com/siloam-springs-ar-pd,Eyes On Flock
+AR,Texarkana Police,8,2026-11-12,9,11,0,place texarkana,https://transparency.flocksafety.com/texarkana-ar-pd,Eyes On Flock
+AZ,Casa Grande Police,90,2026-11-12,104,105,0,place casa grande,https://transparency.flocksafety.com/casa-grande-az-pd,Eyes On Flock
+AZ,Coconino County Sheriff,20,2026-11-12,46,54,0,county coconino,https://transparency.flocksafety.com/coconino-az-so,Eyes On Flock
+AZ,Goodyear Police,33,2026-11-12,44,45,0,place goodyear,https://transparency.flocksafety.com/goodyear-az-pd,Eyes On Flock
+AZ,Lake Havasu City Police,10,2026-11-13,10,10,0,place lake havasu city,https://transparency.flocksafety.com/lake-havasu-city-az-pd,Eyes On Flock
+AZ,Mesa Police,81,2026-11-12,125,130,0,place mesa,https://transparency.flocksafety.com/mesa-az-pd,Eyes On Flock
+AZ,Oro Valley Police,20,2026-11-13,22,22,0,place oro valley,https://transparency.flocksafety.com/oro-valley-az-pd,Eyes On Flock
+AZ,Page Police,8,2026-11-13,10,10,0,place page,https://transparency.flocksafety.com/page-az-pd,Eyes On Flock
+AZ,Peoria Police,75,2026-11-12,97,108,0,place peoria,https://transparency.flocksafety.com/city-of-peoria-pd,Eyes On Flock
+AZ,Prescott Police,34,2026-11-12,38,38,0,place prescott,https://transparency.flocksafety.com/prescott-az-pd,Eyes On Flock
+CA,Alameda Police,36,2026-11-12,51,57,0,place alameda,https://transparency.flocksafety.com/alameda-ca-pd,Eyes On Flock
+CA,Alhambra Police,51,2026-11-12,55,57,0,place alhambra,https://transparency.flocksafety.com/alhambra-ca-pd,Eyes On Flock
+CA,Antioch Police,18,2026-11-12,32,35,0,place antioch,https://transparency.flocksafety.com/antioch-ca-pd,Eyes On Flock
+CA,Auburn Police,12,2026-11-12,12,18,0,place auburn,https://transparency.flocksafety.com/auburn-ca-pd,Eyes On Flock
+CA,Baldwin Park Police,30,2026-11-13,39,39,0,place baldwin park,https://transparency.flocksafety.com/baldwin-park-ca-pd,Eyes On Flock
+CA,Beaumont Police,54,2026-11-12,61,61,0,place beaumont,https://transparency.flocksafety.com/beaumont-ca-pd,Eyes On Flock
+CA,Bell Police,11,2026-11-12,12,15,0,place bell,https://transparency.flocksafety.com/bell-ca-pd,Eyes On Flock
+CA,Berkeley Police,52,2026-11-12,82,84,0,place berkeley,https://transparency.flocksafety.com/berkeley-ca-pd,Eyes On Flock
+CA,Burbank Police,57,2026-11-13,66,72,0,place burbank,https://transparency.flocksafety.com/burbank-ca-pd,Eyes On Flock
+CA,Burlingame Police,18,2026-11-12,20,34,0,place burlingame,https://transparency.flocksafety.com/burlingame-ca-pd,Eyes On Flock
+CA,Butte County Sheriff,28,2026-06-28,71,116,0,county butte,https://transparency.flocksafety.com/butte-county-ca-so,Eyes On Flock
+CA,Calistoga Police,6,2026-11-12,7,7,0,place calistoga,https://transparency.flocksafety.com/calistoga-ca-pd,Eyes On Flock
+CA,Campbell Police,19,2026-11-12,24,25,0,place campbell,https://transparency.flocksafety.com/campbell-ca-pd,Eyes On Flock
+CA,Capitola Police,10,2026-11-13,10,14,0,place capitola,https://transparency.flocksafety.com/capitola-ca-pd,Eyes On Flock
+CA,Cathedral City Police,35,2026-11-12,41,42,0,place cathedral city,https://transparency.flocksafety.com/cathedral-city-ca-pd,Eyes On Flock
+CA,City of Riverside Police,119,2026-11-12,140,166,0,place riverside,https://transparency.flocksafety.com/city-of-riverside-ca-pd-,Eyes On Flock
+CA,Cloverdale Police,8,2026-11-13,8,10,0,place cloverdale,https://transparency.flocksafety.com/cloverdale-ca-pd,Eyes On Flock
+CA,Contra Costa County Sheriff,71,2026-11-13,559,608,0,county contra costa,https://transparency.flocksafety.com/contra-costa-county-ca-so,Eyes On Flock
+CA,Coronado Police,9,2026-11-12,10,11,0,place coronado,https://transparency.flocksafety.com/coronado-ca-pd,Eyes On Flock
+CA,Costa Mesa Police,46,2026-11-12,78,83,0,place costa mesa,https://transparency.flocksafety.com/costa-mesa-ca-pd,Eyes On Flock
+CA,Dinuba Police,8,2026-11-12,8,8,0,place dinuba,https://transparency.flocksafety.com/dinuba-ca-pd,Eyes On Flock
+CA,East Palo Alto Police,25,2026-11-12,26,26,0,place east palo alto,https://transparency.flocksafety.com/east-palo-alto-ca-pd,Eyes On Flock
+CA,Emeryville Police,16,2026-11-13,36,38,0,place emeryville,https://transparency.flocksafety.com/emeryville-ca-pd,Eyes On Flock
+CA,Escondido Police,8,2026-11-13,28,28,0,place escondido,https://transparency.flocksafety.com/escondido-ca-pd,Eyes On Flock
+CA,Fontana Police,50,2026-11-12,100,165,0,place fontana,https://transparency.flocksafety.com/fontana-ca-pd,Eyes On Flock
+CA,Fort Bragg Police,7,2026-11-13,9,9,0,place fort bragg,https://transparency.flocksafety.com/fort-bragg-ca-pd,Eyes On Flock
+CA,Fountain Valley Police,10,2026-11-12,13,14,0,place fountain valley,https://transparency.flocksafety.com/fountain-valley-ca-pd,Eyes On Flock
+CA,Fremont Police,56,2026-11-12,95,134,0,place fremont,https://transparency.flocksafety.com/fremont-ca-pd,Eyes On Flock
+CA,Fullerton Police,19,2026-11-12,20,33,0,place fullerton,https://transparency.flocksafety.com/fullerton-ca-pd,Eyes On Flock
+CA,Garden Grove Police,97,2026-11-13,97,102,0,place garden grove,https://transparency.flocksafety.com/garden-grove-ca-pd,Eyes On Flock
+CA,Grover Beach Police,17,2026-11-12,24,25,0,place grover beach,https://transparency.flocksafety.com/grover-beach-ca-pd,Eyes On Flock
+CA,Hanford Police,17,2026-11-12,22,22,0,place hanford,https://transparency.flocksafety.com/hanford-ca-pd,Eyes On Flock
+CA,Hayward Police,85,2026-11-12,97,108,0,place hayward,https://transparency.flocksafety.com/hayward-ca-pd,Eyes On Flock
+CA,Hillsborough Police,22,2026-11-12,24,26,0,place hillsborough,https://transparency.flocksafety.com/hillsborough-ca-pd,Eyes On Flock
+CA,Humboldt County Sheriff,11,2026-11-12,18,21,0,county humboldt,https://transparency.flocksafety.com/humboldt-county-ca-so,Eyes On Flock
+CA,Kern County Sheriff,66,2026-11-12,428,466,0,county kern,https://transparency.flocksafety.com/kern-county-ca-so-,Eyes On Flock
+CA,Kings County Police,6,2026-11-12,68,74,0,county kings,https://transparency.flocksafety.com/kings-county-ca-das-office,Eyes On Flock
+CA,Kings County Sheriff,10,2026-11-12,68,74,0,county kings,https://transparency.flocksafety.com/kings-county-sheriffs-office-ca-,Eyes On Flock
+CA,Lake County Sheriff,25,2026-11-12,73,75,0,county lake,https://transparency.flocksafety.com/lake-county-ca-so,Eyes On Flock
+CA,Lakeport Police,11,2026-11-12,12,12,0,place lakeport,https://transparency.flocksafety.com/lakeport-ca-pd,Eyes On Flock
+CA,Lathrop Police,6,2026-11-12,7,16,0,place lathrop,https://transparency.flocksafety.com/lathrop-ca-pd-,Eyes On Flock
+CA,Lodi Police,19,2026-11-12,23,23,0,place lodi,https://transparency.flocksafety.com/lodi-ca-pd,Eyes On Flock
+CA,Los Gatos Police,17,2026-11-12,35,48,0,place los gatos,https://transparency.flocksafety.com/los-gatos-ca-pd,Eyes On Flock
+CA,Madera Police,8,2026-11-13,28,28,0,place madera,https://transparency.flocksafety.com/madera-ca-pd,Eyes On Flock
+CA,Mammoth Lakes Police,15,2026-11-13,22,22,0,place mammoth lakes,https://transparency.flocksafety.com/mammoth-lakes-ca-pd,Eyes On Flock
+CA,Marin County Sheriff,29,2026-11-12,118,127,0,county marin,https://transparency.flocksafety.com/marin-county-ca-so,Eyes On Flock
+CA,Mendocino County Sheriff,8,2026-11-12,45,45,0,county mendocino,https://transparency.flocksafety.com/mendocino-county-soca,Eyes On Flock
+CA,Menifee Police,44,2026-11-12,61,61,0,place menifee,https://transparency.flocksafety.com/menifee-ca-pd,Eyes On Flock
+CA,Menlo Park Police,35,2026-11-12,38,39,0,place menlo park,https://transparency.flocksafety.com/menlo-park-ca-pd,Eyes On Flock
+CA,Murrieta Police,42,2026-11-13,77,81,0,place murrieta,https://transparency.flocksafety.com/murrieta-ca-pd,Eyes On Flock
+CA,Napa County Sheriff,13,2026-11-12,59,59,0,county napa,https://transparency.flocksafety.com/napa-county-ca-so,Eyes On Flock
+CA,Napa Police,17,2026-11-12,25,25,0,place napa,https://transparency.flocksafety.com/napa-ca-pd,Eyes On Flock
+CA,Nevada County Sheriff,25,2026-11-12,51,96,0,county nevada,https://transparency.flocksafety.com/nevada-county-ca-so,Eyes On Flock
+CA,Newport Beach Police,82,2026-11-12,83,86,0,place newport beach,https://transparency.flocksafety.com/newport-beach-pd-ca,Eyes On Flock
+CA,Novato Police,6,2026-11-12,7,7,0,place novato,https://transparency.flocksafety.com/novato-ca-pd,Eyes On Flock
+CA,Oakland Police,293,2026-11-12,528,545,0,place oakland,https://transparency.flocksafety.com/oakland-ca-pd,Eyes On Flock
+CA,Oceanside Police,18,2026-11-12,23,26,0,place oceanside,https://transparency.flocksafety.com/oceanside-ca-pd,Eyes On Flock
+CA,Ontario Police,126,2026-11-13,128,138,0,place ontario,https://transparency.flocksafety.com/ontario-ca-pd,Eyes On Flock
+CA,Oxnard Police,19,2026-11-12,43,43,0,place oxnard,https://transparency.flocksafety.com/oxnard-ca-pd-,Eyes On Flock
+CA,Pacific Grove Police,12,2026-11-13,12,12,0,place pacific grove,https://transparency.flocksafety.com/pacific-grove-ca-pd,Eyes On Flock
+CA,Pacifica Police,10,2026-11-12,11,11,0,place pacifica,https://transparency.flocksafety.com/pacifica-ca-pd,Eyes On Flock
+CA,Palo Alto Police,31,2026-11-13,42,44,0,place palo alto,https://transparency.flocksafety.com/palo-alto-ca-pd,Eyes On Flock
+CA,Pasadena Police,61,2026-11-12,67,80,0,place pasadena,https://transparency.flocksafety.com/pasadena-ca-pd,Eyes On Flock
+CA,Petaluma Police,4,2026-11-12,13,13,0,place petaluma,https://transparency.flocksafety.com/petaluma-ca-pd,Eyes On Flock
+CA,Placer County Sheriff,72,2026-11-12,247,271,0,county placer,https://transparency.flocksafety.com/placer-county-ca-so,Eyes On Flock
+CA,Pleasanton Police,47,2026-11-13,63,81,0,place pleasanton,https://transparency.flocksafety.com/pleasanton-ca-pd,Eyes On Flock
+CA,Porterville Police,12,2026-11-12,15,15,0,place porterville,https://transparency.flocksafety.com/porterville-ca-pd,Eyes On Flock
+CA,Redlands Police,55,2026-11-13,73,87,0,place redlands,https://transparency.flocksafety.com/redlands-ca-pd,Eyes On Flock
+CA,Ridgecrest Police,26,2026-11-12,30,31,0,place ridgecrest,https://transparency.flocksafety.com/ridgecrest-ca-pd,Eyes On Flock
+CA,Riverside County Sheriff,1795,2026-11-13,2245,2406,0,county riverside,https://transparency.flocksafety.com/riverside-county-ca-sd,Eyes On Flock
+CA,San Bernardino Police,28,2026-11-12,52,74,0,place san bernardino,https://transparency.flocksafety.com/san-bernardino-ca-pd,Eyes On Flock
+CA,San Gabriel Police,20,2026-11-13,22,22,0,place san gabriel,https://transparency.flocksafety.com/san-gabriel-ca-pd,Eyes On Flock
+CA,San Joaquin County Sheriff,52,2026-11-13,450,512,0,county san joaquin,https://transparency.flocksafety.com/san-joaquin-county-ca-so,Eyes On Flock
+CA,San Jose Police,514,2026-11-12,604,628,0,place san jose,https://transparency.flocksafety.com/san-jose-ca-pd,Eyes On Flock
+CA,San Leandro Police,86,2026-11-12,97,101,0,place san leandro,https://transparency.flocksafety.com/san-leandro-pd-ca,Eyes On Flock
+CA,San Marino Police,40,2026-11-13,40,43,0,place san marino,https://transparency.flocksafety.com/san-marino-ca-pd,Eyes On Flock
+CA,San Mateo County Sheriff,109,2026-11-12,650,764,0,county san mateo,https://transparency.flocksafety.com/san-mateo-county-ca-so,Eyes On Flock
+CA,San Mateo Police,65,2026-11-12,83,91,0,place san mateo,https://transparency.flocksafety.com/san-mateo-ca-pd,Eyes On Flock
+CA,San Rafael Police,22,2026-11-12,30,30,0,place san rafael,https://transparency.flocksafety.com/san-rafael-ca-pd,Eyes On Flock
+CA,Santa Ana Police,24,2026-11-12,31,36,0,place santa ana,https://transparency.flocksafety.com/santa-ana-ca-pd,Eyes On Flock
+CA,Santa Barbara Police,12,2026-08-20,12,14,0,place santa barbara,https://transparency.flocksafety.com/santa-barbara-pd-ca,Eyes On Flock
+CA,Santa Clara County Sheriff,69,2026-06-28,1158,1266,0,county santa clara,https://transparency.flocksafety.com/santa-clara-county-ca-so,Eyes On Flock
+CA,Santa Clara Police,55,2026-11-12,67,73,0,place santa clara,https://transparency.flocksafety.com/santa-clara-ca-pd,Eyes On Flock
+CA,Santa Paula Police,12,2026-11-12,13,13,0,place santa paula,https://transparency.flocksafety.com/santa-paula-ca-pd,Eyes On Flock
+CA,Santa Rosa Police,142,2026-11-12,215,216,0,place santa rosa,https://transparency.flocksafety.com/santa-rosa-ca-pd,Eyes On Flock
+CA,Sausalito Police,12,2026-11-13,13,13,0,place sausalito,https://transparency.flocksafety.com/sausalito-ca-pd,Eyes On Flock
+CA,Seaside Police,30,2026-11-12,31,31,0,place seaside,https://transparency.flocksafety.com/seaside-ca-pd,Eyes On Flock
+CA,Shasta County Sheriff,25,2026-11-12,47,92,0,county shasta,https://transparency.flocksafety.com/shasta-county-so,Eyes On Flock
+CA,Simi Valley Police,26,2026-11-12,37,41,0,place simi valley,https://transparency.flocksafety.com/simi-valley-ca-pd,Eyes On Flock
+CA,Solano County Sheriff,48,2026-11-12,417,445,0,county solano,https://transparency.flocksafety.com/solano-county-ca-so,Eyes On Flock
+CA,South Gate Police,2,2026-11-13,13,15,0,place south gate,https://transparency.flocksafety.com/south-gate-ca-pd,Eyes On Flock
+CA,South Pasadena Police,13,2026-11-13,19,19,0,place south pasadena,https://transparency.flocksafety.com/south-pasadena-ca-pd,Eyes On Flock
+CA,South San Francisco Police,37,2026-11-13,53,56,0,place south san francisco,https://transparency.flocksafety.com/south-san-francisco-ca-pd,Eyes On Flock
+CA,Stockton Police,147,2026-11-12,153,181,0,place stockton,https://transparency.flocksafety.com/stockton-ca-pd,Eyes On Flock
+CA,Sunnyvale Police,20,2026-11-13,31,43,0,place sunnyvale,https://transparency.flocksafety.com/sunnyvale-ca-pd,Eyes On Flock
+CA,Sutter County Sheriff,25,2026-11-12,44,54,0,county sutter,https://transparency.flocksafety.com/sutter-county-ca-so,Eyes On Flock
+CA,Tulare Police,8,2026-11-12,13,16,0,place tulare,https://transparency.flocksafety.com/tulare-ca-pd-,Eyes On Flock
+CA,Ukiah Police,14,2026-11-12,15,15,0,place ukiah,https://transparency.flocksafety.com/ukiah-pd-ca,Eyes On Flock
+CA,Upland Police,12,2026-11-12,31,41,0,place upland,https://transparency.flocksafety.com/upland-ca-pd-,Eyes On Flock
+CA,Vallejo Police,97,2026-11-12,112,124,0,place vallejo,https://transparency.flocksafety.com/vallejo-ca-pd,Eyes On Flock
+CA,Ventura County Sheriff,149,2026-11-12,279,303,0,county ventura,https://transparency.flocksafety.com/ventura-county-ca-so,Eyes On Flock
+CA,Ventura Police,23,2026-11-12,33,33,0,place ventura,https://transparency.flocksafety.com/ventura-ca-pd,Eyes On Flock
+CA,Visalia Police,13,2026-11-13,36,37,0,place visalia,https://transparency.flocksafety.com/visalia-ca-pd,Eyes On Flock
+CA,Watsonville Police,20,2026-11-12,48,49,0,place watsonville,https://transparency.flocksafety.com/watsonville-ca-pd,Eyes On Flock
+CA,West Covina Police,41,2026-11-13,46,47,0,place west covina,https://transparency.flocksafety.com/west-covina-ca-pd,Eyes On Flock
+CA,West Sacramento Police,32,2026-11-12,39,45,0,place west sacramento,https://transparency.flocksafety.com/west-sacramento-ca-pd,Eyes On Flock
+CA,Woodland Police,38,2026-11-12,46,46,0,place woodland,https://transparency.flocksafety.com/woodland-ca-pd,Eyes On Flock
+CA,Yolo County Sheriff,17,2026-11-12,125,164,0,county yolo,https://transparency.flocksafety.com/yolo-county-ca-so,Eyes On Flock
+CA,Yuba City Police,15,2026-11-12,22,22,0,place yuba city,https://transparency.flocksafety.com/yuba-city-ca-pd,Eyes On Flock
+CA,Yuba County Sheriff,43,2026-11-13,44,48,0,county yuba,https://transparency.flocksafety.com/yuba-county-ca-so,Eyes On Flock
+CO,Arvada Police,16,2026-11-12,31,35,0,place arvada,https://transparency.flocksafety.com/arvada-co-pd,Eyes On Flock
+CO,Aurora Police,115,2026-11-13,270,297,0,place aurora,https://transparency.flocksafety.com/aurora-co-pd,Eyes On Flock
+CO,Boulder Police,31,2026-11-12,55,57,0,place boulder,https://transparency.flocksafety.com/boulder-co-pd,Eyes On Flock
+CO,Broomfield Police,6,2026-11-12,66,68,0,place broomfield,https://transparency.flocksafety.com/broomfield-co-pd,Eyes On Flock
+CO,Castle Rock Police,32,2026-11-12,65,68,0,place castle rock,https://transparency.flocksafety.com/castle-rock-co-pd,Eyes On Flock
+CO,Chaffee County Sheriff,5,2026-11-12,8,10,0,county chaffee,https://transparency.flocksafety.com/chaffee-county-co-so,Eyes On Flock
+CO,Clear Creek County Sheriff,5,2026-09-22,7,9,0,county clear creek,https://transparency.flocksafety.com/clear-creek-county-co-so,Eyes On Flock
+CO,Edgewater Police,1,2026-11-13,5,7,0,place edgewater,https://transparency.flocksafety.com/edgewater-co-pd,Eyes On Flock
+CO,El Paso County Sheriff,32,2026-11-13,181,313,0,county el paso,https://transparency.flocksafety.com/el-paso-co-so,Eyes On Flock
+CO,Erie Police,24,2026-11-12,30,31,0,place erie,https://transparency.flocksafety.com/co-erie-pd,Eyes On Flock
+CO,Firestone Police,19,2026-11-12,19,19,0,place firestone,https://transparency.flocksafety.com/firestone-co-pd,Eyes On Flock
+CO,Fort Collins Police,15,2026-06-01,23,25,0,place fort collins,https://transparency.flocksafety.com/fort-collins-co-pd,Eyes On Flock
+CO,Golden Police,11,2026-11-12,18,19,0,place golden,https://transparency.flocksafety.com/golden-co-pd,Eyes On Flock
+CO,Grand County Sheriff,13,2026-11-12,26,28,0,county grand,https://transparency.flocksafety.com/grand-county-co-so,Eyes On Flock
+CO,Grand Junction Police,12,2026-11-12,76,80,0,place grand junction,https://transparency.flocksafety.com/grand-junction-co-pd,Eyes On Flock
+CO,Greeley Police,17,2026-11-12,28,37,0,place greeley,https://transparency.flocksafety.com/greeley-co-pd,Eyes On Flock
+CO,Larimer County Sheriff,49,2026-11-12,141,160,0,county larimer,https://transparency.flocksafety.com/larimer-county-co-so,Eyes On Flock
+CO,Mesa County Sheriff,11,2026-11-12,110,115,0,county mesa,https://transparency.flocksafety.com/mesa-county-co-so,Eyes On Flock
+CO,Northglenn Police,10,2026-11-12,37,43,0,place northglenn,https://transparency.flocksafety.com/northglenn-co-pd,Eyes On Flock
+CO,Parker Police,12,2026-11-12,25,26,0,place parker,https://transparency.flocksafety.com/parker-co-pd,Eyes On Flock
+CO,Silverthorne Police,1,2026-11-12,8,8,0,place silverthorne,https://transparency.flocksafety.com/silverthorne-co-pd,Eyes On Flock
+CO,Summit County Sheriff,30,2026-11-12,37,37,0,county summit,https://transparency.flocksafety.com/summit-county-co-so,Eyes On Flock
+CO,Telluride Police,2,2026-10-14,2,2,0,place telluride,https://transparency.flocksafety.com/telluride-co-pd,Eyes On Flock
+CO,Thornton Police,16,2026-11-13,33,35,0,place thornton,https://transparency.flocksafety.com/thornton-co-pd,Eyes On Flock
+CO,Windsor Police,15,2026-11-13,17,21,0,place windsor,https://transparency.flocksafety.com/windsor-co-pd,Eyes On Flock
+CT,Avon Police,4,2026-11-12,8,8,0,place avon,https://transparency.flocksafety.com/avon-ct-pd,Eyes On Flock
+CT,Beacon Falls Police,8,2026-11-13,8,8,0,place beacon falls,https://transparency.flocksafety.com/beacon-falls-ct-pd,Eyes On Flock
+CT,Berlin Police,11,2026-11-13,13,13,0,place berlin,https://transparency.flocksafety.com/berlin-ct-pd,Eyes On Flock
+CT,Bloomfield Police,2,2026-11-12,3,9,0,place bloomfield,https://transparency.flocksafety.com/bloomfield-ct-pd,Eyes On Flock
+CT,Bristol Police,14,2026-11-12,15,17,0,place bristol,https://transparency.flocksafety.com/bristol-ct-pd,Eyes On Flock
+CT,Cheshire Police,12,2026-11-12,12,12,0,place cheshire,https://transparency.flocksafety.com/cheshire-ct-pd,Eyes On Flock
+CT,Farmington Police,7,2026-11-12,16,17,0,place farmington,https://transparency.flocksafety.com/farmington-ct-pd,Eyes On Flock
+CT,Glastonbury Police,22,2026-11-12,23,23,0,place glastonbury,https://transparency.flocksafety.com/glastonbury-ct-pd,Eyes On Flock
+CT,Ledyard Police,4,2026-11-12,13,13,0,place ledyard,https://transparency.flocksafety.com/ledyard-ct-pd,Eyes On Flock
+CT,Monroe Police,7,2026-11-12,7,7,0,place monroe,https://transparency.flocksafety.com/monroe-ct-pd,Eyes On Flock
+CT,Norwalk Police,11,2026-11-13,16,22,0,place norwalk,https://transparency.flocksafety.com/norwalk-ct-pd,Eyes On Flock
+CT,Norwich Police,28,2026-11-12,28,28,0,place norwich,https://transparency.flocksafety.com/norwich-ct-pd,Eyes On Flock
+CT,Orange Police,2,2026-11-13,2,6,0,place orange,https://transparency.flocksafety.com/orange-ct-pd,Eyes On Flock
+CT,Ridgefield Police,6,2026-11-12,7,7,0,place ridgefield,https://transparency.flocksafety.com/ridgefield-ct-pd,Eyes On Flock
+CT,Simsbury Police,6,2026-11-12,7,7,0,place simsbury,https://transparency.flocksafety.com/simsbury-ct-pd,Eyes On Flock
+CT,Waterford Police,4,2026-11-12,7,7,0,place waterford,https://transparency.flocksafety.com/waterford-ct-pd,Eyes On Flock
+DE,Dagsboro Police,2,2026-11-12,2,2,0,place dagsboro,https://transparency.flocksafety.com/dagsboro-de-pd,Eyes On Flock
+DE,Georgetown Police,5,2026-11-12,6,6,0,place georgetown,https://transparency.flocksafety.com/georgetown-de-pd,Eyes On Flock
+FL,Apopka Police,10,2026-11-13,28,30,0,place apopka,https://transparency.flocksafety.com/apopka-fl-pd,Eyes On Flock
+FL,Columbia County Sheriff,5,2026-11-12,29,31,0,county columbia,https://transparency.flocksafety.com/columbia-county-fl-so,Eyes On Flock
+FL,Franklin County Sheriff,12,2026-11-12,26,26,0,county franklin,https://transparency.flocksafety.com/franklin-county-fl-so,Eyes On Flock
+FL,Leon County Sheriff,36,2026-09-04,174,216,0,county leon,https://transparency.flocksafety.com/leon-county-fl-so,Eyes On Flock
+FL,Liberty County Sheriff,5,2026-11-12,11,11,0,county liberty,https://transparency.flocksafety.com/liberty-county-fl-so,Eyes On Flock
+FL,Miami Police,40,2026-11-12,76,121,0,place miami,https://transparency.flocksafety.com/miami-fl-pd,Eyes On Flock
+FL,Ocoee Police,16,2026-11-13,19,22,0,place ocoee,https://transparency.flocksafety.com/ocoee-fl-pd,Eyes On Flock
+FL,Okaloosa County Sheriff,18,2026-11-12,70,86,0,county okaloosa,https://transparency.flocksafety.com/okaloosa-county-fl-so,Eyes On Flock
+FL,Orange County Sheriff,34,2026-11-12,421,569,0,county orange,https://transparency.flocksafety.com/orange-county-fl-so,Eyes On Flock
+FL,St Augustine Police,8,2026-10-14,13,15,0,place st augustine,https://transparency.flocksafety.com/st-augustine-fl-pd,Eyes On Flock
+FL,St Johns County Sheriff,98,2026-11-13,191,206,0,county st johns,https://transparency.flocksafety.com/st-johns-county-fl-so,Eyes On Flock
+FL,St. Lucie County Sheriff,3,2026-11-12,159,179,0,county st lucie,https://transparency.flocksafety.com/st-lucie-county-fl-so,Eyes On Flock
+FL,Tallahassee Police,65,2026-11-12,131,166,0,place tallahassee,https://transparency.flocksafety.com/tallahassee-fl-pd,Eyes On Flock
+FL,West Melbourne Police,14,2026-10-14,24,25,0,place west melbourne,https://transparency.flocksafety.com/west-melbourne-fl-pd,Eyes On Flock
+FL,Winter Park Police,1,2026-11-12,21,27,0,place winter park,https://transparency.flocksafety.com/winter-park-fl-pd,Eyes On Flock
+GA,Austell Police,15,2026-11-12,18,18,0,place austell,https://transparency.flocksafety.com/austell-ga-pd,Eyes On Flock
+GA,Bibb County Sheriff,152,2026-11-12,159,165,0,county bibb,https://transparency.flocksafety.com/bibb-county-so-ga,Eyes On Flock
+GA,Chatham County Police,49,2026-11-12,308,331,0,county chatham,https://transparency.flocksafety.com/chatham-county-ga-pd,Eyes On Flock
+GA,Cherokee County Sheriff,115,2026-11-12,219,223,0,county cherokee,https://transparency.flocksafety.com/cherokee-county-ga-so,Eyes On Flock
+GA,Dillard Police,3,2026-11-12,3,3,0,place dillard,https://transparency.flocksafety.com/dillard-ga-pd,Eyes On Flock
+GA,Doraville Police,55,2026-11-12,64,65,0,place doraville,https://transparency.flocksafety.com/doraville-ga-pd,Eyes On Flock
+GA,Douglasville Police,53,2026-11-12,55,55,0,place douglasville,https://transparency.flocksafety.com/douglasville-ga-pd,Eyes On Flock
+GA,Dunwoody Police,81,2026-11-12,115,122,0,place dunwoody,https://transparency.flocksafety.com/dunwoody-ga-pd,Eyes On Flock
+GA,Glynn County Police,85,2026-11-21,134,153,0,county glynn,https://transparency.flocksafety.com/glynn-county-ga-pd-,Max Intel
+GA,Grady County Sheriff,10,2026-11-12,11,11,0,county grady,https://transparency.flocksafety.com/grady-county-ga-so,Eyes On Flock
+GA,Hall County Sheriff,61,2026-11-12,133,147,0,county hall,https://transparency.flocksafety.com/hall-county-ga-so,Eyes On Flock
+GA,Jackson County Sheriff,2,2026-11-13,71,74,0,county jackson,https://transparency.flocksafety.com/jackson-county-ga-so,Eyes On Flock
+GA,Kennesaw Police,18,2026-11-12,39,39,0,place kennesaw,https://transparency.flocksafety.com/kennesaw-ga-pd,Eyes On Flock
+GA,Newnan Police,5,2026-11-12,19,20,0,place newnan,https://transparency.flocksafety.com/newnan-ga-pd,Eyes On Flock
+GA,Oconee County Sheriff,23,2026-11-12,39,41,0,county oconee,https://transparency.flocksafety.com/oconee-county-ga-so,Eyes On Flock
+GA,Oxford Police,3,2026-11-12,3,3,0,place oxford,https://transparency.flocksafety.com/oxford-ga-pd,Eyes On Flock
+GA,Rabun County Sheriff,4,2026-11-13,12,12,0,county rabun,https://transparency.flocksafety.com/rabun-county-ga-so,Eyes On Flock
+GA,Rockdale County Sheriff,44,2026-11-12,118,129,0,county rockdale,https://transparency.flocksafety.com/rockdale-county-ga-so,Eyes On Flock
+GA,Roswell Police,99,2026-11-13,136,139,0,place roswell,https://transparency.flocksafety.com/roswell-ga-pd,Eyes On Flock
+GA,Savannah Police,105,2026-11-13,121,132,0,place savannah,https://transparency.flocksafety.com/savannah-ga-pd,Eyes On Flock
+GA,Sky Valley Police,3,2026-11-12,3,3,0,place sky valley,https://transparency.flocksafety.com/sky-valley-ga-pd,Eyes On Flock
+GA,Smyrna Police,58,2026-11-13,82,84,0,place smyrna,https://transparency.flocksafety.com/smyrna-ga-pd,Eyes On Flock
+GA,Thomas County Sheriff,13,2026-11-13,43,43,0,county thomas,https://transparency.flocksafety.com/thomas-county-ga-so,Eyes On Flock
+GA,Thunderbolt Police,2,2026-11-12,2,4,0,place thunderbolt,https://transparency.flocksafety.com/thunderbolt-ga-pd,Eyes On Flock
+GA,Walton County Sheriff,56,2026-11-12,100,103,0,county walton,https://transparency.flocksafety.com/walton-county-ga-so,Eyes On Flock
+GA,Woodstock Police,8,2026-11-13,16,16,0,place woodstock,https://transparency.flocksafety.com/woodstock-ga-pd,Eyes On Flock
+GA,Worth County Sheriff,8,2026-11-12,17,20,0,county worth,https://transparency.flocksafety.com/worth-county-ga-so,Eyes On Flock
+IA,Altoona Police,51,2026-11-12,59,63,0,place altoona,https://transparency.flocksafety.com/altoona-ia-pd,Eyes On Flock
+IA,Ankeny Police,15,2026-11-12,16,16,0,place ankeny,https://transparency.flocksafety.com/ankeny-ia-pd,Eyes On Flock
+IA,Burlington Police,12,2026-11-12,15,15,0,place burlington,https://transparency.flocksafety.com/burlington-ia-pd,Eyes On Flock
+IA,Cedar Rapids Police,69,2026-11-12,74,79,0,place cedar rapids,https://transparency.flocksafety.com/cedar-rapids-ia-pd,Eyes On Flock
+IA,Clarke County Sheriff,2,2026-11-12,3,3,0,county clarke,https://transparency.flocksafety.com/clarke-county-ia-so,Eyes On Flock
+IA,Clinton Police,8,2026-11-12,10,10,0,place clinton,https://transparency.flocksafety.com/clinton-ia-pd,Eyes On Flock
+IA,Clive Police,20,2026-11-12,20,20,0,place clive,https://transparency.flocksafety.com/clive-ia-pd,Eyes On Flock
+IA,Coralville Police,2,2026-02-25,10,10,0,place coralville,https://transparency.flocksafety.com/coralville-ia-pd,Eyes On Flock
+IA,Council Bluffs Police,26,2026-11-12,26,26,0,place council bluffs,https://transparency.flocksafety.com/council-bluffs-ia-pd,Eyes On Flock
+IA,Davenport Police,10,2026-11-13,11,17,0,place davenport,https://transparency.flocksafety.com/davenport-ia-pd,Eyes On Flock
+IA,Dewitt Police,7,2026-11-12,9,9,0,place dewitt,https://transparency.flocksafety.com/dewitt-ia-pd,Eyes On Flock
+IA,Indianola Police,8,2026-11-12,8,8,0,place indianola,https://transparency.flocksafety.com/indianola-ia-pd,Eyes On Flock
+IA,Johnson County Sheriff,7,2026-11-13,57,58,0,county johnson,https://transparency.flocksafety.com/johnson-county-ia-so,Eyes On Flock
+IA,Newton Police,11,2026-11-12,11,11,0,place newton,https://transparency.flocksafety.com/newton-ia-pd,Eyes On Flock
+IA,Norwalk Police,5,2026-11-13,5,5,0,place norwalk,https://transparency.flocksafety.com/norwalk-ia-pd,Eyes On Flock
+IA,Pleasant Hill Police,6,2026-11-12,7,7,0,place pleasant hill,https://transparency.flocksafety.com/pleasant-hill-ia-pd,Eyes On Flock
+IA,Sioux City Police,12,2026-11-13,28,28,0,place sioux city,https://transparency.flocksafety.com/sioux-city-ia-pd,Eyes On Flock
+IA,Story County Sheriff,2,2026-11-12,41,41,0,county story,https://transparency.flocksafety.com/story-county-ia-so,Eyes On Flock
+IA,Urbandale Police,28,2026-11-13,29,30,0,place urbandale,https://transparency.flocksafety.com/urbandale-ia-pd,Eyes On Flock
+IA,West Des Moines Police,57,2026-11-12,67,69,0,place west des moines,https://transparency.flocksafety.com/west-des-moines-ia-pd,Eyes On Flock
+ID,Bannock County Sheriff,13,2026-11-12,51,54,0,county bannock,https://transparency.flocksafety.com/bannock-county-id-so,Eyes On Flock
+ID,Bellevue Police,2,2026-11-13,3,3,0,place bellevue,https://transparency.flocksafety.com/bellevue-id-pd-,Eyes On Flock
+ID,Pocatello Police,36,2026-11-13,37,38,0,place pocatello,https://transparency.flocksafety.com/pocatello-id-pd,Eyes On Flock
+ID,Twin Falls Police,40,2026-11-12,43,44,0,place twin falls,https://transparency.flocksafety.com/twin-falls-id-pd,Eyes On Flock
+IL,Arlington Heights Police,32,2026-11-12,33,35,0,place arlington heights,https://transparency.flocksafety.com/arlington-heights-il-pd-,Eyes On Flock
+IL,Bartlett Police,8,2026-11-12,12,12,0,place bartlett,https://transparency.flocksafety.com/bartlett-il-pd,Eyes On Flock
+IL,Bethany Police,2,2026-11-13,2,2,0,place bethany,https://transparency.flocksafety.com/bethany-il-pd,Eyes On Flock
+IL,Bourbonnais Police,12,2026-11-12,13,16,0,place bourbonnais,https://transparency.flocksafety.com/bourbonnais-il-pd,Eyes On Flock
+IL,Bradley Police,10,2026-11-12,14,15,0,place bradley,https://transparency.flocksafety.com/bradley-il-pd,Eyes On Flock
+IL,Braidwood Police,11,2026-11-12,11,11,0,place braidwood,https://transparency.flocksafety.com/braidwood-il-pd,Eyes On Flock
+IL,Champaign Police,85,2026-11-12,89,102,0,place champaign,https://transparency.flocksafety.com/champaign-il-pd,Eyes On Flock
+IL,Cicero Police,31,2026-11-12,38,38,0,place cicero,https://transparency.flocksafety.com/cicero-il-pd,Eyes On Flock
+IL,Crystal Lake Police,12,2026-11-12,13,14,0,place crystal lake,https://transparency.flocksafety.com/crystal-lake-il-pd,Eyes On Flock
+IL,Darien Police,12,2026-11-12,13,14,0,place darien,https://transparency.flocksafety.com/darien-il-pd,Eyes On Flock
+IL,Decatur Police,119,2026-11-13,126,129,0,place decatur,https://transparency.flocksafety.com/decatur-il-pd,Eyes On Flock
+IL,East Peoria Police,19,2026-11-12,22,26,0,place east peoria,https://transparency.flocksafety.com/east-peoria-il-pd,Eyes On Flock
+IL,Effingham Police,6,2026-11-13,10,10,0,place effingham,https://transparency.flocksafety.com/effingham-il-pd,Eyes On Flock
+IL,Flossmoor Police,11,2026-11-12,16,16,0,place flossmoor,https://transparency.flocksafety.com/flossmoor-il-pd,Eyes On Flock
+IL,Frankfort Police,19,2026-11-13,20,20,0,place frankfort,https://transparency.flocksafety.com/frankfort-il-pd,Eyes On Flock
+IL,Galesburg Police,10,2026-11-13,11,11,0,place galesburg,https://transparency.flocksafety.com/galesburg-il-pd,Eyes On Flock
+IL,Glencoe Police,8,2026-11-12,11,11,0,place glencoe,https://transparency.flocksafety.com/glencoe-il-pd,Eyes On Flock
+IL,Inverness Police,22,2026-11-13,26,27,0,place inverness,https://transparency.flocksafety.com/inverness-il-pd,Eyes On Flock
+IL,Kane County Sheriff,26,2026-11-12,285,337,0,county kane,https://transparency.flocksafety.com/kane-county-il-so,Eyes On Flock
+IL,Kenilworth Village Police,6,2026-11-12,6,6,0,place kenilworth,https://transparency.flocksafety.com/kenilworth-village-il-pd,Eyes On Flock
+IL,Kildeer Police,2,2026-11-13,4,4,0,place kildeer,https://transparency.flocksafety.com/kildeer-il-pd,Eyes On Flock
+IL,Knox County Sheriff,16,2026-11-12,25,25,0,county knox,https://transparency.flocksafety.com/knox-county-il-so,Eyes On Flock
+IL,Loves Park Police,22,2026-11-13,35,39,0,place loves park,https://transparency.flocksafety.com/loves-park-il-pd,Eyes On Flock
+IL,Manhattan Police,6,2026-11-21,7,7,0,place manhattan,https://transparency.flocksafety.com/village-of-manhattan-il-pd,Max Intel
+IL,Manteno Police,6,2026-11-12,8,12,0,place manteno,https://transparency.flocksafety.com/manteno-il-pd,Eyes On Flock
+IL,Metamora Police,5,2026-11-12,5,5,0,place metamora,https://transparency.flocksafety.com/metamora-il-pd,Eyes On Flock
+IL,Niles Police,21,2026-11-13,28,28,0,place niles,https://transparency.flocksafety.com/niles-il-pd,Eyes On Flock
+IL,Palatine Police,28,2026-11-12,38,38,0,place palatine,https://transparency.flocksafety.com/palatine-il-pd,Eyes On Flock
+IL,Palos Hills Police,7,2026-11-12,7,9,0,place palos hills,https://transparency.flocksafety.com/palos-hills-il-pd,Eyes On Flock
+IL,Park Ridge Police,9,2026-11-12,10,10,0,place park ridge,https://transparency.flocksafety.com/park-ridge-il-pd,Eyes On Flock
+IL,Peru Police,14,2026-11-12,14,14,0,place peru,https://transparency.flocksafety.com/peru-il-pd,Eyes On Flock
+IL,Pontiac Police,4,2026-11-12,4,4,0,place pontiac,https://transparency.flocksafety.com/pontiac-il-pd,Eyes On Flock
+IL,Quincy Police,21,2026-11-12,26,26,0,place quincy,https://transparency.flocksafety.com/quincy-il-pd,Eyes On Flock
+IL,River Grove Police,8,2026-11-12,12,12,0,place river grove,https://transparency.flocksafety.com/river-grove-il-pd-,Eyes On Flock
+IL,Rolling Meadows Police,11,2026-11-12,13,20,0,place rolling meadows,https://transparency.flocksafety.com/rolling-meadows-il-pd,Eyes On Flock
+IL,Romeoville Police,23,2026-11-12,32,32,0,place romeoville,https://transparency.flocksafety.com/romeoville-il-pd,Eyes On Flock
+IL,Sangamon County Sheriff,20,2026-11-13,178,201,0,county sangamon,https://transparency.flocksafety.com/sangamon-county-il-so,Eyes On Flock
+IL,St Charles Police,10,2026-11-13,24,24,0,place st charles,https://transparency.flocksafety.com/st-charles-il-pd,Eyes On Flock
+IL,Sugar Grove Police,7,2026-11-12,7,7,0,place sugar grove,https://transparency.flocksafety.com/sugar-grove-il-pd-,Eyes On Flock
+IL,Warrenville Police,14,2026-11-13,14,15,0,place warrenville,https://transparency.flocksafety.com/warrenville-il-pd,Eyes On Flock
+IL,West Dundee Police,6,2026-11-12,7,7,0,place west dundee,https://transparency.flocksafety.com/west-dundee-il-pd,Eyes On Flock
+IL,Willowbrook Police,17,2026-11-12,19,24,0,place willowbrook,https://transparency.flocksafety.com/willowbrook-il-pd,Eyes On Flock
+IL,Wilmette Police,22,2026-11-13,27,27,0,place wilmette,https://transparency.flocksafety.com/wilmette-il-pd-,Eyes On Flock
+IN,Allen County Sheriff,10,2026-11-12,120,130,0,county allen,https://transparency.flocksafety.com/allen-county-in-so,Eyes On Flock
+IN,Auburn Police,8,2026-11-12,12,12,0,place auburn,https://transparency.flocksafety.com/auburn-in-pd,Eyes On Flock
+IN,Avon Police,6,2026-11-13,23,25,0,place avon,https://transparency.flocksafety.com/avon-in-pd,Eyes On Flock
+IN,Berne Police,2,2026-11-13,2,2,0,place berne,https://transparency.flocksafety.com/berne-in-pd,Eyes On Flock
+IN,Blackford County Sheriff,6,2026-11-13,12,12,0,county blackford,https://transparency.flocksafety.com/blackford-county-in-so,Eyes On Flock
+IN,Bluffton Police,4,2026-11-12,6,6,0,place bluffton,https://transparency.flocksafety.com/bluffton-in-pd,Eyes On Flock
+IN,Boone County Sheriff,12,2026-11-12,54,56,0,county boone,https://transparency.flocksafety.com/boone-county-in-so,Eyes On Flock
+IN,Fort Wayne Police,40,2026-09-23,87,95,0,place fort wayne,https://transparency.flocksafety.com/fort-wayne-in-pd-,Eyes On Flock
+IN,Greene County Sheriff,5,2026-11-12,29,29,0,county greene,https://transparency.flocksafety.com/greene-county-in-so,Eyes On Flock
+IN,Greenfield Police,17,2026-11-13,20,22,0,place greenfield,https://transparency.flocksafety.com/greenfield-in-pd,Eyes On Flock
+IN,Greenwood Police,22,2026-11-12,62,68,0,place greenwood,https://transparency.flocksafety.com/greenwood-in-pd,Eyes On Flock
+IN,Hancock County Sheriff,31,2026-11-12,73,76,0,county hancock,https://transparency.flocksafety.com/hancock-county-in-so,Eyes On Flock
+IN,Hendricks County Sheriff,19,2026-11-12,114,120,0,county hendricks,https://transparency.flocksafety.com/hendricks-county-in-so,Eyes On Flock
+IN,Johnson County Sheriff,12,2026-11-12,123,134,0,county johnson,https://transparency.flocksafety.com/johnson-county-in-so,Eyes On Flock
+IN,Lafayette Police,30,2026-11-12,39,40,0,place lafayette,https://transparency.flocksafety.com/lafayette-pd-in,Eyes On Flock
+IN,Lawrence Police,39,2026-11-12,41,42,0,place lawrence,https://transparency.flocksafety.com/lawrence-in-pd,Eyes On Flock
+IN,Madison Police,2,2026-11-20,5,15,0,place madison,https://transparency.flocksafety.com/madison-in-pd,Max Intel
+IN,Michigan City Police,60,2026-11-12,75,76,0,place michigan city,https://transparency.flocksafety.com/michigan-city-in-pd,Eyes On Flock
+IN,Mooresville Police,7,2026-11-12,9,9,0,place mooresville,https://transparency.flocksafety.com/mooresville-in-pd,Eyes On Flock
+IN,New Haven Police,6,2026-11-12,7,7,0,place new haven,https://transparency.flocksafety.com/new-haven-in-pd,Eyes On Flock
+IN,Plainfield Police,24,2026-11-12,24,24,0,place plainfield,https://transparency.flocksafety.com/plainfield-in-pd,Eyes On Flock
+IN,Scott County Sheriff,5,2026-11-12,7,7,0,county scott,https://transparency.flocksafety.com/scott-county-in-so,Eyes On Flock
+IN,Seelyville Police,2,2026-11-12,2,2,0,place seelyville,https://transparency.flocksafety.com/seelyville-in-pd,Eyes On Flock
+IN,Shelby County Sheriff,12,2026-11-12,27,30,0,county shelby,https://transparency.flocksafety.com/shelby-county-in-so,Eyes On Flock
+IN,Vermillion County Sheriff,3,2026-11-12,7,8,0,county vermillion,https://transparency.flocksafety.com/vermillion-county-in-so,Eyes On Flock
+IN,Vigo County Sheriff,19,2026-11-12,93,96,0,county vigo,https://transparency.flocksafety.com/vigo-county-in-so,Eyes On Flock
+IN,Warrick County Sheriff,12,2026-11-12,28,30,0,county warrick,https://transparency.flocksafety.com/warrick-co-in-so,Eyes On Flock
+IN,Washington County Sheriff,4,2026-11-12,5,6,0,county washington,https://transparency.flocksafety.com/washington-county-in-so,Eyes On Flock
+IN,Wells County Sheriff,6,2026-11-12,13,13,0,county wells,https://transparency.flocksafety.com/wells-county-in-so,Eyes On Flock
+IN,West Lafayette Police,4,2026-11-12,13,15,0,place west lafayette,https://transparency.flocksafety.com/west-lafayette-in-pd,Eyes On Flock
+IN,Zionsville Police,11,2026-11-12,11,11,0,place zionsville,https://transparency.flocksafety.com/zionsville-in-pd,Eyes On Flock
+KS,Butler County Sheriff,15,2026-11-12,50,50,0,county butler,https://transparency.flocksafety.com/butler-county-ks-so,Eyes On Flock
+KS,Gray County Sheriff,4,2026-11-13,4,4,0,county gray,https://transparency.flocksafety.com/gray-county-ks-so,Eyes On Flock
+KS,Hesston Police,3,2026-11-12,3,3,0,place hesston,https://transparency.flocksafety.com/hesston-ks-pd,Eyes On Flock
+KS,Leavenworth Police,19,2026-11-12,21,23,0,place leavenworth,https://transparency.flocksafety.com/leavenworth-ks-pd,Eyes On Flock
+KS,Newton Police,9,2026-11-13,10,10,0,place newton,https://transparency.flocksafety.com/newton-ks-pd,Eyes On Flock
+KS,Pawnee County Sheriff,4,2026-11-12,6,6,0,county pawnee,https://transparency.flocksafety.com/pawnee-county-ks-so,Eyes On Flock
+KS,Wellington Police,4,2026-11-12,4,4,0,place wellington,https://transparency.flocksafety.com/wellington-ks-pd,Eyes On Flock
+KS,Wichita Police,191,2026-11-13,367,375,0,place wichita,https://transparency.flocksafety.com/wichita-ks-pd,Eyes On Flock
+KY,Allen County Sheriff,6,2026-11-12,10,10,0,county allen,https://transparency.flocksafety.com/allen-county-ky-so,Eyes On Flock
+KY,Boyle County Sheriff,11,2026-11-12,21,22,0,county boyle,https://transparency.flocksafety.com/boyle-county-ky-so,Eyes On Flock
+KY,Calloway County Sheriff,4,2026-11-12,6,6,0,county calloway,https://transparency.flocksafety.com/calloway-county-ky-so,Eyes On Flock
+KY,Elizabethtown Police,45,2026-11-12,63,63,0,place elizabethtown,https://transparency.flocksafety.com/elizabethtown-ky-pd,Eyes On Flock
+KY,Georgetown Police,13,2026-11-12,21,21,0,place georgetown,https://transparency.flocksafety.com/georgetown-ky-pd,Eyes On Flock
+KY,Glasgow Police,14,2026-11-12,14,15,0,place glasgow,https://transparency.flocksafety.com/glasgow-ky-pd,Eyes On Flock
+KY,Leitchfield Police,9,2026-11-13,12,12,0,place leitchfield,https://transparency.flocksafety.com/leitchfield-ky-pd,Eyes On Flock
+KY,Logan County Sheriff,5,2026-11-12,12,12,0,county logan,https://transparency.flocksafety.com/logan-county-ky-so,Eyes On Flock
+KY,Louisville Metro Police,294,2026-11-12,477,490,0,place louisville,https://transparency.flocksafety.com/louisville-metro-ky-pd,Eyes On Flock
+KY,Muhlenberg County Sheriff,3,2026-11-12,13,15,0,county muhlenberg,https://transparency.flocksafety.com/muhlenberg-county-ky-so,Eyes On Flock
+KY,Paducah Police,32,2026-11-12,32,32,0,place paducah,https://transparency.flocksafety.com/paducah-ky-pd,Eyes On Flock
+KY,Scott County Sheriff,10,2026-11-20,38,38,0,county scott,https://transparency.flocksafety.com/scott-co-ky-so,Max Intel
+LA,Baton Rouge Police,13,2026-11-12,178,213,0,place baton rouge,https://transparency.flocksafety.com/baton-rouge-la-pd,Eyes On Flock
+LA,Central Police,11,2026-11-12,17,17,0,place central,https://transparency.flocksafety.com/central-la-pd-,Eyes On Flock
+MA,Abington Police,6,2026-11-12,7,7,0,place abington,https://transparency.flocksafety.com/abington-ma-pd,Eyes On Flock
+MA,Auburn Police,1,2026-11-12,6,7,0,place auburn,https://transparency.flocksafety.com/auburn-ma-pd,Eyes On Flock
+MA,Barnstable Police,4,2026-09-04,4,4,0,place barnstable,https://transparency.flocksafety.com/barnstable-ma-pd,Eyes On Flock
+MA,Beverly Police,4,2026-11-12,5,5,0,place beverly,https://transparency.flocksafety.com/beverly-ma-pd,Eyes On Flock
+MA,Braintree Police,14,2026-11-12,25,27,0,place braintree,https://transparency.flocksafety.com/braintree-ma-pd,Eyes On Flock
+MA,Cohasset Police,4,2026-10-14,4,4,0,place cohasset,https://transparency.flocksafety.com/cohasset-ma-pd,Eyes On Flock
+MA,Douglas Police,7,2026-11-12,8,8,0,place douglas,https://transparency.flocksafety.com/douglas-ma-pd,Eyes On Flock
+MA,East Bridgewater Police,1,2026-11-12,1,1,0,place east bridgewater,https://transparency.flocksafety.com/east-bridgewater-ma-pd,Eyes On Flock
+MA,Franklin Police,2,2026-11-13,2,2,0,place franklin,https://transparency.flocksafety.com/franklin-ma-pd,Eyes On Flock
+MA,Hingham Police,1,2026-11-13,2,2,0,place hingham,https://transparency.flocksafety.com/hingham-ma-pd,Eyes On Flock
+MA,Hull Police,2,2026-11-12,4,4,0,place hull,https://transparency.flocksafety.com/hull-ma-pd,Eyes On Flock
+MA,Lowell Police,37,2026-11-12,44,45,0,place lowell,https://transparency.flocksafety.com/lowell-ma-pd,Eyes On Flock
+MA,Marlborough Police,5,2026-11-12,7,7,0,place marlborough,https://transparency.flocksafety.com/marlborough-ma-pd,Eyes On Flock
+MA,Medway Police,8,2026-11-12,9,10,0,place medway,https://transparency.flocksafety.com/medway-ma-pd,Eyes On Flock
+MA,Melrose Police,3,2026-11-12,3,4,0,place melrose,https://transparency.flocksafety.com/melrose-ma-pd,Eyes On Flock
+MA,Nahant Police,1,2026-11-12,1,1,0,place nahant,https://transparency.flocksafety.com/nahant-ma-pd,Eyes On Flock
+MA,Pembroke Police,7,2026-11-13,7,7,0,place pembroke,https://transparency.flocksafety.com/pembroke-ma-pd,Eyes On Flock
+MA,Springfield Police,25,2026-11-13,53,56,0,place springfield,https://transparency.flocksafety.com/springfield-ma-pd,Eyes On Flock
+MA,Taunton Police,18,2026-11-12,20,20,0,place taunton,https://transparency.flocksafety.com/taunton-ma-pd,Eyes On Flock
+MA,Tewksbury Police,21,2026-10-14,21,23,0,place tewksbury,https://transparency.flocksafety.com/tewksbury-ma-pd,Eyes On Flock
+MA,Wareham Police,1,2026-11-13,6,6,0,place wareham,https://transparency.flocksafety.com/wareham-ma-pd,Eyes On Flock
+MD,Anne Arundel County Police,189,2026-11-12,217,298,0,county anne arundel,https://transparency.flocksafety.com/anne-arundel-county-md-pd-,Eyes On Flock
+MD,Delmar Police,1,2026-10-14,1,1,0,place delmar,https://transparency.flocksafety.com/delmar-md-pd,Eyes On Flock
+MD,Hagerstown Police,20,2026-11-13,21,25,0,place hagerstown,https://transparency.flocksafety.com/hagerstown-md-pd,Eyes On Flock
+MD,Salisbury Police,29,2026-11-12,48,76,0,place salisbury,https://transparency.flocksafety.com/salisbury-md-pd,Eyes On Flock
+MD,Washington County Sheriff,2,2026-11-13,44,54,0,county washington,https://transparency.flocksafety.com/washington-county-md-so,Eyes On Flock
+ME,Falmouth Police,4,2026-10-14,4,4,0,place falmouth,https://transparency.flocksafety.com/falmouth-me-pd,Eyes On Flock
+MI,Adrian Police,10,2026-11-12,12,12,0,place adrian,https://transparency.flocksafety.com/adrian-mi-pd,Eyes On Flock
+MI,Battle Creek Police,10,2026-11-12,15,19,0,place battle creek,https://transparency.flocksafety.com/battle-creek-mi-pd,Eyes On Flock
+MI,Coldwater Police,5,2026-11-12,5,5,0,place coldwater,https://transparency.flocksafety.com/coldwater-mi-pd,Eyes On Flock
+MI,Grand Rapids Police,29,2026-11-12,35,39,0,place grand rapids,https://transparency.flocksafety.com/grand-rapids-mi-pd,Eyes On Flock
+MI,Grand Traverse County Sheriff,28,2026-11-12,28,28,0,county grand traverse,https://transparency.flocksafety.com/grand-traverse-county-mi-so,Eyes On Flock
+MI,Grandville Police,9,2026-11-13,15,15,0,place grandville,https://transparency.flocksafety.com/grandville-pd-mi,Eyes On Flock
+MI,Hazel Park Police,7,2026-11-12,8,8,0,place hazel park,https://transparency.flocksafety.com/hazel-park-mi-pd,Eyes On Flock
+MI,Jackson Police,10,2026-11-12,25,26,0,place jackson,https://transparency.flocksafety.com/jackson-mi-pd,Eyes On Flock
+MI,Kalamazoo Police,40,2026-11-12,50,61,0,place kalamazoo,https://transparency.flocksafety.com/kalamazoo-mi-pd,Eyes On Flock
+MI,Kent County Sheriff,62,2026-11-12,210,229,0,county kent,https://transparency.flocksafety.com/kent-county-mi-so,Eyes On Flock
+MI,Kentwood Police,21,2026-11-12,27,32,0,place kentwood,https://transparency.flocksafety.com/kentwood-mi-pd,Eyes On Flock
+MI,Livonia Police,25,2026-11-12,38,49,0,place livonia,https://transparency.flocksafety.com/livonia-mi-pd,Eyes On Flock
+MI,Monroe Police,16,2026-11-12,16,16,0,place monroe,https://transparency.flocksafety.com/monroe-mi-pd,Eyes On Flock
+MI,Muskegon County Sheriff,8,2026-11-21,84,94,0,county muskegon,https://transparency.flocksafety.com/muskegon-county-mi-so,Max Intel
+MI,Muskegon Police,22,2026-11-12,25,26,0,place muskegon,https://transparency.flocksafety.com/muskegon-mi-pd,Eyes On Flock
+MI,Oakland County Sheriff,101,2026-11-12,488,505,0,county oakland,https://transparency.flocksafety.com/oakland-county-mi-so,Eyes On Flock
+MI,Ottawa County Sheriff,31,2026-11-13,75,87,0,county ottawa,https://transparency.flocksafety.com/ottawa-county-mi-so,Eyes On Flock
+MI,Portage Police,31,2026-11-12,32,34,0,place portage,https://transparency.flocksafety.com/portage-mi-pd,Eyes On Flock
+MI,Sterling Heights Police,23,2026-11-12,27,27,0,place sterling heights,https://transparency.flocksafety.com/sterling-heights-mi-pd,Eyes On Flock
+MI,Troy Police,27,2026-11-12,31,32,0,place troy,https://transparency.flocksafety.com/troy-mi-pd-,Eyes On Flock
+MI,Walker Police,7,2026-11-13,15,15,0,place walker,https://transparency.flocksafety.com/walker-mi-pd,Eyes On Flock
+MI,Wyoming Police,44,2026-11-12,50,55,0,place wyoming,https://transparency.flocksafety.com/wyoming-mi-pd,Eyes On Flock
+MN,Anoka County Sheriff,13,2026-11-12,134,138,0,county anoka,https://transparency.flocksafety.com/anoka-county-mn-so,Eyes On Flock
+MN,Anoka Police,7,2026-11-12,9,9,0,place anoka,https://transparency.flocksafety.com/anoka-mn-pd,Eyes On Flock
+MN,Becker County Sheriff,5,2026-11-12,14,15,0,county becker,https://transparency.flocksafety.com/becker-county-mn-so,Eyes On Flock
+MN,Blaine Police,31,2026-11-12,39,41,0,place blaine,https://transparency.flocksafety.com/blaine-mn-pd,Eyes On Flock
+MN,Brooklyn Center Police,9,2026-11-12,27,27,0,place brooklyn center,https://transparency.flocksafety.com/brooklyn-center-mn-pd,Eyes On Flock
+MN,Chisago County Sheriff,15,2026-11-13,24,26,0,county chisago,https://transparency.flocksafety.com/chisago-county-mn-so,Eyes On Flock
+MN,Columbia Heights Police,5,2026-11-12,9,9,0,place columbia heights,https://transparency.flocksafety.com/columbia-heights-mn-pd,Eyes On Flock
+MN,Coon Rapids Police,14,2026-11-13,31,33,0,place coon rapids,https://transparency.flocksafety.com/coon-rapids-mn-pd,Eyes On Flock
+MN,Deephaven Police,4,2026-11-13,4,4,0,place deephaven,https://transparency.flocksafety.com/deephaven-mn-pd,Eyes On Flock
+MN,Detroit Lakes Police,6,2026-11-12,8,9,0,place detroit lakes,https://transparency.flocksafety.com/detroit-lakes-mn-pd,Eyes On Flock
+MN,Eagan Police,13,2026-11-13,15,17,0,place eagan,https://transparency.flocksafety.com/eagan-mn-pd,Eyes On Flock
+MN,Edina Police,22,2026-11-12,46,47,0,place edina,https://transparency.flocksafety.com/edina-mn-pd,Eyes On Flock
+MN,Elk River Police,18,2026-11-13,20,21,0,place elk river,https://transparency.flocksafety.com/elk-river-mn-pd,Eyes On Flock
+MN,Faribault Police,10,2026-11-12,10,10,0,place faribault,https://transparency.flocksafety.com/faribault-mn-pd,Eyes On Flock
+MN,Forest Lake Police,17,2026-11-12,18,18,0,place forest lake,https://transparency.flocksafety.com/forest-lake-mn-pd,Eyes On Flock
+MN,Fridley Police,8,2026-11-13,21,21,0,place fridley,https://transparency.flocksafety.com/fridley-mn-pd,Eyes On Flock
+MN,Hennepin County Sheriff,2,2026-11-12,396,503,0,county hennepin,https://transparency.flocksafety.com/hennepin-county-mn-so,Eyes On Flock
+MN,Lake City Police,3,2026-11-12,3,3,0,place lake city,https://transparency.flocksafety.com/lake-city-mn-pd,Eyes On Flock
+MN,Lakeville Police,20,2026-11-12,21,21,0,place lakeville,https://transparency.flocksafety.com/lakeville-mn-pd,Eyes On Flock
+MN,Maple Grove Police,1,2026-11-13,7,7,0,place maple grove,https://transparency.flocksafety.com/maple-grove-mn-pd,Eyes On Flock
+MN,Maplewood Police,19,2026-11-12,28,28,0,place maplewood,https://transparency.flocksafety.com/maplewood-mn-pd,Eyes On Flock
+MN,Medina Police,4,2026-11-12,7,9,0,place medina,https://transparency.flocksafety.com/medina-mn-pd,Eyes On Flock
+MN,Moorhead Police,8,2026-11-13,13,13,0,place moorhead,https://transparency.flocksafety.com/moorhead-mn-pd,Eyes On Flock
+MN,New Brighton Police,7,2026-11-13,10,11,0,place new brighton,https://transparency.flocksafety.com/new-brighton-dept-of-pub-safety-mn,Eyes On Flock
+MN,New Prague Police,4,2026-11-12,4,4,0,place new prague,https://transparency.flocksafety.com/new-prague-mn-pd,Eyes On Flock
+MN,Orono Police,2,2026-11-12,4,4,0,place orono,https://transparency.flocksafety.com/orono-mn-pd,Eyes On Flock
+MN,Owatonna Police,8,2026-11-13,12,12,0,place owatonna,https://transparency.flocksafety.com/owatonna-mn-pd,Eyes On Flock
+MN,Plymouth Police,13,2026-11-13,28,29,0,place plymouth,https://transparency.flocksafety.com/plymouth-mn-pd,Eyes On Flock
+MN,Ramsey Police,8,2026-11-12,8,8,0,place ramsey,https://transparency.flocksafety.com/ramsey-mn-pd,Eyes On Flock
+MN,Roseville Police,10,2026-11-12,11,17,0,place roseville,https://transparency.flocksafety.com/roseville-mn-pd,Eyes On Flock
+MN,South St. Paul Police,9,2026-11-13,9,9,0,place south st paul,https://transparency.flocksafety.com/south-saint-paul-mn-pd,Eyes On Flock
+MN,Spring Lake Park Police,2,2026-11-12,5,5,0,place spring lake park,https://transparency.flocksafety.com/spring-lake-park-mn-pd,Eyes On Flock
+MN,St Louis County Sheriff,6,2026-11-12,9,10,0,county st louis,https://transparency.flocksafety.com/st-louis-county-mn-so,Eyes On Flock
+MN,St. Cloud Police,5,2026-11-13,12,22,0,place st cloud,https://transparency.flocksafety.com/st-cloud-mn-pd,Eyes On Flock
+MN,St. Louis Park Police,16,2026-11-12,32,32,0,place st louis park,https://transparency.flocksafety.com/saint-louis-park-mn-pd,Eyes On Flock
+MN,Stillwater Police,17,2026-11-12,25,26,0,place stillwater,https://transparency.flocksafety.com/stillwater-mn-pd,Eyes On Flock
+MN,Wright County Sheriff,11,2026-11-12,16,16,0,county wright,https://transparency.flocksafety.com/wright-county-mn-so,Eyes On Flock
+MN,Wyoming Police,4,2026-11-12,6,6,0,place wyoming,https://transparency.flocksafety.com/wyoming-mn-pd,Eyes On Flock
+MO,Audrain County Sheriff,4,2026-11-12,4,4,0,county audrain,https://transparency.flocksafety.com/audrain-county-mo-so,Eyes On Flock
+MO,Ballwin Police,6,2026-11-12,9,9,0,place ballwin,https://transparency.flocksafety.com/ballwin-mo-pd,Eyes On Flock
+MO,Belton Police,12,2026-11-12,25,25,0,place belton,https://transparency.flocksafety.com/belton-mo-pd,Eyes On Flock
+MO,Bowling Green Police,4,2026-11-12,5,5,0,place bowling green,https://transparency.flocksafety.com/bowling-green-mo-pd,Eyes On Flock
+MO,Brentwood Police,10,2026-11-12,22,24,0,place brentwood,https://transparency.flocksafety.com/brentwood-mo-pd,Eyes On Flock
+MO,Buchanan County Sheriff,15,2026-11-12,55,55,0,county buchanan,https://transparency.flocksafety.com/buchanan-county-mo-so,Eyes On Flock
+MO,Chesterfield Police,11,2026-07-22,48,49,0,place chesterfield,https://transparency.flocksafety.com/chesterfield-mo-pd,Eyes On Flock
+MO,Clayton Police,14,2026-11-12,23,25,0,place clayton,https://transparency.flocksafety.com/clayton-mo-pd,Eyes On Flock
+MO,Festus Police,10,2026-11-12,15,17,0,place festus,https://transparency.flocksafety.com/festus-mo-pd,Eyes On Flock
+MO,Glendale Police,5,2026-11-12,6,6,0,place glendale,https://transparency.flocksafety.com/glendale-mo-pd,Eyes On Flock
+MO,Hannibal Police,10,2026-11-12,12,13,0,place hannibal,https://transparency.flocksafety.com/hannibal-mo-pd,Eyes On Flock
+MO,Hazelwood Police,11,2026-11-12,15,15,0,place hazelwood,https://transparency.flocksafety.com/hazelwood-mo-pd,Eyes On Flock
+MO,Jasper County Sheriff,1,2026-11-13,24,24,0,county jasper,https://transparency.flocksafety.com/jasper-county-mo-so,Eyes On Flock
+MO,Joplin Police,11,2026-11-13,14,14,0,place joplin,https://transparency.flocksafety.com/joplin-mo-pd,Eyes On Flock
+MO,Kirkwood Police,7,2026-11-12,11,11,0,place kirkwood,https://transparency.flocksafety.com/kirkwood-mo-pd,Eyes On Flock
+MO,Lebanon Police,10,2026-11-12,15,23,0,place lebanon,https://transparency.flocksafety.com/lebanon-mo-pd,Eyes On Flock
+MO,Lee's Summit Police,55,2026-11-12,68,73,0,place lees summit,https://transparency.flocksafety.com/lees-summit-mo-pd,Eyes On Flock
+MO,Liberty Police,12,2026-11-13,21,21,0,place liberty,https://transparency.flocksafety.com/liberty-mo-pd,Eyes On Flock
+MO,Louisiana Police,7,2026-11-12,12,12,0,place louisiana,https://transparency.flocksafety.com/louisiana-mo-pd,Eyes On Flock
+MO,Manchester Police,8,2026-11-12,12,15,0,place manchester,https://transparency.flocksafety.com/manchester-mo-pd,Eyes On Flock
+MO,Maplewood Police,5,2026-11-13,7,10,0,place maplewood,https://transparency.flocksafety.com/maplewood-mo-pd,Eyes On Flock
+MO,Maryland Heights Police,21,2026-11-12,40,40,0,place maryland heights,https://transparency.flocksafety.com/maryland-heights-mo-pd,Eyes On Flock
+MO,Monett Police,5,2026-11-13,6,6,0,place monett,https://transparency.flocksafety.com/monett-mo-pd,Eyes On Flock
+MO,Nixa Police,4,2026-11-12,5,5,0,place nixa,https://transparency.flocksafety.com/nixa-mo-pd,Eyes On Flock
+MO,Odessa Police,1,2026-11-12,1,1,0,place odessa,https://transparency.flocksafety.com/odessa-mo-pd,Eyes On Flock
+MO,Olivette Police,6,2026-11-12,10,10,0,place olivette,https://transparency.flocksafety.com/olivette-mo-pd,Eyes On Flock
+MO,Overland Police,15,2026-11-12,25,28,0,place overland,https://transparency.flocksafety.com/overland-mo-pd,Eyes On Flock
+MO,Phelps County Sheriff,6,2026-10-14,8,9,0,county phelps,https://transparency.flocksafety.com/phelps-county-mo-so,Eyes On Flock
+MO,Pulaski County Sheriff,6,2026-11-12,14,15,0,county pulaski,https://transparency.flocksafety.com/pulaski-county-mo-so,Eyes On Flock
+MO,Richmond Heights Police,7,2026-11-12,10,18,0,place richmond heights,https://transparency.flocksafety.com/richmond-heights-mo-pd,Eyes On Flock
+MO,Scott City Police,2,2026-11-12,3,4,0,place scott city,https://transparency.flocksafety.com/scott-city-mo-pd,Eyes On Flock
+MO,Sedalia Police,11,2026-11-12,11,11,0,place sedalia,https://transparency.flocksafety.com/sedalia-mo-pd,Eyes On Flock
+MO,Shrewsbury Police,8,2026-11-13,14,14,0,place shrewsbury,https://transparency.flocksafety.com/shrewsbury-mo-pd,Eyes On Flock
+MO,Springfield Police,41,2026-11-12,64,75,0,place springfield,https://transparency.flocksafety.com/springfield-mo-pd,Eyes On Flock
+MO,St Peters Police,11,2026-11-12,40,72,0,place st peters,https://transparency.flocksafety.com/st-peters-mo-pd,Eyes On Flock
+MO,St. Francois County Sheriff,14,2026-11-12,50,52,0,county st francois,https://transparency.flocksafety.com/st-francois-county-mo-so,Eyes On Flock
+MO,St. Joseph Police,23,2026-11-12,45,45,0,place st joseph,https://transparency.flocksafety.com/st-joseph-mo-pd,Eyes On Flock
+MO,Webster Groves Police,6,2026-11-12,7,7,0,place webster groves,https://transparency.flocksafety.com/webster-groves-mo-pd,Eyes On Flock
+MO,Wentzville Police,27,2026-11-13,38,51,0,place wentzville,https://transparency.flocksafety.com/wentzville-mo-pd,Eyes On Flock
+MO,Wright City Police,2,2026-11-12,2,2,0,place wright city,https://transparency.flocksafety.com/wright-city-mo-pd,Eyes On Flock
+NC,Apex Police,8,2026-11-12,12,12,0,place apex,https://transparency.flocksafety.com/apex-nc-pd,Eyes On Flock
+NC,Bessemer City Police,9,2026-11-12,9,9,0,place bessemer city,https://transparency.flocksafety.com/bessemer-city-nc-pd,Eyes On Flock
+NC,Black Mountain Police,5,2026-11-12,8,10,0,place black mountain,https://transparency.flocksafety.com/black-mountain-nc-pd,Eyes On Flock
+NC,Boiling Springs Police,4,2026-11-13,4,4,0,place boiling springs,https://transparency.flocksafety.com/boiling-springs-nc-pd,Eyes On Flock
+NC,Boone Police,3,2026-11-12,17,17,0,place boone,https://transparency.flocksafety.com/boone-nc-pd,Eyes On Flock
+NC,Brunswick County Sheriff,16,2026-11-12,51,51,0,county brunswick,https://transparency.flocksafety.com/brunswick-county-nc-so,Eyes On Flock
+NC,Carolina Beach Police,5,2026-11-13,6,6,0,place carolina beach,https://transparency.flocksafety.com/carolina-beach-nc-pd-,Eyes On Flock
+NC,Catawba County Sheriff,16,2026-11-12,71,71,0,county catawba,https://transparency.flocksafety.com/catawba-county-nc-so,Eyes On Flock
+NC,Cleveland County Sheriff,33,2026-11-12,43,43,0,county cleveland,https://transparency.flocksafety.com/cleveland-county-so-,Eyes On Flock
+NC,Columbus Police,4,2026-11-13,5,5,0,place columbus,https://transparency.flocksafety.com/columbus-nc-pd,Eyes On Flock
+NC,Craven County Sheriff,2,2026-11-12,13,18,0,county craven,https://transparency.flocksafety.com/craven-county-abc-board-nc,Eyes On Flock
+NC,Dare County Sheriff,14,2026-11-12,59,59,0,county dare,https://transparency.flocksafety.com/dare-county-nc-so,Eyes On Flock
+NC,Fuquay-Varina Police,15,2026-11-13,15,16,0,place fuquay varina,https://transparency.flocksafety.com/nc-fuquay-varina-pd,Eyes On Flock
+NC,Greensboro Police,4,2026-11-12,54,68,0,place greensboro,https://transparency.flocksafety.com/greensboro-nc-pd,Eyes On Flock
+NC,Henderson County Sheriff,13,2026-11-12,45,45,0,county henderson,https://transparency.flocksafety.com/henderson-county-nc-so-,Eyes On Flock
+NC,Hickory Police,11,2026-11-13,18,18,0,place hickory,https://transparency.flocksafety.com/hickory-nc-pd,Eyes On Flock
+NC,Hoke County Sheriff,7,2026-11-13,21,26,0,county hoke,https://transparency.flocksafety.com/hoke-county-nc-so,Eyes On Flock
+NC,Hudson Police,2,2026-11-12,2,2,0,place hudson,https://transparency.flocksafety.com/hudson-nc-pd,Eyes On Flock
+NC,Huntersville Police,34,2026-11-12,39,53,0,place huntersville,https://transparency.flocksafety.com/huntersville-pd-nc,Eyes On Flock
+NC,Kill Devil Hills Police,6,2026-11-13,14,14,0,place kill devil hills,https://transparency.flocksafety.com/kill-devil-hills-nc-pd,Eyes On Flock
+NC,Lenoir Police,15,2026-11-13,21,23,0,place lenoir,https://transparency.flocksafety.com/lenoir-nc-pd,Eyes On Flock
+NC,Matthews Police,12,2026-11-12,23,26,0,place matthews,https://transparency.flocksafety.com/matthews-nc-pd,Eyes On Flock
+NC,Mitchell County Sheriff,10,2026-11-13,12,12,0,county mitchell,https://transparency.flocksafety.com/mitchell-county-nc-so,Eyes On Flock
+NC,Monroe Police,16,2026-11-12,33,33,0,place monroe,https://transparency.flocksafety.com/monroe-nc-pd,Eyes On Flock
+NC,Nags Head Police,12,2026-11-12,13,13,0,place nags head,https://transparency.flocksafety.com/nags-head-nc-pd,Eyes On Flock
+NC,New Hanover County Sheriff,38,2026-09-23,61,61,0,county new hanover,https://transparency.flocksafety.com/new-hanover-county-nc-so,Eyes On Flock
+NC,Ocean Isle Beach Police,2,2026-11-13,2,2,0,place ocean isle beach,https://transparency.flocksafety.com/ocean-isle-beach-nc-pd,Eyes On Flock
+NC,Pender County Sheriff,9,2026-11-12,20,20,0,county pender,https://transparency.flocksafety.com/pender-county-nc-so,Eyes On Flock
+NC,Pinehurst Police,9,2026-11-13,14,14,0,place pinehurst,https://transparency.flocksafety.com/pinehurst-nc-pd,Eyes On Flock
+NC,Pineville Police,8,2026-11-12,18,19,0,place pineville,https://transparency.flocksafety.com/pineville-nc-pd,Eyes On Flock
+NC,Raleigh Police,29,2026-11-12,106,137,0,place raleigh,https://transparency.flocksafety.com/raleigh-nc-pd,Eyes On Flock
+NC,Rowan County Sheriff,10,2026-11-13,15,19,0,county rowan,https://transparency.flocksafety.com/rowan-county-nc-so,Eyes On Flock
+NC,Roxboro Police,6,2026-11-12,7,7,0,place roxboro,https://transparency.flocksafety.com/roxboro-nc-pd,Eyes On Flock
+NC,Smithfield Police,8,2026-07-22,9,9,0,place smithfield,https://transparency.flocksafety.com/smithfield-nc-pd,Eyes On Flock
+NC,Southern Shores Police,12,2026-11-12,12,12,0,place southern shores,https://transparency.flocksafety.com/southern-shores-nc-pd,Eyes On Flock
+NC,Surf City Police,4,2026-11-12,8,8,0,place surf city,https://transparency.flocksafety.com/surf-city-nc-pd,Eyes On Flock
+NC,Vance County Sheriff,9,2026-11-13,28,31,0,county vance,https://transparency.flocksafety.com/vance-county-nc-so,Eyes On Flock
+NC,Waxhaw Police,7,2026-11-12,30,34,0,place waxhaw,https://transparency.flocksafety.com/waxhaw-nc-pd,Eyes On Flock
+NC,Wilkesboro Police,4,2026-11-12,6,6,0,place wilkesboro,https://transparency.flocksafety.com/wilkesboro-nc-pd,Eyes On Flock
+NC,Wrightsville Beach Police,4,2026-11-12,4,4,0,place wrightsville beach,https://transparency.flocksafety.com/wrightsville-beach-nc-pd,Eyes On Flock
+ND,Fargo Police,21,2026-11-13,36,51,0,place fargo,https://transparency.flocksafety.com/fargo-nd-pd,Eyes On Flock
+ND,West Fargo Police,48,2026-11-13,52,54,0,place west fargo,https://transparency.flocksafety.com/nd-west-fargo-pd,Eyes On Flock
+NE,Antelope County Sheriff,4,2026-11-13,7,7,0,county antelope,https://transparency.flocksafety.com/antelope-county-ne-so,Eyes On Flock
+NE,Chadron Police,3,2026-11-12,3,3,0,place chadron,https://transparency.flocksafety.com/chadron-ne-pd,Eyes On Flock
+NE,Dakota County Sheriff,4,2026-11-12,29,33,0,county dakota,https://transparency.flocksafety.com/dakota-county-ne-so,Eyes On Flock
+NE,Douglas County Sheriff,22,2026-11-12,47,79,0,county douglas,https://transparency.flocksafety.com/douglas-county-ne-so,Eyes On Flock
+NE,Hall County Sheriff,6,2026-11-12,15,21,0,county hall,https://transparency.flocksafety.com/hall-county-ne-so,Eyes On Flock
+NE,Lincoln County Sheriff,6,2026-11-13,33,38,0,county lincoln,https://transparency.flocksafety.com/lincoln-county-so-ne,Eyes On Flock
+NE,Phelps County Sheriff,2,2026-11-12,2,2,0,county phelps,https://transparency.flocksafety.com/phelps-county-ne-so,Eyes On Flock
+NE,Sarpy County Sheriff,31,2026-11-12,38,73,0,county sarpy,https://transparency.flocksafety.com/sarpy-county-ne-so,Eyes On Flock
+NE,Wheeler County Sheriff,5,2026-11-13,5,5,0,county wheeler,https://transparency.flocksafety.com/wheeler-county-ne-so-,Eyes On Flock
+NJ,Edison Police,25,2026-11-12,49,50,0,place edison,https://transparency.flocksafety.com/edison-nj-pd,Eyes On Flock
+NM,Las Cruces Police,43,2026-11-12,56,56,0,place las cruces,https://transparency.flocksafety.com/las-cruces-nm-pd,Eyes On Flock
+NV,Carson City Sheriff,37,2026-11-12,39,39,0,county carson city,https://transparency.flocksafety.com/carson-city-nv-so,Eyes On Flock
+NV,Las Vegas Dept. Public Safety Police,22,2026-11-13,164,217,0,place las vegas,https://transparency.flocksafety.com/city-of-las-vegas-nv-department-of-public-safety,Eyes On Flock
+NV,Mineral County Sheriff,4,2026-11-12,4,4,0,county mineral,https://transparency.flocksafety.com/mineral-county-nv-so,Eyes On Flock
+NV,Reno Police,29,2026-11-12,103,125,0,place reno,https://transparency.flocksafety.com/reno-nv-pd,Eyes On Flock
+NV,Sparks Police,61,2026-11-12,63,63,0,place sparks,https://transparency.flocksafety.com/sparks-nv-pd,Eyes On Flock
+NV,Storey County Sheriff,7,2026-11-12,7,7,0,county storey,https://transparency.flocksafety.com/storey-county-nv-so,Eyes On Flock
+NV,Washoe County Sheriff,144,2026-11-12,227,250,0,county washoe,https://transparency.flocksafety.com/washoe-county-nv-so,Eyes On Flock
+NY,Albany County Sheriff,29,2026-11-12,127,142,0,county albany,https://transparency.flocksafety.com/albany-county-ny-so,Eyes On Flock
+NY,Columbia County Sheriff,10,2026-11-12,15,18,0,county columbia,https://transparency.flocksafety.com/columbia-county-ny-so,Eyes On Flock
+OH,Akron Police,146,2026-11-13,156,162,0,place akron,https://transparency.flocksafety.com/akron-oh-pd,Eyes On Flock
+OH,Ashland Police,15,2026-11-12,20,20,0,place ashland,https://transparency.flocksafety.com/ashland-oh-pd,Eyes On Flock
+OH,Auglaize County Sheriff,7,2026-11-12,36,37,0,county auglaize,https://transparency.flocksafety.com/auglaize-county-oh-so,Eyes On Flock
+OH,Avon Lake Police,11,2026-11-13,15,15,0,place avon lake,https://transparency.flocksafety.com/avon-lake-oh-pd,Eyes On Flock
+OH,Beachwood Police,10,2026-11-13,14,34,0,place beachwood,https://transparency.flocksafety.com/beachwood-oh-pd,Eyes On Flock
+OH,Belpre Police,3,2026-11-13,4,4,0,place belpre,https://transparency.flocksafety.com/belpre-oh-pd,Eyes On Flock
+OH,Bexley Police,10,2026-11-12,12,35,0,place bexley,https://transparency.flocksafety.com/bexley-oh-pd,Eyes On Flock
+OH,Brunswick Police,10,2026-11-12,11,12,0,place brunswick,https://transparency.flocksafety.com/brunswick-oh-pd,Eyes On Flock
+OH,Carrollton Police,5,2026-11-12,6,6,0,place carrollton,https://transparency.flocksafety.com/carrollton-oh-pd,Eyes On Flock
+OH,Chardon Police,7,2026-06-01,9,9,0,place chardon,https://transparency.flocksafety.com/chardon-oh-pd,Eyes On Flock
+OH,Chillicothe Police,11,2026-11-13,13,13,0,place chillicothe,https://transparency.flocksafety.com/oh-chillicothe-pd,Eyes On Flock
+OH,Clark County Sheriff,33,2026-06-01,88,89,0,county clark,https://transparency.flocksafety.com/clark-county-oh-so,Eyes On Flock
+OH,Cuyahoga Falls Police,28,2026-11-12,36,39,0,place cuyahoga falls,https://transparency.flocksafety.com/cuyahoga-falls-oh-pd,Eyes On Flock
+OH,Defiance County Sheriff,6,2026-09-22,7,7,0,county defiance,https://transparency.flocksafety.com/defiance-county-oh-so,Eyes On Flock
+OH,Delaware Police,17,2026-11-12,18,18,0,place delaware,https://transparency.flocksafety.com/oh-delaware-pd,Eyes On Flock
+OH,Dublin Police,35,2026-11-12,44,44,0,place dublin,https://transparency.flocksafety.com/dublin-oh-pd,Eyes On Flock
+OH,Elmore Police,2,2026-11-12,5,5,0,place elmore,https://transparency.flocksafety.com/elmore-oh-pd,Eyes On Flock
+OH,Elyria Police,25,2026-11-13,34,43,0,place elyria,https://transparency.flocksafety.com/elyria-oh-pd,Eyes On Flock
+OH,Fairfield Police,59,2026-11-13,60,60,0,place fairfield,https://transparency.flocksafety.com/fairfield-oh-pd,Eyes On Flock
+OH,Forest Park Police,35,2026-11-13,48,48,0,place forest park,https://transparency.flocksafety.com/forest-park-oh-pd,Eyes On Flock
+OH,Grandview Heights Police,8,2026-11-12,13,13,0,place grandview heights,https://transparency.flocksafety.com/grandview-heights-oh-pd,Eyes On Flock
+OH,Granville Police,2,2026-11-12,9,9,0,place granville,https://transparency.flocksafety.com/granville-oh-pd,Eyes On Flock
+OH,Grove City Police,33,2026-11-13,44,44,0,place grove city,https://transparency.flocksafety.com/grove-city-oh-pd,Eyes On Flock
+OH,Hamilton Township Police,21,2026-11-13,38,39,0,place hamilton,https://transparency.flocksafety.com/hamilton-township-oh-pd,Eyes On Flock
+OH,Heath Police,10,2026-11-12,14,14,0,place heath,https://transparency.flocksafety.com/heath-oh-pd,Eyes On Flock
+OH,Hebron Police,8,2026-11-12,9,9,0,place hebron,https://transparency.flocksafety.com/hebron-oh-pd,Eyes On Flock
+OH,Hilliard Police,15,2026-11-13,20,20,0,place hilliard,https://transparency.flocksafety.com/hilliard-oh-pd,Eyes On Flock
+OH,Holland Police,4,2026-11-12,4,4,0,place holland,https://transparency.flocksafety.com/holland-oh-pd,Eyes On Flock
+OH,Indian Hill Police,34,2026-11-12,34,34,0,place indian hill,https://transparency.flocksafety.com/indian-hill-oh-pd,Eyes On Flock
+OH,Licking County Sheriff,65,2026-11-12,175,177,0,county licking,https://transparency.flocksafety.com/licking-county-oh-so,Eyes On Flock
+OH,Lorain Police,40,2026-11-12,45,45,0,place lorain,https://transparency.flocksafety.com/lorain-oh-pd,Eyes On Flock
+OH,Lucas County Sheriff,32,2026-11-12,297,309,0,county lucas,https://transparency.flocksafety.com/lucas-county-oh-so,Eyes On Flock
+OH,Mansfield Police,24,2026-11-13,34,34,0,place mansfield,https://transparency.flocksafety.com/mansfield-oh-pd,Eyes On Flock
+OH,Marion County Sheriff,34,2026-11-12,35,37,0,county marion,https://transparency.flocksafety.com/marion-county-oh-so,Eyes On Flock
+OH,Marysville Police,14,2026-11-12,25,26,0,place marysville,https://transparency.flocksafety.com/marysville-oh-pd,Eyes On Flock
+OH,Maumee Police,12,2026-11-12,13,13,0,place maumee,https://transparency.flocksafety.com/maumee-oh-pd,Eyes On Flock
+OH,Medina Police,12,2026-11-12,12,15,0,place medina,https://transparency.flocksafety.com/medina-oh-pd-,Eyes On Flock
+OH,Mentor-on-the-Lake Police,3,2026-11-12,3,3,0,place mentor on the lake,https://transparency.flocksafety.com/mentor-on-the-lake-oh-pd,Eyes On Flock
+OH,Miami County Sheriff,13,2026-11-12,48,49,0,county miami,https://transparency.flocksafety.com/miami-county-oh-so,Eyes On Flock
+OH,Mount Orab Police,3,2026-11-12,5,5,0,place mount orab,https://transparency.flocksafety.com/mount-orab-oh-pd,Eyes On Flock
+OH,Mount Vernon Police,8,2026-11-12,13,13,0,place mount vernon,https://transparency.flocksafety.com/mount-vernon-oh-pd,Eyes On Flock
+OH,Muskingum County Sheriff,13,2026-11-13,27,27,0,county muskingum,https://transparency.flocksafety.com/muskingum-county-oh-so,Eyes On Flock
+OH,North Canton Police,5,2026-11-12,5,8,0,place north canton,https://transparency.flocksafety.com/north-canton-oh-pd,Eyes On Flock
+OH,North Olmsted Police,26,2026-11-12,42,48,0,place north olmsted,https://transparency.flocksafety.com/north-olmsted-oh-pd,Eyes On Flock
+OH,Norton Police,10,2026-11-12,11,11,0,place norton,https://transparency.flocksafety.com/norton-oh-pd,Eyes On Flock
+OH,Oberlin Police,4,2026-11-13,4,4,0,place oberlin,https://transparency.flocksafety.com/oberlin-oh-pd,Eyes On Flock
+OH,Ottawa County Sheriff,18,2026-11-13,33,33,0,county ottawa,https://transparency.flocksafety.com/ottawa-county-oh-so,Eyes On Flock
+OH,Parma Police,12,2026-11-13,32,40,0,place parma,https://transparency.flocksafety.com/parma-oh-pd,Eyes On Flock
+OH,Perry County Sheriff,5,2026-11-12,9,9,0,county perry,https://transparency.flocksafety.com/perry-county-oh-so,Eyes On Flock
+OH,Reynoldsburg Police,30,2026-11-12,47,47,0,place reynoldsburg,https://transparency.flocksafety.com/reynoldsburg-oh-pd,Eyes On Flock
+OH,Richland County Sheriff,15,2026-11-12,87,88,0,county richland,https://transparency.flocksafety.com/richland-county-oh-so,Eyes On Flock
+OH,Springdale Police,12,2026-11-12,15,15,0,place springdale,https://transparency.flocksafety.com/springdale-oh-pd,Eyes On Flock
+OH,Springfield Police,37,2026-11-13,42,42,0,place springfield,https://transparency.flocksafety.com/springfield-oh-pd,Eyes On Flock
+OH,Sylvania Police,17,2026-11-12,19,19,0,place sylvania,https://transparency.flocksafety.com/sylvania-oh-pd,Eyes On Flock
+OH,Toledo Police,115,2026-11-13,193,204,0,place toledo,https://transparency.flocksafety.com/toledo-oh-pd,Eyes On Flock
+OH,Troy Police,13,2026-11-13,17,17,0,place troy,https://transparency.flocksafety.com/troy-oh-pd,Eyes On Flock
+OH,Twinsburg Police,14,2026-11-12,17,17,0,place twinsburg,https://transparency.flocksafety.com/twinsburg-oh-pd,Eyes On Flock
+OH,Wadsworth Police,15,2026-11-12,21,21,0,place wadsworth,https://transparency.flocksafety.com/wadsworth-oh-pd,Eyes On Flock
+OH,Wapakoneta Police,7,2026-11-12,8,9,0,place wapakoneta,https://transparency.flocksafety.com/wapakoneta-oh-pd,Eyes On Flock
+OH,Warren County Sheriff,23,2026-11-12,187,193,0,county warren,https://transparency.flocksafety.com/warren-county-oh-so,Eyes On Flock
+OH,Willard Police,2,2026-11-12,2,2,0,place willard,https://transparency.flocksafety.com/oh-willard-pd,Eyes On Flock
+OH,Wilmington Police,17,2026-11-12,19,19,0,place wilmington,https://transparency.flocksafety.com/wilmington-oh-pd,Eyes On Flock
+OH,Worthington Police,14,2026-11-12,24,24,0,place worthington,https://transparency.flocksafety.com/worthington-oh-pd,Eyes On Flock
+OH,Wyoming Police,8,2026-11-13,8,8,0,place wyoming,https://transparency.flocksafety.com/wyoming-oh-pd,Eyes On Flock
+OK,Bartlesville Police,8,2026-11-12,10,10,0,place bartlesville,https://transparency.flocksafety.com/bartlesville-ok-pd-,Eyes On Flock
+OK,Coweta Police,2,2026-09-05,2,2,0,place coweta,https://transparency.flocksafety.com/coweta-ok-pd,Eyes On Flock
+OK,Del City Police,10,2026-11-13,10,10,0,place del city,https://transparency.flocksafety.com/del-city-ok-pd,Eyes On Flock
+OK,Edmond Police,14,2026-11-12,36,36,0,place edmond,https://transparency.flocksafety.com/edmond-ok-pd,Eyes On Flock
+OK,Lawton Police,29,2026-11-12,35,36,0,place lawton,https://transparency.flocksafety.com/lawton-ok-pd,Eyes On Flock
+OK,Muskogee Police,10,2026-11-12,12,12,0,place muskogee,https://transparency.flocksafety.com/muskogee-ok-pd,Eyes On Flock
+OK,Piedmont Police,5,2026-11-13,5,5,0,place piedmont,https://transparency.flocksafety.com/piedmont-ok-pd-,Eyes On Flock
+OK,Sand Springs Police,6,2026-11-13,9,9,0,place sand springs,https://transparency.flocksafety.com/sand-springs-ok-pd,Eyes On Flock
+OR,Douglas County Sheriff,8,2026-11-12,38,69,0,county douglas,https://transparency.flocksafety.com/douglas-county-or-so,Eyes On Flock
+OR,Jackson County Sheriff,20,2026-11-12,68,77,0,county jackson,https://transparency.flocksafety.com/jackson-county-or-so,Eyes On Flock
+OR,Roseburg Police,15,2026-11-12,17,17,0,place roseburg,https://transparency.flocksafety.com/roseburg-or-pd,Eyes On Flock
+PA,Hermitage Police,11,2026-06-28,13,29,0,place hermitage,https://transparency.flocksafety.com/hermitage-pa-pd,Eyes On Flock
+RI,Cranston Police,28,2026-11-12,28,29,0,place cranston,https://transparency.flocksafety.com/cranston-ri-pd,Eyes On Flock
+RI,Cumberland Police,11,2026-11-13,11,13,0,place cumberland,https://transparency.flocksafety.com/cumberland-ri-pd,Eyes On Flock
+RI,Johnston Police,5,2026-11-12,7,7,0,place johnston,https://transparency.flocksafety.com/johnston-ri-pd,Eyes On Flock
+RI,Newport Police,6,2026-11-13,8,8,0,place newport,https://transparency.flocksafety.com/newport-ri-pd,Eyes On Flock
+RI,North Providence Police,8,2026-11-12,9,10,0,place north providence,https://transparency.flocksafety.com/north-providence-ri-pd,Eyes On Flock
+RI,Providence Police,60,2026-11-12,89,91,0,place providence,https://transparency.flocksafety.com/providence-pd-npd-lpr-study-ri,Eyes On Flock
+RI,Smithfield Police,2,2026-11-12,10,10,0,place smithfield,https://transparency.flocksafety.com/smithfield-ri-pd,Eyes On Flock
+RI,Tiverton Police,2,2026-11-12,4,4,0,place tiverton,https://transparency.flocksafety.com/tiverton-ri-pd,Eyes On Flock
+RI,Warwick Police,11,2026-11-13,19,22,0,place warwick,https://transparency.flocksafety.com/warwick-ri-pd,Eyes On Flock
+RI,West Greenwich Police,3,2026-11-13,4,4,0,place west greenwich,https://transparency.flocksafety.com/west-greenwich-ri-pd,Eyes On Flock
+SC,Chester County Sheriff,52,2026-11-12,54,54,0,county chester,https://transparency.flocksafety.com/chester-county-sc-so,Eyes On Flock
+SC,Elgin Police,2,2026-11-12,4,4,0,place elgin,https://transparency.flocksafety.com/elgin-sc-pd,Eyes On Flock
+SC,Florence Police,54,2026-11-12,54,57,0,place florence,https://transparency.flocksafety.com/florence-sc-pd,Eyes On Flock
+SC,Folly Beach Police,2,2026-11-12,2,3,0,place folly beach,https://transparency.flocksafety.com/folly-beach-sc-pd,Eyes On Flock
+SC,Georgetown County Sheriff,34,2026-11-13,34,34,0,county georgetown,https://transparency.flocksafety.com/georgetown-county-sc-so,Eyes On Flock
+SC,Goose Creek Police,12,2026-11-21,16,16,0,place goose creek,https://transparency.flocksafety.com/goose-creek-sc-pd-,Max Intel
+SC,Greenville Police,53,2026-11-12,74,78,0,place greenville,https://transparency.flocksafety.com/greenville-sc-pd,Eyes On Flock
+SC,Greenwood Police,35,2026-11-13,44,44,0,place greenwood,https://transparency.flocksafety.com/greenwood-sc-pd,Eyes On Flock
+SC,Horry County Police,31,2026-11-21,126,135,0,county horry,https://transparency.flocksafety.com/horry-county-sc-pd,Max Intel
+SC,Kershaw County Sheriff,10,2026-11-12,30,32,0,county kershaw,https://transparency.flocksafety.com/kershaw-county-sc-so,Eyes On Flock
+SC,Mount Pleasant Police,22,2026-11-12,28,30,0,place mount pleasant,https://transparency.flocksafety.com/mount-pleasant-sc-pd,Eyes On Flock
+SC,Oconee County Sheriff,6,2026-11-12,17,17,0,county oconee,https://transparency.flocksafety.com/oconee-county-sc-so,Eyes On Flock
+SC,Pickens County Sheriff,16,2026-11-12,57,59,0,county pickens,https://transparency.flocksafety.com/pickens-county-sc-so,Eyes On Flock
+SC,Travelers Rest Police,8,2026-11-12,23,23,0,place travelers rest,https://transparency.flocksafety.com/travelers-rest-sc-pd,Eyes On Flock
+SC,York County Sheriff,18,2026-11-13,118,129,0,county york,https://transparency.flocksafety.com/york-county-sc-so,Eyes On Flock
+SD,Brookings Police,7,2026-11-12,8,12,0,place brookings,https://transparency.flocksafety.com/brookings-sd-pd,Eyes On Flock
+SD,Sioux Falls Police,34,2026-11-12,137,148,0,place sioux falls,https://transparency.flocksafety.com/sioux-falls-sd-pd,Eyes On Flock
+SD,Summerset Police,5,2026-11-12,5,5,0,place summerset,https://transparency.flocksafety.com/summerset-sd-pd,Eyes On Flock
+SD,Union County Sheriff,4,2026-11-12,5,5,0,county union,https://transparency.flocksafety.com/union-county-sd-so-,Eyes On Flock
+TN,Blount County Sheriff,21,2026-11-12,53,57,0,county blount,https://transparency.flocksafety.com/blount-county-tn-so,Eyes On Flock
+TN,Collegedale Police,6,2026-11-13,14,14,0,place collegedale,https://transparency.flocksafety.com/collegedale-tn-pd,Eyes On Flock
+TN,Johnson City Police,149,2026-11-12,217,249,0,place johnson city,https://transparency.flocksafety.com/johnson-city-tn-pd,Eyes On Flock
+TN,Johnson County Sheriff,4,2026-11-13,6,6,0,county johnson,https://transparency.flocksafety.com/johnson-county-tn-so,Eyes On Flock
+TN,Kingsport Police,10,2026-11-12,31,32,0,place kingsport,https://transparency.flocksafety.com/kingsport-tn-pd,Eyes On Flock
+TN,La Vergne Police,18,2026-11-13,28,29,0,place la vergne,https://transparency.flocksafety.com/la-vergne-tn-pd,Eyes On Flock
+TN,Maryville Police,16,2026-11-12,17,18,0,place maryville,https://transparency.flocksafety.com/maryville-tn-pd,Eyes On Flock
+TN,Monroe County Sheriff,5,2026-11-13,31,34,0,county monroe,https://transparency.flocksafety.com/monroe-county-tn-so,Eyes On Flock
+TN,Piperton Police,7,2026-11-13,7,7,0,place piperton,https://transparency.flocksafety.com/piperton-tn-pd,Eyes On Flock
+TN,Sevierville Police,17,2026-11-12,26,40,0,place sevierville,https://transparency.flocksafety.com/sevierville-tn-pd,Eyes On Flock
+TN,Shelby County Sheriff,178,2026-11-12,828,856,0,county shelby,https://transparency.flocksafety.com/shelby-county-tn-so,Eyes On Flock
+TN,Shelbyville Police,14,2026-11-12,19,19,0,place shelbyville,https://transparency.flocksafety.com/shelbyville-tn-pd,Eyes On Flock
+TN,Spring Hill Police,12,2026-11-12,13,13,0,place spring hill,https://transparency.flocksafety.com/spring-hill-tn-pd,Eyes On Flock
+TN,Stewart County Sheriff,4,2026-11-12,7,7,0,county stewart,https://transparency.flocksafety.com/stewart-county-tn-so,Eyes On Flock
+TX,Abilene Police,13,2026-11-13,35,36,0,place abilene,https://transparency.flocksafety.com/abilene-tx-pd,Eyes On Flock
+TX,Alvin Police,30,2026-11-12,39,40,0,place alvin,https://transparency.flocksafety.com/alvin-tx-pd,Eyes On Flock
+TX,Amarillo Police,99,2026-11-13,132,138,0,place amarillo,https://transparency.flocksafety.com/amarillo-tx-pd,Eyes On Flock
+TX,Arlington Police,134,2026-11-13,151,197,0,place arlington,https://transparency.flocksafety.com/arlington-tx-pd,Eyes On Flock
+TX,Bedford Police,14,2026-11-12,22,27,0,place bedford,https://transparency.flocksafety.com/bedford-tx-pd,Eyes On Flock
+TX,Bee Cave Police,2,2026-11-13,25,25,0,place bee cave,https://transparency.flocksafety.com/bee-cave-tx-pd,Eyes On Flock
+TX,Bexar County Sheriff,38,2026-11-12,544,574,0,county bexar,https://transparency.flocksafety.com/bexar-county-tx-so,Eyes On Flock
+TX,Boerne Police,17,2026-11-13,17,17,0,place boerne,https://transparency.flocksafety.com/boerne-tx-pd,Eyes On Flock
+TX,Brazos County Sheriff,10,2026-11-12,132,134,0,county brazos,https://transparency.flocksafety.com/brazos-county-tx-so,Eyes On Flock
+TX,Bryan Police,22,2026-11-12,36,37,0,place bryan,https://transparency.flocksafety.com/bryan-tx-pd,Eyes On Flock
+TX,Buda Police,6,2026-11-12,13,13,0,place buda,https://transparency.flocksafety.com/buda-tx-pd,Eyes On Flock
+TX,Carrollton Police,68,2026-11-13,74,104,0,place carrollton,https://transparency.flocksafety.com/carrollton-tx-pd,Eyes On Flock
+TX,Chambers County Sheriff,34,2026-11-12,96,96,0,county chambers,https://transparency.flocksafety.com/chambers-county-tx-so,Eyes On Flock
+TX,College Station Police,84,2026-11-13,84,85,0,place college station,https://transparency.flocksafety.com/college-station-tx-pd,Eyes On Flock
+TX,Colleyville Police,19,2026-11-12,22,28,0,place colleyville,https://transparency.flocksafety.com/colleyville-pd-tx,Eyes On Flock
+TX,Conroe Police,56,2026-11-12,80,89,0,place conroe,https://transparency.flocksafety.com/conroe-tx-pd,Eyes On Flock
+TX,Dallas Police,698,2026-11-13,933,961,0,place dallas,https://transparency.flocksafety.com/dallas-tx-pd,Eyes On Flock
+TX,DeSoto Police,5,2026-11-12,5,5,0,place desoto,https://transparency.flocksafety.com/desoto-tx-pd,Eyes On Flock
+TX,Denton Police,10,2026-11-12,67,75,0,place denton,https://transparency.flocksafety.com/denton-tx-pd,Eyes On Flock
+TX,Edinburg Police,29,2026-11-12,42,45,0,place edinburg,https://transparency.flocksafety.com/edinburg-tx-pd,Eyes On Flock
+TX,El Paso Police,2,2026-11-12,171,234,0,place el paso,https://transparency.flocksafety.com/el-paso-tx-pd-,Eyes On Flock
+TX,Fair Oaks Ranch Police,8,2026-11-13,10,11,0,place fair oaks ranch,https://transparency.flocksafety.com/fair-oaks-ranch-tx-pd,Eyes On Flock
+TX,Farmers Branch Police,47,2026-11-12,52,66,0,place farmers branch,https://transparency.flocksafety.com/farmers-branch-tx-pd,Eyes On Flock
+TX,Frisco Police,121,2026-11-12,136,149,0,place frisco,https://transparency.flocksafety.com/frisco-tx-pd,Eyes On Flock
+TX,Garland Police,61,2026-11-13,83,88,0,place garland,https://transparency.flocksafety.com/garland-tx-pd,Eyes On Flock
+TX,Grand Prairie Police,68,2026-11-12,128,139,0,place grand prairie,https://transparency.flocksafety.com/grand-prairie-tx-pd,Eyes On Flock
+TX,Haltom City Police,16,2026-11-12,16,19,0,place haltom city,https://transparency.flocksafety.com/haltom-city-tx-pd,Eyes On Flock
+TX,Hewitt Police,17,2026-11-12,19,19,0,place hewitt,https://transparency.flocksafety.com/hewitt-tx-pd,Eyes On Flock
+TX,Hood County Sheriff,2,2026-07-22,29,31,0,county hood,https://transparency.flocksafety.com/hood-co-tx-so,Eyes On Flock
+TX,Hutto Police,5,2026-10-13,12,13,0,place hutto,https://transparency.flocksafety.com/hutto-tx-pd,Eyes On Flock
+TX,Irving Police,39,2026-11-12,84,89,0,place irving,https://transparency.flocksafety.com/irving-tx-pd,Eyes On Flock
+TX,Keller Police,10,2026-11-12,13,14,0,place keller,https://transparency.flocksafety.com/keller-tx-pd-,Eyes On Flock
+TX,Kendall County Sheriff,51,2026-11-12,64,66,0,county kendall,https://transparency.flocksafety.com/kendall-county-tx-so,Eyes On Flock
+TX,Lakeway Police,12,2026-11-12,12,12,0,place lakeway,https://transparency.flocksafety.com/lakeway-tx-pd,Eyes On Flock
+TX,Lamar County Sheriff,23,2026-11-13,61,62,0,county lamar,https://transparency.flocksafety.com/lamar-county-tx-so,Eyes On Flock
+TX,League City Police,55,2026-11-12,99,102,0,place league city,https://transparency.flocksafety.com/league-city-tx-pd,Eyes On Flock
+TX,Lewisville Police,31,2026-11-13,59,62,0,place lewisville,https://transparency.flocksafety.com/lewisville-tx-pd,Eyes On Flock
+TX,Liberty Police,9,2026-11-13,9,9,0,place liberty,https://transparency.flocksafety.com/tx-liberty-pd,Eyes On Flock
+TX,Lubbock Police,103,2026-11-12,104,110,0,place lubbock,https://transparency.flocksafety.com/lubbock-tx-pd,Eyes On Flock
+TX,Midland Police,73,2026-11-12,116,118,0,place midland,https://transparency.flocksafety.com/midland-tx-pd,Eyes On Flock
+TX,Nassau Bay Police,13,2026-11-12,34,38,0,place nassau bay,https://transparency.flocksafety.com/nassau-bay-tx-pd-,Eyes On Flock
+TX,New Braunfels Police,57,2026-11-12,73,75,0,place new braunfels,https://transparency.flocksafety.com/new-braunfels-tx-pd,Eyes On Flock
+TX,Odessa Police,51,2026-11-13,59,59,0,place odessa,https://transparency.flocksafety.com/odessa-tx-pd,Eyes On Flock
+TX,Ovilla Police,1,2026-11-13,3,3,0,place ovilla,https://transparency.flocksafety.com/ovilla-tx-pd,Eyes On Flock
+TX,Pearland Police,31,2026-11-21,85,86,0,place pearland,https://transparency.flocksafety.com/pearland-tx-pd-,Max Intel
+TX,Pflugerville Police,6,2026-11-12,23,25,0,place pflugerville,https://transparency.flocksafety.com/pflugerville-tx-pd,Eyes On Flock
+TX,Red Oak Police,8,2026-11-12,9,9,0,place red oak,https://transparency.flocksafety.com/red-oak-pd-tx,Eyes On Flock
+TX,Richland Hills Police,4,2026-11-12,4,4,0,place richland hills,https://transparency.flocksafety.com/richland-hills-tx-pd,Eyes On Flock
+TX,Rockport Police,6,2026-11-13,7,8,0,place rockport,https://transparency.flocksafety.com/rockport-tx-pd-,Eyes On Flock
+TX,Round Rock Police,63,2026-11-12,88,96,0,place round rock,https://transparency.flocksafety.com/round-rock-tx-pd,Eyes On Flock
+TX,Saginaw Police,20,2026-11-12,26,26,0,place saginaw,https://transparency.flocksafety.com/saginaw-tx-pd-,Eyes On Flock
+TX,San Angelo Police,30,2026-11-12,46,47,0,place san angelo,https://transparency.flocksafety.com/san-angelo-tx-pd,Eyes On Flock
+TX,San Marcos Police,3,2026-11-13,14,28,0,place san marcos,https://transparency.flocksafety.com/san-marcos-tx-pd,Eyes On Flock
+TX,Seabrook Police,8,2026-11-13,15,15,0,place seabrook,https://transparency.flocksafety.com/seabrook-tx-pd,Eyes On Flock
+TX,Smith County Sheriff,3,2026-11-12,130,130,0,county smith,https://transparency.flocksafety.com/smith-county-tx-so,Eyes On Flock
+TX,Sunset Valley Police,11,2026-09-04,14,20,0,place sunset valley,https://transparency.flocksafety.com/sunset-valley-tx-pd,Eyes On Flock
+TX,Taylor Police,8,2026-10-14,11,11,0,place taylor,https://transparency.flocksafety.com/taylor-tx-pd-,Eyes On Flock
+TX,Texarkana Police,11,2026-11-13,14,14,0,place texarkana,https://transparency.flocksafety.com/texarkana-tx-pd,Eyes On Flock
+TX,The Colony Police,22,2026-11-12,40,41,0,place the colony,https://transparency.flocksafety.com/the-colony-tx-pd,Eyes On Flock
+TX,Trophy Club Police,10,2026-11-12,10,10,0,place trophy club,https://transparency.flocksafety.com/trophy-club-tx-pd,Eyes On Flock
+TX,Universal City Police,12,2026-11-12,12,12,0,place universal city,https://transparency.flocksafety.com/universal-city-pd-tx,Eyes On Flock
+TX,Watauga Police,17,2026-11-12,17,17,0,place watauga,https://transparency.flocksafety.com/watauga-tx-pd,Eyes On Flock
+TX,Webster Police,62,2026-11-13,81,82,0,place webster,https://transparency.flocksafety.com/webster-tx-pd,Eyes On Flock
+TX,White Settlement Police,12,2026-11-12,21,21,0,place white settlement,https://transparency.flocksafety.com/white-settlement-tx-pd,Eyes On Flock
+TX,Wylie Police,6,2026-10-14,7,11,0,place wylie,https://transparency.flocksafety.com/wylie-tx-pd,Eyes On Flock
+UT,Iron County Sheriff,7,2026-11-13,50,50,0,county iron,https://transparency.flocksafety.com/iron-county-ut-so,Eyes On Flock
+UT,Juab County Sheriff,3,2026-11-12,8,8,0,county juab,https://transparency.flocksafety.com/juab-county-ut-so,Eyes On Flock
+UT,Ogden Police,41,2026-11-12,63,64,0,place ogden,https://transparency.flocksafety.com/ogden-city-ut-pd,Eyes On Flock
+UT,Provo Police,24,2026-11-12,30,55,0,place provo,https://transparency.flocksafety.com/provo-ut-pd,Eyes On Flock
+UT,Spanish Fork Police,8,2026-11-12,15,15,0,place spanish fork,https://transparency.flocksafety.com/spanish-fork-ut-pd,Eyes On Flock
+VA,Amherst County Sheriff,4,2026-10-13,6,8,0,county amherst,https://transparency.flocksafety.com/amherst-county-va-so,Eyes On Flock
+VA,Augusta County Sheriff,2,2026-10-14,22,25,0,county augusta,https://transparency.flocksafety.com/augusta-county-va-so,Eyes On Flock
+VA,Carroll County Sheriff,11,2026-06-01,14,14,0,county carroll,https://transparency.flocksafety.com/carroll-county-va-so,Eyes On Flock
+VA,Cedar Bluff Police,4,2026-11-12,4,4,0,place cedar bluff,https://transparency.flocksafety.com/cedar-bluff-va-pd,Eyes On Flock
+VA,Chase City Police,1,2026-11-12,1,1,0,place chase city,https://transparency.flocksafety.com/chase-city-va-pd,Eyes On Flock
+VA,Chesapeake Police,67,2026-11-12,90,91,0,place chesapeake,https://transparency.flocksafety.com/chesapeake-va-pd-,Eyes On Flock
+VA,Chilhowie Police,4,2026-11-12,4,4,0,place chilhowie,https://transparency.flocksafety.com/chilhowie-va-pd,Eyes On Flock
+VA,Christiansburg Police,3,2026-09-22,8,9,0,place christiansburg,https://transparency.flocksafety.com/christiansburg-va-pd,Eyes On Flock
+VA,Clarksville Police,3,2026-11-13,3,3,0,place clarksville,https://transparency.flocksafety.com/clarksville-va-pd,Eyes On Flock
+VA,Dublin Police,4,2026-11-12,4,4,0,place dublin,https://transparency.flocksafety.com/dublin-va-pd,Eyes On Flock
+VA,Exmore Police,4,2026-11-13,4,4,0,place exmore,https://transparency.flocksafety.com/exmore-va-pd,Eyes On Flock
+VA,Fairfax Police,23,2026-11-13,38,38,0,place fairfax,https://transparency.flocksafety.com/fairfax-city-va-pd,Eyes On Flock
+VA,Fauquier County Sheriff,8,2026-11-12,15,15,0,county fauquier,https://transparency.flocksafety.com/fauquier-county-va-so,Eyes On Flock
+VA,Franklin County Sheriff,17,2026-11-12,37,40,0,county franklin,https://transparency.flocksafety.com/franklin-county-va-so,Eyes On Flock
+VA,Fredericksburg Police,11,2026-11-12,14,14,0,place fredericksburg,https://transparency.flocksafety.com/fredericksburg-city-va-pd,Eyes On Flock
+VA,Front Royal Police,6,2026-11-12,8,8,0,place front royal,https://transparency.flocksafety.com/front-royal-va-pd,Eyes On Flock
+VA,Galax Police,3,2026-11-12,10,10,0,place galax,https://transparency.flocksafety.com/galax-va-pd,Eyes On Flock
+VA,Grundy Police,3,2026-11-12,3,3,0,place grundy,https://transparency.flocksafety.com/grundy-va-pd,Eyes On Flock
+VA,Hampton Police,94,2026-11-12,131,163,0,place hampton,https://transparency.flocksafety.com/hampton-va-pd,Eyes On Flock
+VA,Henry County Sheriff,14,2026-09-04,14,14,0,county henry,https://transparency.flocksafety.com/henry-county-va-so,Eyes On Flock
+VA,Herndon Police,10,2026-11-12,20,20,0,place herndon,https://transparency.flocksafety.com/herndon-va-pd,Eyes On Flock
+VA,Isle of Wight County Sheriff,12,2026-11-13,28,28,0,county isle of wight,https://transparency.flocksafety.com/isle-of-wight-county-va-so,Eyes On Flock
+VA,James City Sheriff,20,2026-11-12,24,25,0,county james city,https://transparency.flocksafety.com/james-city-county-va-pd,Eyes On Flock
+VA,Lawrenceville Police,3,2026-11-12,3,3,0,place lawrenceville,https://transparency.flocksafety.com/lawrenceville-va-pd,Eyes On Flock
+VA,Leesburg Police,4,2026-11-13,11,14,0,place leesburg,https://transparency.flocksafety.com/leesburg-va-pd,Eyes On Flock
+VA,Manassas Park Police,8,2026-11-13,8,8,0,place manassas park,https://transparency.flocksafety.com/manassas-park-va-pd,Eyes On Flock
+VA,Mecklenburg County Sheriff,15,2026-11-12,20,21,0,county mecklenburg,https://transparency.flocksafety.com/mecklenburg-county-va-so,Eyes On Flock
+VA,Montgomery County Sheriff,4,2026-11-12,39,45,0,county montgomery,https://transparency.flocksafety.com/montgomery-county-va-so,Eyes On Flock
+VA,New Market Police,5,2026-11-12,5,5,0,place new market,https://transparency.flocksafety.com/new-market-va-pd,Eyes On Flock
+VA,Newport News Police,89,2026-11-13,111,132,0,place newport news,https://transparency.flocksafety.com/newport-news-va-pd,Eyes On Flock
+VA,Norfolk Police,175,2026-11-12,225,251,0,place norfolk,https://transparency.flocksafety.com/norfolk-va-pd,Eyes On Flock
+VA,Northampton County Sheriff,34,2026-11-12,34,34,0,county northampton,https://transparency.flocksafety.com/northampton-county-va-so,Eyes On Flock
+VA,Orange Police,4,2026-11-12,5,5,0,place orange,https://transparency.flocksafety.com/orange-va-pd,Eyes On Flock
+VA,Pearisburg Police,2,2026-11-12,2,2,0,place pearisburg,https://transparency.flocksafety.com/pearisburg-va-pd,Eyes On Flock
+VA,Poquoson Police,3,2026-11-12,3,4,0,place poquoson,https://transparency.flocksafety.com/poquoson-va-pd,Eyes On Flock
+VA,Powhatan County Sheriff,13,2026-11-12,13,13,0,county powhatan,https://transparency.flocksafety.com/powhatan-county-va-so,Eyes On Flock
+VA,Pulaski County VA SO Sheriff,6,2026-11-12,16,16,0,county pulaski,https://transparency.flocksafety.com/pulaski-county-va-so,Eyes On Flock
+VA,Richmond Police,103,2026-11-13,132,156,0,place richmond,https://transparency.flocksafety.com/richmond-va-pd,Eyes On Flock
+VA,Roanoke Police,5,2026-11-12,31,31,0,place roanoke,https://transparency.flocksafety.com/roanoke-county-va-pd,Eyes On Flock
+VA,Rockbridge County Sheriff,4,2026-11-12,17,17,0,county rockbridge,https://transparency.flocksafety.com/rockbridge-county-va-so,Eyes On Flock
+VA,Rockingham County Sheriff,4,2026-11-12,36,36,0,county rockingham,https://transparency.flocksafety.com/rockingham-county-va-so,Eyes On Flock
+VA,Rocky Mount Police,4,2026-11-12,6,6,0,place rocky mount,https://transparency.flocksafety.com/rocky-mount-va-pd,Eyes On Flock
+VA,Shenandoah County Sheriff,10,2026-11-12,42,44,0,county shenandoah,https://transparency.flocksafety.com/shenandoah-county-va-so,Eyes On Flock
+VA,Smithfield Police,17,2026-11-13,17,17,0,place smithfield,https://transparency.flocksafety.com/smithfield-va-pd,Eyes On Flock
+VA,Smyth County Sheriff,4,2026-11-12,10,12,0,county smyth,https://transparency.flocksafety.com/smyth-county-va-so,Eyes On Flock
+VA,Southampton County Sheriff,5,2026-11-13,10,10,0,county southampton,https://transparency.flocksafety.com/southampton-va-so,Eyes On Flock
+VA,Spotsylvania County Sheriff,10,2026-11-13,20,21,0,county spotsylvania,https://transparency.flocksafety.com/spotsylvania-county-va-so,Eyes On Flock
+VA,Stanley Police,4,2026-11-12,4,4,0,place stanley,https://transparency.flocksafety.com/stanley-va-pd,Eyes On Flock
+VA,Vienna Police,4,2026-11-12,11,11,0,place vienna,https://transparency.flocksafety.com/vienna-va-pd,Eyes On Flock
+VA,Virginia Beach Police,94,2026-11-12,187,249,0,place virginia beach,https://transparency.flocksafety.com/virginia-beach-va-pd,Eyes On Flock
+VA,Warren County Sheriff,5,2026-11-12,15,15,0,county warren,https://transparency.flocksafety.com/warren-county-va-so,Eyes On Flock
+VA,Williamsburg Police,32,2026-11-12,41,41,0,place williamsburg,https://transparency.flocksafety.com/williamsburg-va-pd,Eyes On Flock
+VA,Wise County Sheriff,4,2026-09-04,14,15,0,county wise,https://transparency.flocksafety.com/wise-county-va-so,Eyes On Flock
+VA,Woodstock Police,10,2026-11-13,12,12,0,place woodstock,https://transparency.flocksafety.com/woodstock-va-pd,Eyes On Flock
+VA,Wythe County Sheriff,4,2026-09-04,14,14,0,county wythe,https://transparency.flocksafety.com/wythe-county-va-so,Eyes On Flock
+VA,Wytheville Police,7,2026-11-12,7,7,0,place wytheville,https://transparency.flocksafety.com/wytheville-va-pd,Eyes On Flock
+WA,Auburn Police,40,2026-11-13,46,56,0,place auburn,https://transparency.flocksafety.com/auburn-wa-pd,Eyes On Flock
+WA,College Place Police,7,2026-11-12,8,8,0,place college place,https://transparency.flocksafety.com/college-place-wa-pd,Eyes On Flock
+WA,Ellensburg Police,13,2026-11-12,13,13,0,place ellensburg,https://transparency.flocksafety.com/ellensburg-wa-pd,Eyes On Flock
+WA,Kent Police,19,2026-11-13,37,55,0,place kent,https://transparency.flocksafety.com/kent-wa-pd,Eyes On Flock
+WA,Lake Stevens Police,4,2026-11-13,4,4,0,place lake stevens,https://transparency.flocksafety.com/lake-stevens-wa-pd,Eyes On Flock
+WA,Marysville Police,30,2026-11-12,35,38,0,place marysville,https://transparency.flocksafety.com/marysville-wa-pd,Eyes On Flock
+WA,Mill Creek Police,18,2026-11-13,23,23,0,place mill creek,https://transparency.flocksafety.com/mill-creek-wa-pd,Eyes On Flock
+WA,Moses Lake Police,13,2026-11-12,21,21,0,place moses lake,https://transparency.flocksafety.com/moses-lake-wa-pd,Eyes On Flock
+WA,Mount Vernon Police,5,2026-11-12,7,7,0,place mount vernon,https://transparency.flocksafety.com/mount-vernon-wa-pd,Eyes On Flock
+WA,Mukilteo Police,10,2026-11-12,11,13,0,place mukilteo,https://transparency.flocksafety.com/mukilteo-wa-pd,Eyes On Flock
+WA,Normandy Park Police,2,2026-11-12,4,4,0,place normandy park,https://transparency.flocksafety.com/normandy-park-wa-pd,Eyes On Flock
+WA,Puyallup Police,44,2026-11-13,45,45,0,place puyallup,https://transparency.flocksafety.com/puyallup-wa-pd,Eyes On Flock
+WA,Renton Police,23,2026-11-12,65,81,0,place renton,https://transparency.flocksafety.com/renton-wa-pd,Eyes On Flock
+WA,SeaTac Police,30,2026-11-13,36,37,0,place seatac,https://transparency.flocksafety.com/seatac-wa-pd,Eyes On Flock
+WA,Snohomish County Sheriff,10,2026-11-12,313,334,0,county snohomish,https://transparency.flocksafety.com/snohomish-county-wa-so-,Eyes On Flock
+WA,Toppenish Police,25,2026-09-23,28,28,0,place toppenish,https://transparency.flocksafety.com/toppenish-wa-pd,Eyes On Flock
+WA,Tukwila Police,29,2026-11-13,42,51,0,place tukwila,https://transparency.flocksafety.com/tukwila-wa-pd,Eyes On Flock
+WI,Bayfield County Sheriff,8,2026-11-13,8,9,0,county bayfield,https://transparency.flocksafety.com/bayfield-county-wi-so,Eyes On Flock
+WI,Columbus Police,4,2026-11-12,5,5,0,place columbus,https://transparency.flocksafety.com/columbus-wi-pd,Eyes On Flock
+WI,Cumberland Police,4,2026-11-12,4,4,0,place cumberland,https://transparency.flocksafety.com/cumberland-wi-pd,Eyes On Flock
+WI,Dane County Sheriff,24,2026-06-01,57,67,0,county dane,https://transparency.flocksafety.com/dane-county-wi-so,Eyes On Flock
+WI,Dunn County Sheriff,10,2026-11-12,15,15,0,county dunn,https://transparency.flocksafety.com/dunn-county-wi-so,Eyes On Flock
+WI,Eau Claire County Sheriff,13,2026-11-12,23,24,0,county eau claire,https://transparency.flocksafety.com/eau-claire-county-wi-so,Eyes On Flock
+WI,Grafton Police,9,2026-11-12,13,13,0,place grafton,https://transparency.flocksafety.com/grafton-wi-pd,Eyes On Flock
+WI,Green Bay Police,42,2026-11-12,46,50,0,place green bay,https://transparency.flocksafety.com/green-bay-wi-pd,Eyes On Flock
+WI,Greendale Police,6,2026-11-13,8,9,0,place greendale,https://transparency.flocksafety.com/greendale-wi-pd,Eyes On Flock
+WI,Greenfield Police,25,2026-11-12,27,32,0,place greenfield,https://transparency.flocksafety.com/greenfield-wi-pd,Eyes On Flock
+WI,Hudson Police,16,2026-11-12,25,25,0,place hudson,https://transparency.flocksafety.com/hudson-wi-pd,Eyes On Flock
+WI,Manitowoc Police,13,2026-09-04,23,35,0,place manitowoc,https://transparency.flocksafety.com/manitowoc-wi-pd,Eyes On Flock
+WI,Marathon County Sheriff,10,2026-11-12,41,41,0,county marathon,https://transparency.flocksafety.com/marathon-county-wi-so,Eyes On Flock
+WI,Menomonee Falls Police,18,2026-11-12,29,31,0,place menomonee falls,https://transparency.flocksafety.com/menomonee-falls-wi-pd,Eyes On Flock
+WI,Mequon Police,8,2026-11-12,13,17,0,place mequon,https://transparency.flocksafety.com/mequon-wi-pd,Eyes On Flock
+WI,Milwaukee Police,38,2026-11-12,116,148,0,place milwaukee,https://transparency.flocksafety.com/milwaukee-wi-pd-,Eyes On Flock
+WI,New Berlin Police,10,2026-11-13,16,16,0,place new berlin,https://transparency.flocksafety.com/new-berlin-wi-pd,Eyes On Flock
+WI,Oak Creek Police,16,2026-11-12,18,23,0,place oak creek,https://transparency.flocksafety.com/oak-creek-wi-pd,Eyes On Flock
+WI,Pleasant Prairie Police,8,2026-09-23,15,18,0,place pleasant prairie,https://transparency.flocksafety.com/pleasant-prairie-wi-pd,Eyes On Flock
+WI,Prescott Police,4,2026-11-12,4,4,0,place prescott,https://transparency.flocksafety.com/prescott-wi-pd,Eyes On Flock
+WI,Racine Police,37,2026-11-12,46,47,0,place racine,https://transparency.flocksafety.com/racine-wi-pd,Eyes On Flock
+WI,Sun Prairie Police,9,2026-11-12,10,11,0,place sun prairie,https://transparency.flocksafety.com/sun-prairie-wi-pd,Eyes On Flock
+WI,Trempealeau County Sheriff,3,2026-11-13,7,7,0,county trempealeau,https://transparency.flocksafety.com/trempealeau-county-wi-so,Eyes On Flock
+WI,Wausau Police,20,2026-10-14,22,22,0,place wausau,https://transparency.flocksafety.com/wausau-wi-pd,Eyes On Flock
+WI,Waushara County Sheriff,7,2026-11-12,11,11,0,county waushara,https://transparency.flocksafety.com/waushara-county-wi-so,Eyes On Flock
+WI,West Allis Police,26,2026-11-13,37,39,0,place west allis,https://transparency.flocksafety.com/west-allis-wi-pd,Eyes On Flock
+WI,Weyauwega Police,1,2026-11-12,1,1,0,place weyauwega,https://transparency.flocksafety.com/weyauwega-wi-pd,Eyes On Flock
+WI,Winnebago County Sheriff,14,2026-10-13,39,48,0,county winnebago,https://transparency.flocksafety.com/winnebago-county-wi-so,Eyes On Flock
+WI,Wisconsin Rapids Police,6,2026-11-12,7,18,0,place wisconsin rapids,https://transparency.flocksafety.com/wisconsin-rapids-wi-pd,Eyes On Flock
+WV,Monongalia County Sheriff,20,2026-11-12,25,32,0,county monongalia,https://transparency.flocksafety.com/monongalia-wv-county-so,Eyes On Flock
+WY,Cheyenne Police,23,2026-11-12,29,29,0,place cheyenne,https://transparency.flocksafety.com/cheyenne-wy-pd,Eyes On Flock
