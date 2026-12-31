@@ -1,0 +1,18 @@
+agency,state,cameras,searches_last_30_days,vehicles_detected_last_30_days,hotlist_hits_last_30_days,retention,note,url,read_date
+Yuba County Sheriff's Office,CA,30,501,"209,341",,not stated,,https://transparency.flocksafety.com/yuba-county-ca-so,2026-11-02
+Oakland PD,CA,293,"1,672","1,450,058","92,964",30 days,,https://transparency.flocksafety.com/oakland-ca-pd,2026-11-02
+Denton PD,TX,10,220,"347,878 (unique)",940,30 days,292 external orgs listed (fetcher count),https://transparency.flocksafety.com/denton-tx-pd,2026-11-02
+Woodstock PD,GA,8,77,"317,134","15,021",30 days,,https://transparency.flocksafety.com/woodstock-ga-pd,2026-11-02
+Wyoming PD,MN,4,17,"160,327 (unique)","1,799",30 days,,https://transparency.flocksafety.com/wyoming-mn-pd,2026-11-02
+Everett PD,WA,75,620,"648,799","6,178",30 days,24 orgs with access (fetcher count),https://transparency.flocksafety.com/everett-wa-pd,2026-11-02
+Springfield PD,IL,135,"2,016","418,371","16,391",30 days,178 agencies with access (fetcher count),https://transparency.flocksafety.com/springfield-il-pd,2026-11-02
+Frisco PD,TX,99,596,"1,437,812","17,175",30 days,285 orgs granted access (fetcher count),https://transparency.flocksafety.com/frisco-tx-pd,2026-11-02
+Warren County SO,OH,22,311,"398,334","1,229",30 days,,https://transparency.flocksafety.com/warren-county-oh-so,2026-11-02
+Nevada County SO,CA,23,94,"202,430",374,30 days,,https://transparency.flocksafety.com/nevada-county-ca-so,2026-11-02
+North Liberty PD,IA,12,17,"176,534",,30 days,,https://transparency.flocksafety.com/north-liberty-ia-pd,2026-11-02
+Del City PD,OK,10,105,"186,015","1,125",30 days,"~829 orgs granted access (fetcher count, approximate)",https://transparency.flocksafety.com/del-city-ok-pd,2026-11-02
+Oberlin PD,OH,4,53,"71,158",,30 days,,https://transparency.flocksafety.com/oberlin-oh-pd,2026-11-02
+Alameda PD,CA,36,Data Unavailable,"498,578","4,987",30 days,Public Search Audit: Data Unavailable,https://transparency.flocksafety.com/alameda-ca-pd,2026-11-02
+South San Francisco PD,CA,37,442,"671,967","3,119",30 days,15 orgs with access (fetcher count),https://transparency.flocksafety.com/south-san-francisco-ca-pd,2026-11-02
+Foster City PD,CA,20,111,"314,786","1,265",30 days,,https://transparency.flocksafety.com/foster-city-ca-pd,2026-11-02
+Lincoln PD,CA,blank,blank,blank,blank,30 days,19 external orgs listed; stats fields blank,https://transparency.flocksafety.com/lincoln-ca-pd,2026-11-02
