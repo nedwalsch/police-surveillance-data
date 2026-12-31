@@ -11,6 +11,7 @@ odbl/  ODbL 1.0
 
 Tables that include other people's data:
   cc-by-sa/  Eyes On Flock, https://eyesonflock.com/ (CC BY-SA 4.0)
+             OpenStreetMap contributors, https://www.openstreetmap.org/copyright (ODbL), in flock-mapping-gaps-2026.csv
   odbl/      OpenStreetMap contributors, https://www.openstreetmap.org/copyright (ODbL)
              Have I Been Flocked, https://haveibeenflocked.com/
 
