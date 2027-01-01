@@ -14,8 +14,8 @@ These are in `cc-by/`. Reuse them for anything. Credit Max Intel and link to the
 
 | File | Rows | What's in it | More |
 |---|---|---|---|
-| [alpr-misuse-documented-cases.csv](cc-by/alpr-misuse-documented-cases.csv) | 293 | Police misuse of plate readers: charges, discipline, lawsuits and audits | [Page](https://maxintel.org/alpr-misuse-documented-cases.html) |
-| [alpr-wrong-stops-dataset-2026.csv](cc-by/alpr-wrong-stops-dataset-2026.csv) | 28 | People stopped after a plate reader mistake. The people aren't named | [Page](https://maxintel.org/alpr-wrong-stops-dataset-2026.html) |
+| [alpr-misuse-documented-cases.csv](cc-by/alpr-misuse-documented-cases.csv) | 305 | Police misuse of plate readers: charges, discipline, lawsuits and audits | [Page](https://maxintel.org/alpr-misuse-documented-cases.html) |
+| [alpr-wrong-stops-dataset-2026.csv](cc-by/alpr-wrong-stops-dataset-2026.csv) | 45 | People stopped after a plate reader mistake. The people aren't named | [Page](https://maxintel.org/alpr-wrong-stops-dataset-2026.html) |
 | [flock-vendor-switches-2026.csv](cc-by/flock-vendor-switches-2026.csv) | 23 | Places that replaced Flock with another company | [Page](https://maxintel.org/flock-vendor-switches-2026.html) |
 | [alpr-bills-2027.csv](cc-by/alpr-bills-2027.csv) | 59 | State plate reader bills for the 2027 sessions | [Page](https://maxintel.org/alpr-bills-2027-tracker.html) |
 | [alpr-bills-2025-2026-outcomes.csv](cc-by/alpr-bills-2025-2026-outcomes.csv) | 133 | State plate reader bills from 2025 and 2026, and what happened to them | [Page](https://maxintel.org/alpr-bills-passed-failed-2025-2026.html) |
@@ -29,7 +29,7 @@ These are in `cc-by/`. Reuse them for anything. Credit Max Intel and link to the
 | [flock-portal-hotlists-2026-12.csv](cc-by/flock-portal-hotlists-2026-12.csv) | 1,705 | Which hotlists each Flock transparency portal says it uses | [Page](https://maxintel.org/police-transparency-portals-alpr-reports-2026.html) |
 | [flock-camera-damage-halloween-2026.csv](cc-by/flock-camera-damage-halloween-2026.csv) | 10 | Flock cameras damaged around Halloween 2026 | [Page](https://maxintel.org/flock-surveillance-guide-2026.html) |
 | [police-alpr-statements-2026.csv](cc-by/police-alpr-statements-2026.csv) | 644 | What police agencies have said about plate readers. Names and quotes are on the page, not in this file | [Page](https://maxintel.org/police-alpr-statements-2026.html) |
-| [face-recognition-wrongful-arrests.csv](cc-by/face-recognition-wrongful-arrests.csv) | 16 | Wrongful arrests tied to face recognition. Names are on the page, not in this file | [Page](https://maxintel.org/face-recognition-wrongful-arrests-file.html) |
+| [face-recognition-wrongful-arrests.csv](cc-by/face-recognition-wrongful-arrests.csv) | 20 | Wrongful arrests tied to face recognition. Names are on the page, not in this file | [Page](https://maxintel.org/face-recognition-wrongful-arrests-file.html) |
 
 ## CC BY-SA 4.0
 
